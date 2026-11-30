@@ -1,4 +1,4 @@
-# EN/ES-Qualitaets-Check – 2026-11-29 14:35
+# EN/ES-Qualitaets-Check – 2026-11-30 17:29
 
 Gepruefte Seiten: 150
 
@@ -7,7 +7,7 @@ Gepruefte Seiten: 150
 | R1 | 1 | 0.7 % |
 | R2 | 0 | 0.0 % |
 | R3 | 0 | 0.0 % |
-| R4 | 39 | 26.0 % |
+| R4 | 45 | 30.0 % |
 | R5 | 0 | 0.0 % |
 | GATE | 11 | 7.3 % |
 | HTTP | 0 | 0.0 % |
@@ -39,6 +39,8 @@ Gepruefte Seiten: 150
 - https://www.gaesteliste030.de/en/berlin/events/party/05-12-26/barnoa-dj-beqbeatz – GATE aktiv
 - https://www.gaesteliste030.de/en/berlin/events/party/05-12-26/coconut-2-years-anniversary-plus-makar-live – GATE aktiv
 - https://www.gaesteliste030.de/en/berlin/events/party/05-12-26/good-old-times-party-in-der-partyhutte-winterwelt-grunau – R1 deutsch; GATE aktiv
+- https://www.gaesteliste030.de/en/berlin/events/party/05-12-26/local-love-service – R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/05-12-26/pirates-schlager-saturday – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/06-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x12
 - https://www.gaesteliste030.de/en/berlin/events/party/06-12-26/soda-social-club – R4 dublette x3
 - https://www.gaesteliste030.de/en/berlin/events/party/07-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x12
@@ -61,4 +63,8 @@ Gepruefte Seiten: 150
 - https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x12
 - https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x8
 - https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/bln-reunion-indoor-festival – GATE aktiv
+- https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/dirty-dancing-party-80s-90s-love-2-floors-karaoke-disco-stage-all-night-long – R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/dirty-dancing-party-80s-90s-love-2-floors-karaoke-disko-stage-all-night-long – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/freak-on-a-leash-unleashed – GATE aktiv
+- https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/local-love-service – R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/pirates-schlager-saturday – R4 dublette x2
