@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vorschau · Top/Premium-Kennzeichnung</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f1620;font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;color:#eef2f6}
+.pv{background:#2a2410;border-bottom:1px solid rgba(240,196,106,.35);color:#f0c46a;font-size:13.5px;padding:9px 16px;display:flex;gap:10px 14px;align-items:center;justify-content:center;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.pv b{color:#fff3d1}
+.sw{display:inline-flex;background:#0f1620;border-radius:999px;padding:3px;flex-wrap:wrap}
+.sw button{font:inherit;border:0;background:transparent;color:#c9d4de;padding:5px 12px;border-radius:999px;cursor:pointer}
+.sw button.on{background:#f0c46a;color:#1b1605;font-weight:600}
+.sw button:focus-visible{outline:2px solid #fff}
+.part{max-width:1240px;margin:0 auto;padding:26px 20px 0}
+.part>h2{margin:0 0 4px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#f0c46a;font-weight:700}
+.part>p{margin:0 0 14px;color:#93a4b5;font-size:14px;line-height:1.5;max-width:80ch}
+.ctl{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;margin:0 0 16px;font-size:13px;color:#93a4b5}
+.ctl .sw{background:#1b2735}
+.frame{border:1px solid rgba(255,255,255,.1);border-radius:18px;overflow:hidden;background:#0f1620}
+
+/* ---------- Partnerbereich ---------- */
+.top{background:rgba(10,14,20,.94);border-bottom:1px solid rgba(255,255,255,.08)}
+.top .in{padding:0 20px;height:60px;display:flex;align-items:center;gap:22px;font-size:15px;color:#c9d4de}
+.top .logo{font-weight:700;font-style:italic;font-size:22px;color:#fff;letter-spacing:-.5px}
+.top .logo span{color:#16bde0}
+.top .nav{display:flex;gap:22px;flex:1;min-width:0;overflow:hidden;white-space:nowrap;align-items:center}
+.top .nav b{color:#fff;font-weight:500;border-bottom:2px solid #16bde0;padding:19px 0}
+.top .acc{background:#1b2735;border-radius:999px;padding:6px 14px 6px 6px;display:flex;gap:10px;align-items:center;font-size:13.5px;color:#fff;white-space:nowrap}
+.top .acc i{width:30px;height:30px;border-radius:50%;background:linear-gradient(120deg,#00c193,#16bde0);display:grid;place-items:center;font-style:normal;font-weight:600;color:#06202a}
+.top .acc small{display:block;color:#93a4b5;font-size:11.5px}
+.wrap{padding:22px 20px 26px}
+#ov{color:#eef2f6;--card:#1b2735;--card2:#223042;--line:rgba(255,255,255,.08);--mu:#93a4b5;--mu2:#6f8294;--ok:#5ee0bd;--tk:#16bde0;--gl:#5fe0bd;--vl:#ff9e6d;--tp:#f0c46a}
+#ov .sh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 12px}
+#ov .sh h2{margin:0;font-size:16px;font-weight:600;color:#eef2f6}
+#ov .sh h2 small{font-size:13px;color:var(--mu);font-weight:400}
+#ov .sh .r{font-size:13px;color:var(--mu)}
+#ov .evs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:28px;align-items:start}
+#ov .ev{background:var(--card);border-radius:16px;overflow:hidden;border:2px solid transparent;min-width:0}
+#ov .ev.live{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(120deg,#00c193,#16bde0) border-box;box-shadow:0 10px 30px -14px rgba(22,189,224,.45)}
+#ov .ev .hd{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px}
+#ov .date{text-align:center;border-radius:10px;background:var(--card2);padding:6px 0}
+#ov .date b{display:block;font-size:19px;line-height:1.1}
+#ov .date span{font-size:11px;color:var(--mu);display:block}
+#ov .ev.live .date{background:rgba(22,189,224,.12)}
+#ov .ev h3{margin:0;font-size:16px;font-weight:600;overflow-wrap:anywhere;color:#eef2f6}
+#ov .meta{color:var(--mu);font-size:13px;margin-top:5px;display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center}
+#ov .pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:rgba(94,224,191,.12);color:var(--ok);white-space:nowrap}
+#ov .pill i{width:7px;height:7px;border-radius:50%;background:currentColor}
+/* NEU: Buchungs-Pillen */
+#ov .pill.prem{background:linear-gradient(90deg,#00c193,#16bde0);color:#04231d;font-weight:700}
+#ov .pill.topp{background:rgba(240,196,106,.16);color:var(--tp);font-weight:700}
+#ov .pill.req{background:transparent;color:var(--mu);border:1px dashed rgba(255,255,255,.28);font-weight:500}
+#ov .pill .k{font-weight:500;opacity:.8}
+#ov.nocat .pill .k{display:none}
+#ov.noreq .req,#ov.noreq .reqrow{display:none}
+#ov .ib{display:inline-flex;align-items:center;background:var(--card2);border-radius:8px;padding:6px 11px;font-size:13px;color:#eef2f6;white-space:nowrap}
+#ov .ch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
+#ov .ch>div{background:var(--card);padding:12px 16px;min-width:0}
+#ov .ch .t{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--c);text-transform:uppercase}
+#ov .ch .n{font-size:24px;font-weight:500;margin-top:4px}
+#ov .ch .n small{font-size:13px;color:var(--mu);font-weight:400}
+#ov .ch .s{font-size:12.5px;color:var(--mu)}
+#ov .ch .off{color:var(--mu2);font-size:13px;margin-top:8px}
+#ov .ch .off a{color:#16bde0;text-decoration:none}
+#ov .ev .ft{display:flex;justify-content:space-between;gap:10px;padding:10px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--mu);flex-wrap:wrap}
+#ov .ev .ft .open{color:#f0c46a}
+#ov .ev .ft a{color:#16bde0;font-weight:500;text-decoration:none}
+#ov .panel{background:var(--card);border-radius:14px;overflow:hidden;margin-bottom:28px}
+#ov .scroll{overflow-x:auto}
+#ov table{width:100%;border-collapse:collapse;font-size:14px}
+#ov th{text-align:left;font-weight:500;color:var(--mu2);font-size:12px;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;text-transform:uppercase;letter-spacing:.03em}
+#ov td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle;color:#eef2f6}
+#ov tr:last-child td{border-bottom:0}
+#ov .r{text-align:right;white-space:nowrap}
+#ov td small{display:block;color:var(--mu);font-size:12px}
+#ov td .pills{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
+#ov .dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;background:var(--c)}
+#ov .na{color:var(--mu2)}
+#ov .acts{display:flex;gap:6px;justify-content:flex-end}
+#ov .mlist{display:none}
+#ov .mrow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border-radius:12px;padding:11px 12px;margin-bottom:8px;color:#eef2f6;min-height:64px}
+#ov .mrow .date{padding:4px 0}#ov .mrow .date b{font-size:16px}
+#ov .mrow h4{margin:0;font-size:14.5px;font-weight:500;overflow-wrap:anywhere}
+#ov .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:5px;align-items:center}
+#ov .chips span.c{font-size:12px;border-radius:999px;padding:2px 8px;background:#0f1620;color:#c9d4de}
+#ov .chips b{color:var(--c);font-weight:600}
+#ov .mrow .go{color:var(--mu);font-size:20px}
+
+/* ---------- Öffentliche Eventseite ---------- */
+.pub{background:linear-gradient(90deg,#31314f,#17423d);padding:18px 20px 26px}
+.pub .cr{font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;color:#c9d4de;margin-bottom:12px}
+.pub .cr b{color:#fff;font-weight:500}
+.pub .lay{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;max-width:1010px;margin:0 auto;align-items:start}
+.pub .fly{aspect-ratio:2/3;border-radius:6px;background:linear-gradient(160deg,#3a3f47,#15181d);display:grid;place-items:center;color:#fff;font-weight:700;letter-spacing:.12em;font-size:15px}
+.pub .fly span{border:2px solid #fff;padding:6px 16px}
+.xcard{background:#1b2735;border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:16px;margin-bottom:14px;position:relative}
+.xcard .dt{font-size:13.6px;color:#9fb0c0}.xcard .dt b{color:#eef2f6}
+.xcard h1{margin:2px 0 6px;font-size:21px;font-weight:500;color:#eef2f6;line-height:1.25}
+.xcard .inf{font-size:14px;color:#16bde0}.xcard .inf b{color:#fff}
+.bad{display:flex;gap:5px 6px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:3.6px 7.2px 2.4px;border-radius:160px;line-height:1.1;white-space:nowrap}
+.b-brand{background:linear-gradient(90deg,#00c193,#16bde0);color:#04231d}
+.b-prim{background:#039be5;color:#0b1727}
+.b-dang{background:linear-gradient(90deg,#e8534a,#e0653f);color:#fff;font-weight:500}
+.b-top{background:rgba(255,255,255,.12);color:#fff;font-weight:500;border:1px solid rgba(255,255,255,.3);padding:2.6px 7.2px 1.4px}
+.b-tag{color:#b0bfcc;font-weight:400}
+.offer{border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:12px;background:linear-gradient(#1b2735,#1b2735) padding-box,linear-gradient(120deg,#00c193,#16bde0) border-box;border:2px solid transparent}
+.offer small{display:block;font-size:12px;color:#9fb0c0}.offer b{font-size:14.5px}
+.offer .go{background:linear-gradient(90deg,#00c193,#16bde0);color:#04231d;font-weight:700;font-size:12px;border-radius:8px;padding:10px 20px;letter-spacing:.03em}
+/* Varianten */
+.pubv .mark{display:none}
+.pubv[data-l="premium"] .mk-prem,.pubv[data-l="top"] .mk-top{display:inline-block}
+.pubv[data-v="b"][data-l="premium"] .xcard.head{background:linear-gradient(#1b2735,#1b2735) padding-box,linear-gradient(120deg,#00c193,#16bde0) border-box;border:2px solid transparent;padding:15px}
+.pubv .rib{display:none}
+.pubv[data-v="c"][data-l="premium"] .rib.rp,.pubv[data-v="c"][data-l="top"] .rib.rt{display:inline-flex}
+.pubv[data-v="c"] .bad .mark{display:none!important}
+.rib{align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.rib.rp{color:#ff8b7a}.rib.rt{color:#c9d4de}
+.rib i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.note{color:#93a4b5;font-size:13.5px;line-height:1.55;margin:18px auto 50px;max-width:1240px;padding:14px 20px 0;border-top:1px solid rgba(255,255,255,.08)}
+.note b{color:#eef2f6}
+.note li{margin-bottom:4px}
+@media (max-width:900px){#ov .evs{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){
+.part{padding:20px 12px 0}
+.top .nav{display:none}.top .in{height:54px;padding:0 14px;justify-content:space-between}
+.wrap{padding:16px 12px 20px}
+#ov .ev .hd{grid-template-columns:48px minmax(0,1fr) auto;gap:12px;padding:12px 14px;align-items:start}
+#ov .ev h3{font-size:15.5px}
+#ov .ch{grid-template-columns:minmax(0,1fr)}
+#ov .ch>div{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:4px 10px;padding:11px 14px;min-height:52px}
+#ov .ch .t{font-size:11px}
+#ov .ch .n{margin:0;font-size:18px;text-align:right;grid-column:3;grid-row:1}
+#ov .ch .s{grid-column:2;grid-row:1}
+#ov .ch .off{grid-column:2/-1;margin:0}
+#ov .ch .off br{display:none}
+#ov .ev .ft{padding:0;flex-direction:column;gap:0}
+#ov .ev .ft span{padding:10px 14px;font-size:12.5px}
+#ov .ev .ft a{display:flex;justify-content:center;align-items:center;min-height:48px;border-top:1px solid var(--line);font-size:15px}
+#ov .tbl{display:none}
+#ov .mlist{display:block;margin-bottom:24px}
+.pub{padding:14px 12px 20px}
+.pub .lay{grid-template-columns:minmax(0,1fr)}
+.pub .fly{aspect-ratio:16/9}
+.offer{grid-template-columns:minmax(0,1fr)}.offer .go{text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="pv"><span><b>Vorschau</b> · Top/Premium-Kennzeichnung im Partnerbereich und auf der Eventseite · Beispieldaten</span></div>
+
+<!-- ============ TEIL 1 ============ -->
+<div class="part">
+<h2>Teil 1 · Partnerbereich, Übersicht</h2>
+<p>Neu ist nur die Pille neben dem Status. Sie steht in den Karten „Nächste Events“, in der Tabelle „Kommende Events“ und in „Vergangene Events“. Events ohne Buchung bleiben unverändert.</p>
+<div class="ctl">
+ <span>Kategorie:</span><span class="sw" data-g="cat"><button class="on" data-m="1">mit Kategorie</button><button data-m="0">nur Stufe</button></span>
+ <span>Angefragte Buchungen:</span><span class="sw" data-g="req"><button class="on" data-m="1">zeigen</button><button data-m="0">nicht zeigen</button></span>
+</div>
+<div class="frame">
+<div class="top"><div class="in"><div class="logo">GL<span>030</span></div>
+<div class="nav"><b>Übersicht</b><span>Events ▾</span><span>Ticketing ▾</span><span>Einlass ▾</span><span>Promotion ▾</span></div>
+<div class="acc"><i>E&amp;</i><div>Events &amp; Gastro<small>5 Reihen · 0 Locations</small></div></div></div></div>
+<div class="wrap"><div id="ov">
+
+<div class="sh"><h2>Nächste Events</h2><span class="r">Stand 18:45 · aktualisiert sich jede Minute</span></div>
+<div class="evs">
+ <div class="ev live">
+  <div class="hd"><div class="date"><span>Fr</span><b>18</b><span>Dez</span></div>
+   <div><h3>RePlay - 2000s &amp; 2010s XMAS Special! ↗</h3>
+    <div class="meta"><span class="pill"><i></i>Gästeliste live</span><span class="pill prem">Premium<span class="k">· Party</span></span><span>Maxxim ↗ · in 11 Tagen</span></div></div>
+   <span class="ib">Bearbeiten</span></div>
+  <div class="ch">
+   <div style="--c:var(--gl)"><div class="t">Gästeliste</div><div class="n">7 <small>Anm.</small></div><div class="s">0 eingecheckt</div></div>
+   <div style="--c:var(--tk)"><div class="t">Tickets</div><div class="off">Kein Ticketverkauf<br><a href="#">Tickets anbieten →</a></div></div>
+   <div style="--c:var(--vl)"><div class="t">Verlosung</div><div class="n">9 <small>Teiln.</small></div><div class="s">3 Gewinner · Teilnahme bis Fr 18.12., 18:00</div></div>
+  </div>
+  <div class="ft"><span class="open">Gästeliste offen bis Fr 22:30 Uhr · letzte Anmeldung 03:42</span><a href="#">Event öffnen →</a></div>
+ </div>
+ <div class="ev">
+  <div class="hd"><div class="date"><span>Do</span><b>31</b><span>Dez</span></div>
+   <div><h3>Die Ü30 Silvesterparty unterm Berliner Fernsehturm ↗</h3>
+    <div class="meta"><span class="pill topp">Top<span class="k">· Silvester</span></span><span class="pill req">Premium angefragt</span><span>Haus Ungarn ↗ · in 24 Tagen</span></div></div>
+   <span class="ib">Bearbeiten</span></div>
+  <div class="ch">
+   <div style="--c:var(--gl)"><div class="t">Gästeliste</div><div class="off">Keine Gästeliste</div></div>
+   <div style="--c:var(--tk)"><div class="t">Tickets</div><div class="off">Kein Ticketverkauf<br><a href="#">Tickets anbieten →</a></div></div>
+   <div style="--c:var(--vl)"><div class="t">Verlosung</div><div class="n">67 <small>Teiln.</small></div><div class="s">3 Gewinner · Teilnahme bis Do 31.12., 18:00</div></div>
+  </div>
+  <div class="ft"><span>Donnerstag, 31.12.2026, 21:00 Uhr</span><a href="#">Event öffnen →</a></div>
+ </div>
+</div>
+
+<div class="sh"><h2>Kommende Events <small>· 3</small></h2></div>
+<div class="panel tbl"><div class="scroll"><table>
+ <tr><th>Datum</th><th>Event</th><th>Location</th><th>Status</th><th class="r">Gästeliste</th><th class="r">Tickets</th><th class="r">Verlosung</th><th class="r">Check-ins</th><th></th></tr>
+ <tr><td>Fr 18.12.<small>22:30</small></td><td><b>RePlay - 2000s &amp; 2010s XMAS Special!</b> ↗<div class="pills"><span class="pill prem">Premium<span class="k">· Party</span></span></div></td><td>Maxxim ↗</td><td><span class="pill">live</span></td>
+  <td class="r"><span class="dot" style="--c:var(--gl)"></span>7</td><td class="r na">–</td><td class="r"><span class="dot" style="--c:var(--vl)"></span>9<small>läuft bis 18.12.</small></td><td class="r">0</td>
+  <td><div class="acts"><span class="ib">Bearbeiten</span><span class="ib">Kopieren</span></div></td></tr>
+ <tr><td>Do 31.12.<small>21:00</small></td><td><b>Die Ü30 Silvesterparty unterm Berliner Fernsehturm</b> ↗<div class="pills"><span class="pill topp">Top<span class="k">· Silvester</span></span><span class="pill req">Premium angefragt</span></div></td><td>Haus Ungarn ↗</td><td><span class="pill">live</span></td>
+  <td class="r na">–</td><td class="r na">–</td><td class="r"><span class="dot" style="--c:var(--vl)"></span>67<small>läuft bis 31.12.</small></td><td class="r">0</td>
+  <td><div class="acts"><span class="ib">Bearbeiten</span><span class="ib">Kopieren</span></div></td></tr>
+ <tr><td>Sa 09.01.<small>22:00</small></td><td><b>Ü30 Party</b> ↗</td><td>Spindler &amp; Klatt ↗</td><td><span class="pill">live</span></td>
+  <td class="r"><span class="dot" style="--c:var(--gl)"></span>0</td><td class="r na">–</td><td class="r na">–</td><td class="r">0</td>
+  <td><div class="acts"><span class="ib">Bearbeiten</span><span class="ib">Kopieren</span></div></td></tr>
+</table></div></div>
+<div class="mlist">
+ <div class="mrow"><div class="date"><span>Fr</span><b>18</b><span>Dez</span></div><div><h4>RePlay - 2000s &amp; 2010s XMAS Special!</h4><div class="chips"><span class="pill prem">Premium<span class="k">· Party</span></span><span class="c" style="--c:var(--gl)"><b>GL</b> 7</span><span class="c" style="--c:var(--vl)"><b>Verlosung</b> 9</span></div></div><span class="go">›</span></div>
+ <div class="mrow"><div class="date"><span>Do</span><b>31</b><span>Dez</span></div><div><h4>Die Ü30 Silvesterparty unterm Berliner Fernsehturm</h4><div class="chips"><span class="pill topp">Top<span class="k">· Silvester</span></span><span class="pill req">Premium angefragt</span><span class="c" style="--c:var(--vl)"><b>Verlosung</b> 67</span></div></div><span class="go">›</span></div>
+ <div class="mrow"><div class="date"><span>Sa</span><b>09</b><span>Jan</span></div><div><h4>Ü30 Party</h4><div class="chips"><span class="c" style="--c:var(--gl)"><b>GL</b> 0</span></div></div><span class="go">›</span></div>
+</div>
+
+<div class="sh"><h2>Vergangene Events <small>· letzte 3</small></h2></div>
+<div class="panel tbl" style="margin-bottom:0"><div class="scroll"><table>
+ <tr><th>Datum</th><th>Event</th><th>Location</th><th>Status</th><th class="r">Gästeliste</th><th class="r">Tickets</th><th class="r">Verlosung</th><th class="r">Check-ins</th><th></th></tr>
+ <tr><td>Fr 04.12.<small>22:30</small></td><td><b>RePlay - 2000s &amp; 2010s</b> ↗<div class="pills"><span class="pill prem">Premium<span class="k">· Party</span></span><span class="pill topp">Top<span class="k">· 2000er</span></span></div></td><td>Maxxim ↗</td><td><span class="pill" style="background:rgba(255,255,255,.07);color:#93a4b5">vorbei</span></td>
+  <td class="r"><span class="dot" style="--c:var(--gl)"></span>112</td><td class="r na">–</td><td class="r"><span class="dot" style="--c:var(--vl)"></span>41<small>3 Gewinner</small></td><td class="r">38</td>
+  <td><div class="acts"><span class="ib">Kopieren</span></div></td></tr>
+ <tr><td>Sa 28.11.<small>22:00</small></td><td><b>Ü30 Party</b> ↗</td><td>Spindler &amp; Klatt ↗</td><td><span class="pill" style="background:rgba(255,255,255,.07);color:#93a4b5">vorbei</span></td>
+  <td class="r"><span class="dot" style="--c:var(--gl)"></span>64</td><td class="r na">–</td><td class="r na">–</td><td class="r">0</td>
+  <td><div class="acts"><span class="ib">Kopieren</span></div></td></tr>
+ <tr><td>Fr 16.10.<small>22:00</small></td><td><b>The Official Semester Opening Party</b> ↗<div class="pills"><span class="pill prem">Premium<span class="k">· Party</span></span></div></td><td>Havanna ↗</td><td><span class="pill" style="background:rgba(255,255,255,.07);color:#93a4b5">vorbei</span></td>
+  <td class="r"><span class="dot" style="--c:var(--gl)"></span>315</td><td class="r na">–</td><td class="r na">–</td><td class="r">107</td>
+  <td><div class="acts"><span class="ib">Kopieren</span></div></td></tr>
+</table></div></div>
+<div class="mlist" style="margin-bottom:0">
+ <div class="mrow"><div class="date"><span>Fr</span><b>04</b><span>Dez</span></div><div><h4>RePlay - 2000s &amp; 2010s</h4><div class="chips"><span class="pill prem">Premium<span class="k">· Party</span></span><span class="pill topp">Top<span class="k">· 2000er</span></span><span class="c" style="--c:var(--gl)"><b>GL</b> 112</span></div></div><span class="go">›</span></div>
+ <div class="mrow"><div class="date"><span>Sa</span><b>28</b><span>Nov</span></div><div><h4>Ü30 Party</h4><div class="chips"><span class="c" style="--c:var(--gl)"><b>GL</b> 64</span></div></div><span class="go">›</span></div>
+</div>
+
+</div></div>
+</div>
+</div>
+
+<!-- ============ TEIL 2 ============ -->
+<div class="part">
+<h2>Teil 2 · Öffentliche Eventseite</h2>
+<p>In den Listen heißt die Premium-Kennzeichnung für Besucher „Empfehlung“ (rote Pille, türkiser Rahmen). Die Eventseite selbst zeigt bisher nichts davon. Drei Möglichkeiten:</p>
+<div class="ctl">
+ <span>Variante:</span><span class="sw" data-g="v"><button class="on" data-m="a">A · Pille</button><button data-m="b">B · Pille + Rahmen</button><button data-m="c">C · Zeile über dem Titel</button></span>
+ <span>Event ist:</span><span class="sw" data-g="l"><button class="on" data-m="premium">Premium</button><button data-m="top">Top</button><button data-m="none">ohne Buchung</button></span>
+</div>
+<div class="frame pubv" data-v="a" data-l="premium">
+ <div class="pub">
+  <div class="lay">
+   <div class="fly"><span>FRIDAY</span></div>
+   <div>
+    <div class="xcard head">
+     <div class="rib rp"><i></i>Empfehlung von Gästeliste030</div>
+     <div class="rib rt"><i></i>Top-Event</div>
+     <div class="dt">Fr. 11.12.26 - <b>22:00</b> bis Sa. 12.12.26 - 07:00</div>
+     <h1>Friday Night - Party on 3 Floors</h1>
+     <div class="inf">Infos zu <b>Havanna Berlin</b></div>
+     <div class="bad">
+      <span class="badge b-dang mark mk-prem">Empfehlung</span>
+      <span class="badge b-top mark mk-top">Top-Event</span>
+      <span class="badge b-brand">Gästeliste</span><span class="badge b-brand">Verlosung</span>
+      <span class="badge b-prim">Party</span><span class="badge b-prim">Hip Hop</span>
+      <span class="badge b-tag">Latin</span><span class="badge b-tag">Reggaeton</span><span class="badge b-tag">Pop</span><span class="badge b-tag">RnB</span>
+     </div>
+    </div>
+    <div class="offer"><div><small>Gästeliste Havanna:</small><b>Bis 0:30 Uhr 5 € Eintritt</b><small>Die Gästeliste schließt in: 4 Tage</small></div><span class="go">GÄSTELISTE</span></div>
+    <div class="offer"><div><small>Verlosung Havanna:</small><b>5x2 Freikarten</b><small>Die Verlosung wird beendet in: 4 Tage</small></div><span class="go">VERLOSUNG</span></div>
+   </div>
+  </div>
+ </div>
+</div>
+</div>
+
+<div class="note"><b>Zu entscheiden:</b>
+<ul>
+<li><b>Partnerbereich:</b> Pille mit Kategorie („Premium · Party“) oder nur die Stufe? Sollen angefragte, noch nicht freigeschaltete Buchungen als gestrichelte Pille erscheinen?</li>
+<li><b>Eventseite, Wortlaut:</b> Vorschlag „Empfehlung“ wie in den Listen. Das Wort „Premium“ sieht der Besucher dann nirgends, der Veranstalter sieht es im Partnerbereich.</li>
+<li><b>Eventseite, Top:</b> „Top-Event“ als helle Pille zeigen oder Top öffentlich gar nicht kennzeichnen?</li>
+<li><b>Eventseite, Variante:</b> A fällt am wenigsten auf, B übernimmt den türkisen Rahmen aus der Liste, C setzt eine eigene Zeile über den Titel.</li>
+</ul>
+Quelle der Kennzeichnung ist die Kategorie-Buchung des Events, dieselbe wie in der Abrechnung. Hat ein Event Premium in einer und Top in einer anderen Kategorie, zeigt die Eventseite nur Premium.</div>
+
+<script>
+var ov=document.getElementById('ov'),pv=document.querySelector('.pubv');
+document.querySelectorAll('.sw').forEach(function(sw){sw.querySelectorAll('button').forEach(function(b){b.onclick=function(){
+ sw.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+ var g=sw.dataset.g,m=b.dataset.m;
+ if(g==='cat')ov.classList.toggle('nocat',m==='0');
+ if(g==='req')ov.classList.toggle('noreq',m==='0');
+ if(g==='v')pv.dataset.v=m;
+ if(g==='l')pv.dataset.l=m;
+}})});
+</script>
+</body>
+</html>
