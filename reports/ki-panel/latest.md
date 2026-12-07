@@ -1,68 +1,68 @@
-# KI-Panel ChatGPT – 2026-11-30
+# KI-Panel ChatGPT – 2026-12-07
 
 Modell gpt-4.1-mini mit web_search, 5 Durchläufe je Prompt, 120 Antworten, 0 Fehler.
 
 | Gruppe | Sprache | Antworten | Nennung GL030 | Zitat gaesteliste030.de |
 |---|---|---|---|---|
-| beste | de | 15 | 1 (7 %) | 0 (0 %) |
-| beste | en | 15 | 10 (67 %) | 9 (60 %) |
-| empfohlen | de | 15 | 3 (20 %) | 3 (20 %) |
+| beste | de | 15 | 2 (13 %) | 2 (13 %) |
+| beste | en | 15 | 7 (47 %) | 7 (47 %) |
+| empfohlen | de | 15 | 4 (27 %) | 4 (27 %) |
 | empfohlen | en | 15 | 0 (0 %) | 0 (0 %) |
-| guenstig_gaesteliste | de | 15 | 6 (40 %) | 6 (40 %) |
-| guenstig_gaesteliste | en | 15 | 5 (33 %) | 5 (33 %) |
-| heute_wochenende | de | 15 | 13 (87 %) | 13 (87 %) |
-| heute_wochenende | en | 15 | 8 (53 %) | 8 (53 %) |
+| guenstig_gaesteliste | de | 15 | 5 (33 %) | 5 (33 %) |
+| guenstig_gaesteliste | en | 15 | 3 (20 %) | 3 (20 %) |
+| heute_wochenende | de | 15 | 12 (80 %) | 12 (80 %) |
+| heute_wochenende | en | 15 | 9 (60 %) | 9 (60 %) |
 
 ## Häufigste zitierte Domains
 
-- gaesteliste030.de: 44
-- google.com: 34
-- berlin.de: 30
-- ra.co: 29
-- friendslist.de: 18
-- maxxim-berlin.de: 17
-- nightlife030.de: 12
-- gaesteliste030.live: 11
-- de.ra.co: 10
+- gaesteliste030.de: 42
+- ra.co: 35
+- google.com: 24
+- friendslist.de: 20
+- nightlife030.de: 16
+- berlin.de: 16
+- herzmukke.de: 13
+- visitberlin.de: 13
+- maxxim-berlin.de: 12
+- wanderon.in: 11
+- berlin-halloween.de: 10
 - rausgegangen.de: 9
-- marketingscout.com: 9
-- nightphotos.de: 8
-- herzmukke.de: 7
-- visitberlin.de: 6
-- weekendclub.berlin: 6
+- berlinew.wordpress.com: 9
+- youtube.com: 8
+- nightphotos.de: 7
 
 ## Unsere zitierten Seiten
 
 - https://www.gaesteliste030.de (10×)
-- https://www.gaesteliste030.de/de/berlin/events/halloween/2025/havanna/01-11-2025 (10×)
-- https://www.gaesteliste030.de/de/berlin/events/halloween (9×)
-- https://www.gaesteliste030.de/en/berlin/events/electro (7×)
-- https://www.gaesteliste030.de/de/berlin/events/halloween/2025/kulturbrauerei/31-10-2025 (5×)
-- https://www.gaesteliste030.de/de/berlin/events/hip-hop/26-12-26 (4×)
-- https://www.gaesteliste030.de/en/berlin/events/hip-hop/11-12-26 (4×)
-- https://www.gaesteliste030.de/de/berlin/events/silvester/2022/havanna (3×)
-- https://www.gaesteliste030.de/en/berlin/events/hip-hop/31-12-26 (3×)
-- https://www.gaesteliste030.de/en/berlin/events/electro/14-12-26 (3×)
-- https://www.gaesteliste030.de/de/berlin/events/studenten (3×)
-- https://www.gaesteliste030.de/en/berlin/events/electro/02-04-26/amsterdam-techno-records-and-about-blank-on-thursdays-amsterdam-and-berlin (2×)
-- https://www.gaesteliste030.de/de/berlin/events/party/26-12-25/xmas-party-maaya (2×)
-- https://www.gaesteliste030.de/de/berlin/events/party/30-11-26 (2×)
-- https://www.gaesteliste030.de/de/berlin/events/party/14-12-25/nachspiel-sex-positive-day-rave (2×)
+- https://www.gaesteliste030.de/de/berlin/events/halloween (10×)
+- https://www.gaesteliste030.de/de/berlin/events/party/07-02-26/sodalicious (5×)
+- https://www.gaesteliste030.de/de/berlin/events/party/13-02-26/replay-back-to-the-90s-2000s-2010s-party (4×)
+- https://www.gaesteliste030.de/de/berlin/events/studenten (4×)
+- https://www.gaesteliste030.de/en (3×)
+- https://www.gaesteliste030.de/de/berlin/events/party/14-12-25/nachspiel-sex-positive-day-rave (3×)
+- https://www.gaesteliste030.de/de/berlin/events/party/13-12-25/afro-haus-xxl (2×)
+- https://www.gaesteliste030.de/de/berlin/events/electro/20-07-21/encore.une.fois-night-open-air (2×)
+- https://www.gaesteliste030.de/electro (2×)
+- https://www.gaesteliste030.de/en/berlin/events/electro/18-04-26/kotti-oida (2×)
+- https://www.gaesteliste030.de/de/berlin/events/halloween/2025/kulturbrauerei/31-10-2025 (2×)
+- https://www.gaesteliste030.de/en/berlin/events/hip-hop (1×)
+- https://www.gaesteliste030.de/de/berlin/locations/mitte (1×)
+- https://www.gaesteliste030.de/de/berlin/events/electro (1×)
 
 ## Konkurrenz-Seiten (meistzitiert)
 
-- https://www.google.com/maps/search/Sisyphos%2C+Berlin%2C+Deutschland (18×)
-- https://ra.co/clubs/5494 (16×)
-- https://www.google.com/maps/search/Tresor%2C+Berlin%2C+Deutschland (14×)
-- https://www.google.com/maps/search/KitKatClub%2C+Berlin%2C+Deutschland (13×)
-- https://www.google.com/maps/search/%3A%2F%2Fabout+blank%2C+Berlin%2C+Deutschland (11×)
-- https://www.google.com/maps/search/Berghain+%26+Panorama+Bar%2C+Berlin%2C+Germany (11×)
-- https://www.google.com/maps/search/Sisyphos%2C+Berlin%2C+Germany (11×)
-- https://www.google.com/maps/search/Tresor%2C+Berlin%2C+Germany (11×)
-- https://www.berlin.de/en/clubs/8871732-4469452-matrix-club.en.html (11×)
+- https://www.google.com/maps/search/Tresor%2C+Berlin%2C+Deutschland (13×)
+- https://ra.co/clubs/5494 (13×)
+- https://ra.co/events/2094601 (12×)
+- https://www.google.com/maps/search/KitKatClub%2C+Berlin%2C+Deutschland (11×)
+- https://www.google.com/maps/search/Sisyphos%2C+Berlin%2C+Deutschland (11×)
+- https://wanderon.in/blogs/nightlife-in-berlin (11×)
+- https://www.maxxim-berlin.de/event-details/monday-nite-club-147 (11×)
+- https://www.google.com/maps/search/Berghain%2C+Berlin%2C+Germany (10×)
 - https://www.google.com/maps/search/KitKatClub%2C+Berlin%2C+Germany (10×)
-- https://ra.co/events/2094601 (10×)
-- https://www.berlin.de/tickets/party/halloween-xxl-im-havanna-club-0c2e484e-eb23-4cc0-af83-59e14227e5b7 (10×)
-- https://www.google.com/maps/search/%3A%2F%2Fabout+blank%2C+Berlin%2C+Germany (9×)
-- https://www.google.com/maps/search/Kater+Blau%2C+Berlin%2C+Germany (9×)
-- https://www.marketingscout.com/trends/fogo-statt-fomo-3sat-doku-ueber-das-neue-ausgehverhalten-junger-menschen (9×)
+- https://www.google.com/maps/search/Tresor%2C+Berlin%2C+Germany (10×)
+- https://berlin-halloween.de (10×)
+- https://www.google.com/maps/search/Berghain%2C+Berlin%2C+Deutschland (9×)
+- https://www.google.com/maps/search/Sisyphos%2C+Berlin%2C+Germany (9×)
+- https://berlinew.wordpress.com/2016/06/09/soda-club (9×)
+- https://www.google.com/maps/search/Salon+zur+wilden+Renate%2C+Berlin%2C+Deutschland (8×)
