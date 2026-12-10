@@ -6,9 +6,6 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/09-12-26/symbiotikka-im-kitkat-club-berlin</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/09-12-26/techno-mittwoch</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/09-12-26/tresor-new-faces-hosted-by-playhaus</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/10-12-26/psycho-collage-3er-edition</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/10-12-26/shebanese-a-la-kater</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/10-12-26/straf-donnerstag-techno-5-bis-1-uhr-mit-ticket-</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/11-12-26/128-3-der-elternabend-im-club</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/11-12-26/coconut-concepts-5-jahriges-jubilaum</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/11-12-26/gratis-treffen-mit-offenen-decks-prasentiert-vom-dna-club</loc><lastmod>2026-12-04</lastmod></url>
@@ -16,9 +13,12 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/11-12-26/wknd-x-usha-berlin</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/012-voller-kreis</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/inception-w-dlusion-aka-2-floors-goa-techno</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/rncturn-raw-techno</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/schlechte-idee-weihnachts-rave</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/senso-nacht</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/trancecore-mit-anxhela-danilo-filipe-cargo-quince-eloisa-und-vielen-mehr</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/tresor-klubnacht</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/winter-treffen-u-bahn-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/12-12-26/xtrude-x-sexyrecs-x-opus</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/13-12-26/gluhweingarten-x-letzte-wiese</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/electro/13-12-26/pump-berlin-daytime-with-anja-schneider-all-day-long-christmas-special</loc><lastmod>2026-12-04</lastmod></url>
@@ -116,9 +116,9 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/halloween/zapfwerk-grobeeren</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/halloween/zita-club456</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/halloween/zoo-club-berlin</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/hip-hop/10-12-26/a-night-of-beatbox-with-marvelin</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/hip-hop/18-12-26/french-connection-berlin-mit-el9six-witten-ud-swift-guad-montreuil</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/01-01-27/carambar-friday</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/01-01-27/i-cant-stop-dancing-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/01-01-27/nachspiel</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/01-01-27/u10247-x-pcr-with-silk-in-maniacme-freunde</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/01-01-27/welcome-2027-your-first-disco</loc><lastmod>2026-11-30</lastmod></url>
@@ -147,37 +147,16 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-01-27/school-of-hip-hop-2027-season-opener</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-01-27/sturmfrei-with-mario-lauriano-freunde</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-01-27/wir-lieben-die-80er-jahre-party</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/100-gramm-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/beer-pong-night</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/bingoabend</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/december-9-berliner-opportune-choir</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/kitty-cheng-birthday-bash-free-entry-free-drinks-live-dj</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/queens-night-icy</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/salsa-bachata-after-work</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/tango-vicioso</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/tausend-live-desney-bailey-des-live-plus-dj-jauche</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/09-12-26/velvet</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-02-27/beer-pong-night</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/100-gramm-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/best-mistake-kitty-cheng</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/chantals-haus-der-schande</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/donnerdogge</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/heart-of-berlin-opening-night</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/keyk-presents-nvst-bruce-ingi-long-stride-nadia-wise</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/pineapple-thursday</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/queendom</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/seltsame-gestalten</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/soda-social-club</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/sssmile-afterhour</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/10-12-26/tausend-electronica-eva-selezneva</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-01-27/monday-nite-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/100-gramm-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/90er-2000er-party</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/anechoic-x-pikante</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/any-given-friday-x-choppa-friends</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/bleach-berlin</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/carambar-friday</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/club-room-party-little-more-love</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/der-hexenzirkel</loc><lastmod>2026-12-04</lastmod></url>
@@ -188,19 +167,23 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/friday-night-party-on-3-floors</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/fusion</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/heartbreak-x-toonicy</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/hiphop-afrobeats</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/hometown-heroes</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/icon</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/montage-presents-baugruppe90-all-night-long</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/musical-rave</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/no-gravity-x-groove-strae</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/no-limit-x-le-prestige-1-year-anniversary</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/oxi-groove-affare</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/psychedelische-cumbia-party</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/schlager-party-berlin</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/surface-club-christmas-party</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/tannz-im-frannz</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/tasha-tracie-berlin</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/tausend-house-monokultur</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/the-mystic-rose-meets-djoanna-ma-faiza</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/tresor-trifft-bailey-ibbs</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/trnc-rr-r</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/tutto-bene-plus-obnox-afterhour</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/vexed-presents-berba</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/11-12-26/whats-age-again-party</loc><lastmod>2026-11-12</lastmod></url>
@@ -221,7 +204,10 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/formatb-susi-paula-vom-feisten-rallo-henso</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/freak-on-a-leash-unleashed</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/geburtstags-klubnacht</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/hiphop-afrobeats</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/kaptains-club-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/local-love-service</loc><lastmod>2026-10-13</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/matrix</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/millennial-mixtape</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/modern-jam-x-saints-sinners</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/motown-club-old-school-never-dies</loc><lastmod>2026-12-03</lastmod></url>
@@ -230,6 +216,7 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/pirates-schlager-samstag</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/pure-disco-the-sound-of-maxxim</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/rapsuit-by-streetbeat</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/rausch-klubnacht</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/rebellion-der-traumer-x-skalar</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/renate-klubnacht-daytime-with-dabbs-traxx-slate</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/rokah-nacht</loc><lastmod>2026-12-04</lastmod></url>
@@ -243,10 +230,12 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/wolcum-yole-lieder-zum-advent</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/12-12-26/x-mas-engtanz</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-01-27/beer-pong-night</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-01-27/feier-zum-neuen-jahr-oder-katerparty</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-01-27/queens-night-no-skip-hip-hop</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-12-26/04-elements-cuddle-play</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-12-26/klubkneipe-x-house-cats</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-12-26/legacy</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-12-26/nachspiel</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-12-26/sklavenschule-hosted-by-herrin-rike</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/13-12-26/soda-social-club</loc><lastmod>2026-11-12</lastmod></url>
@@ -257,6 +246,7 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/14-01-27/heart-of-berlin-der-neue-donnerstag-im-maxxim</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/14-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/14-12-26/monday-nite-club</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/14-12-26/reboot</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/14-12-26/singularitat</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/15-01-27/the-once-direction-night</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/15-01-27/wknd-2-years-anniversary</loc><lastmod>2026-11-16</lastmod></url>
@@ -265,7 +255,9 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/15-12-26/international-affairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/15-12-26/klubkneipe-x-tuesday-ritual-wrapped-and-bound-practice-of-mummification</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/15-12-26/open-decks-tischtennis</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/15-12-26/switch</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/16-01-27/millenium-memories</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/16-01-27/the-hamburg-blues-band-feat-will-wilde-krissy-matthews</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/16-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/16-12-26/100-gramm-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/16-12-26/beer-pong-night</loc><lastmod>2026-11-05</lastmod></url>
@@ -318,6 +310,7 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/19-12-26/irrenhouse-lars-christmas</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/19-12-26/lights-on-by-jack-daniels-x-fresh-kidz</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/19-12-26/local-love-service</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/19-12-26/ma-baker-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/19-12-26/neelix-friends-showcase-berlin</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/19-12-26/pirates-schlager-samstag</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/19-12-26/saturdays-havanna</loc><lastmod>2026-10-22</lastmod></url>
@@ -358,6 +351,7 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/23-12-26/mittendrin-with-julian-moritz</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/23-12-26/queens-night-christmas-warm-up</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/23-12-26/salsa-bachata-after-work</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/24-01-27/elysium-the-drag-show</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/24-01-27/salsa-on2-introduction-to-new-york-style-workshop</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/24-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/24-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-25</lastmod></url>
@@ -391,6 +385,7 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/26-12-26/saturdays-havanna</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/26-12-26/silvester-aufwarmen</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/26-12-26/sodalicious-x-mas-special</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/26-12-26/stay-wild-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/27-01-27/beer-pong-night</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/27-01-27/queens-night-royal-hustle</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/27-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-28</lastmod></url>
@@ -422,7 +417,8 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/party/31-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/01-01-27</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/05-01-27</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/31-12-26</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/30-12-26</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/31-12-26</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/900yard</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/about-blank</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/amano-eastside</loc><lastmod>2026-10-18</lastmod></url>
@@ -432,7 +428,7 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/bar-tausend</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/bricks</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/carambar</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/cassiopeia</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/cassiopeia</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/cassiopeia/31-12-2026</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/cherry-on-top-im-kalle-neukolln-rooftop</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/club-weekend</loc><lastmod>2026-11-16</lastmod></url>
@@ -451,6 +447,7 @@
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/m-bia</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/maaya</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/maxxim</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/maxxim/30-12-2026</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/maxxim/31-12-2026</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/metropol</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/de/berlin/events/silvester/mio</loc><lastmod>2026-12-02</lastmod></url>
@@ -484,18 +481,17 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/09-12-26/symbiotikka-at-kitkat-club-berlin</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/09-12-26/techno-mittwoch</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/09-12-26/tresor-new-faces-hosted-by-playhaus</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/10-12-26/psycho-collage-3er-edition</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/10-12-26/shebanese-a-la-kater</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/10-12-26/straff-thursday-techno-5-until-1-am-with-ticket-</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/11-12-26/128-3-der-elternabend-im-club</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/11-12-26/coconut-concepts-5-years-anniversary</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/11-12-26/renate-klubnacht-daytime-w-wub-pleasure-patterns</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/11-12-26/wknd-x-usha-berlin</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/012-full-circle</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/inception-w-dlusion-aka-2-floors-goa-techno</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/rncturn-raw-techno</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/senso-nacht</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/trancecore-with-anxhela-danilo-filipe-cargo-quince-eloisa-many-more</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/tresor-klubnacht</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/winter-get-together-u-bahn-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/12-12-26/xtrude-x-sexyrecs-x-opus</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/13-12-26/gluhweingarten-x-letzte-wiese</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/electro/13-12-26/pump-berlin-daytime-with-anja-schneider-all-day-long-christmas-special</loc><lastmod>2026-12-04</lastmod></url>
@@ -594,9 +590,9 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/halloween/zapfwerk-grobeeren</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/halloween/zita-club456</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/halloween/zoo-club-berlin</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/hip-hop/10-12-26/a-night-of-beatbox-with-marvelin</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/hip-hop/18-12-26/french-connection-berlin-with-el9six-witten-ud-swift-guad-montreuil</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/01-01-27/carambar-friday</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/01-01-27/i-cant-stop-dancing-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/01-01-27/nachspiel</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/01-01-27/u10247-x-pcr-with-silk-in-maniacme-freunde</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/01-01-27/welcome-2027-your-first-disco</loc><lastmod>2026-11-30</lastmod></url>
@@ -625,37 +621,16 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-01-27/school-of-hip-hop-2027-season-opener</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-01-27/sturmfrei-with-mario-lauriano-freunde</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-01-27/we-love-80s-party</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/beer-pong-night</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/bingo-abend</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/december-9-berlin-opportune-choir</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/kitty-cheng-birthday-bash-free-entry-free-drinks-live-dj</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/queens-night-icy</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/salsa-bachata-after-work</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/tango-vicioso</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/tausend-live-desney-bailey-des-live-plus-dj-jauche</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/09-12-26/velvet</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-02-27/beer-pong-night</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/best-mistake-kitty-cheng</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/chantals-house-of-shame</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/donnerdogge</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/heart-of-berlin-opening-night</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/keyk-presents-nvst-bruce-ingi-long-stride-nadia-wise</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/pineapple-thursday</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/queendom</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/soda-social-club</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/sssmile-afterhour</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/tausend-electronica-eva-selezneva</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/10-12-26/weeeirdos</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-01-27/monday-nite-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/90s-2000s-party</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/anechoic-x-pikante</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/any-given-friday-x-choppa-friends</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/bleach-berlin</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/carambar-friday</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/club-room-party-little-more-love</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/eskalation-with-die-gebruder-brett-kaacee-komacasper-justin-prince-sagezza</loc><lastmod>2026-12-04</lastmod></url>
@@ -664,7 +639,9 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/friday-night</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/friday-night-party-on-3-floors</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/heartbreak-x-toonicy</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/hip-hop-afrobeats</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/hometown-heroes</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/icon</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/merger</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/montage-presents-baugruppe90-all-night-long</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/musical-rave</loc><lastmod>2026-11-05</lastmod></url>
@@ -672,6 +649,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/no-limit-x-le-prestige-1-year-anniversary</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/oxi-groove-affair</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/psychedelic-cumbia-party</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/schlager-party-berlin</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/surface-club-christmas-party</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/tannz-im-frannz</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/tasha-tracie-berlin</loc><lastmod>2026-12-04</lastmod></url>
@@ -680,6 +658,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/the-mystic-rose-meets-djoanna-ma-faiza</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/time-passages</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/tresor-meets-bailey-ibbs</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/trnc-rr-r</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/tutto-bene-plus-obnox-afterhour</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/vexed-presents-berba</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/11-12-26/whats-age-again-party</loc><lastmod>2026-11-12</lastmod></url>
@@ -690,6 +669,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/amsterdam-techno-records-and-depot-berlin-amsterdam-and-berlin</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/bln-reunion-indoor-festival</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/bsm-farbwechsel-tba</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/captains-club-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/carambar-saturday-night</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/christmas-rodeo-2026</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/dionys-x-i-love-modus-hardtechno-x-trancebounce-rave-2-floors</loc><lastmod>2026-12-04</lastmod></url>
@@ -700,7 +680,9 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/formatb-susi-paula-vom-feisten-rallo-henso</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/freak-on-a-leash-unleashed</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/geburtstags-klubnacht</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/hip-hop-afrobeats</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/local-love-service</loc><lastmod>2026-10-13</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/matrix</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/millennial-mixtape</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/modern-jam-x-saints-sinners</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/motown-club-old-school-never-dies</loc><lastmod>2026-12-03</lastmod></url>
@@ -709,6 +691,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/pirates-schlager-saturday</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/pure-disco-the-sound-of-maxxim</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/rapsuit-by-streetbeat</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/rausch-klubnacht</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/rebellion-der-traumer-x-skalar</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/renate-klubnacht-daytime-with-dabbs-traxx-slate</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/rokah-night</loc><lastmod>2026-12-04</lastmod></url>
@@ -721,11 +704,13 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/wolcum-yole-lieder-zum-advent</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/12-12-26/x-mas-engtanz</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-01-27/beer-pong-night</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-01-27/happy-old-year-or-hangover-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-01-27/queens-night-no-skip-hip-hop</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/04-elements-cuddle-play</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/christmas-rodeo-2026</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/klubkneipe-x-house-cats</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/legacy</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/nachspiel</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/slave-school-hosted-by-mistress-rike</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/13-12-26/soda-social-club</loc><lastmod>2026-11-12</lastmod></url>
@@ -735,6 +720,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/14-01-27/heart-of-berlin-der-neue-donnerstag-im-maxxim</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/14-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/14-12-26/monday-nite-club</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/14-12-26/reboot</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/14-12-26/singularity</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/15-01-27/the-once-direction-night</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/15-01-27/wknd-2-years-anniversary</loc><lastmod>2026-11-16</lastmod></url>
@@ -743,6 +729,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/15-12-26/international-affairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/15-12-26/klubkneipe-x-tuesday-ritual-wrapped-and-bound-practice-of-mummification</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/15-12-26/open-decks-tischtennis</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/15-12-26/switch</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/16-01-27/millenium-memories</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/16-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/16-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people</loc><lastmod>2026-10-17</lastmod></url>
@@ -796,6 +783,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/19-12-26/gay-express-party</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/19-12-26/lights-on-by-jack-daniels-x-fresh-kidz</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/19-12-26/local-love-service</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/19-12-26/ma-baker-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/19-12-26/madhouse-lars-christmas</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/19-12-26/neelix-friends-showcase-berlin</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/19-12-26/pirates-schlager-saturday</loc><lastmod>2026-10-20</lastmod></url>
@@ -836,6 +824,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/mittendrin-with-julian-moritz</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/queens-night-christmas-warm-up</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/salsa-bachata-after-work</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/24-01-27/elysium-the-drag-show</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/24-01-27/salsa-on2-introduction-to-new-york-style-workshop</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/24-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/24-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-25</lastmod></url>
@@ -869,6 +858,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/saturdays-havana</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/silvester-warm-up</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/sodalicious-x-mas-special</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/stay-wild-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/27-01-27/beer-pong-night</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/27-01-27/queens-night-royal-hustle</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-28</lastmod></url>
@@ -900,7 +890,8 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/party/31-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/01-01-27</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/05-01-27</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/31-12-26</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/30-12-26</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/31-12-26</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/900yard</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/about-blank</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/amano-eastside</loc><lastmod>2026-10-18</lastmod></url>
@@ -910,7 +901,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/bar-tausend</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/bricks</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/carambar</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/cassiopeia</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/cassiopeia</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/cassiopeia/31-12-2026</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/cherry-on-top-im-kalle-neukolln-rooftop</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/club-weekend</loc><lastmod>2026-11-16</lastmod></url>
@@ -929,6 +920,7 @@
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/m-bia</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/maaya</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/maxxim</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/maxxim/30-12-2026</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/maxxim/31-12-2026</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/metropol</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/en/berlin/events/silvester/mio</loc><lastmod>2026-12-02</lastmod></url>
@@ -962,9 +954,6 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/09-12-26/senales</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/09-12-26/symbiotikka-en-kitkat-club-berlin</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/09-12-26/tresor-nuevas-caras-presentadas-por-playhaus</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/10-12-26/jueves-de-musica-techno-de-5-a-1-de-la-madrugada-con-entrada</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/10-12-26/psicocollage-3er-edicion</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/10-12-26/shebanese-a-la-kater</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/11-12-26/128-3-der-elternabend-im-club</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/11-12-26/entrada-gratuita-reuniones-con-musica-en-vivo-presentado-por-dna-club</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/11-12-26/fin-de-semana-x-usha-berlin</loc><lastmod>2026-11-23</lastmod></url>
@@ -972,6 +961,8 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/012-circulo-completo</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/inception-w-dlusion-aka-2-floors-goa-techno</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/noche-del-club-del-tesoro</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/reunion-de-invierno-en-el-metro</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/rncturn-raw-techno</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/senso-nacht</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/trancecore-con-anxhela-danilo-filipe-cargo-quince-eloisa-muchos-mas</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/12-12-26/xtrude-x-sexyrecs-x-opus</loc><lastmod>2026-12-04</lastmod></url>
@@ -989,6 +980,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/26-12-26/nebulosa-x-inception-especial-navidad</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/electro/29-12-26/jardin-rave-del-martes-de-smash-hart</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/01-01-27/carambar-friday</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/01-01-27/i-cant-stop-dancing-party</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/01-01-27/juego</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/01-01-27/u10247-x-pcr-with-silk-in-maniacme-freunde</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/01-01-27/welcome-2027-your-first-disco</loc><lastmod>2026-11-30</lastmod></url>
@@ -1017,37 +1009,16 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-01-27/nos-encanta-la-fiesta-de-los-80</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-01-27/school-of-hip-hop-2027-season-opener</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-01-27/sturmfrei-with-mario-lauriano-freunde</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/100-gramos-lounge-bebidas-elegantes-y-gente-encantadora</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/9-de-diciembre-coro-oportuno-de-berlin</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/kitty-cheng-birthday-bash-free-entry-free-drinks-live-dj</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/noche-de-bingo</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/noche-de-cerveza-pong</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/queens-night-icy</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/salsa-bachata-after-work</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/tango-vicioso</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/tausend-live-desney-bailey-des-live-plus-dj-jauche</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/09-12-26/terciopelo</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-02-27/noche-de-cerveza-pong</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/100-gramos-lounge-bebidas-elegantes-y-gente-encantadora</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/bichitos-raros</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/casa-de-la-verguenza-de-chantal</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/donnerdogge</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/el-mejor-error-de-kitty-cheng</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/heart-of-berlin-opening-night</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/keyk-presenta-nvst-bruce-ingi-long-stride-nadia-wise</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/pineapple-thursday</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/reino</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/soda-social-club</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/sssmile-afterhour</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/10-12-26/tausend-electronica-eva-selezneva</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-01-27/monday-nite-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/100-gramos-lounge-bebidas-elegantes-y-gente-encantadora</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/amor-joven</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/anecoico-x-pikante</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/asunto-de-la-ranura-oxi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/blanqueador-de-berlin</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/calle-sin-gravedad-x-groove</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/carambar-friday</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/desengano-amoroso-x-toonicy</loc><lastmod>2026-12-02</lastmod></url>
@@ -1058,9 +1029,12 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/fiesta-en-el-salon-del-club-un-poco-mas-de-amor</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/fiesta-musical</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/fiesta-navidena-del-club-superficie</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/fiesta-schlager-de-berlin</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/friday-night</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/fusion</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/heroes-locales</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/hip-hop-y-afrobeats</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/icono</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/la-rosa-mistica-conoce-a-djoanna-ma-faiza</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/lapsos-de-tiempo</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/montaje-presenta-baugruppe90-toda-la-noche</loc><lastmod>2026-12-04</lastmod></url>
@@ -1071,6 +1045,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/tasha-tracie-berlin</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/tausend-house-monokultur</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/tresor-conoce-a-bailey-ibbs</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/trnc-rr-r</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/tutto-bene-plus-obnox-afterhour</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/un-viernes-cualquiera-x-choppa-friends</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/11-12-26/vexed-presenta-berba</loc><lastmod>2026-12-04</lastmod></url>
@@ -1090,15 +1065,19 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/explosion-de-almas</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/festival-de-reunion-de-bln-en-interiores</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/fiesta-de-baile-sensual-de-los-80-y-90-con-tematica-de-amor-dos-pisos-de-karaoke-y-discoteca-toda-la-noche</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/fiesta-del-club-del-capitan</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/formatb-susi-paula-vom-feisten-rallo-henso</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/freak-con-correa-desatado</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/hip-hop-y-afrobeats</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/jam-moderno-x-santos-pecadores</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/matriz</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/mixtape-millennial</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/motown-club-la-vieja-escuela-nunca-muere</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/muy-lejos-por-encima-de-los-tejados</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/no-scrubs-best-of-neo-soul-rnb-hip-hop-slow-jamz</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/noche-de-rokah</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/noche-del-club-de-cumpleanos</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/noche-del-club-rausch</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/only-us-x-million-dollar-bae</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/piratas-schlager-sabado</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/pure-disco-the-sound-of-maxxim</loc><lastmod>2026-11-28</lastmod></url>
@@ -1112,6 +1091,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/traje-de-rap-de-streetbeat</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/wolcum-yole-lieder-zum-advent</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/12-12-26/x-mas-engtanz</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-01-27/feliz-ano-nuevo-o-fiesta-de-resaca</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-01-27/noche-de-cerveza-pong</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-01-27/queens-night-no-skip-hip-hop</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/04-elementos-abrazos-y-juego</loc><lastmod>2026-12-02</lastmod></url>
@@ -1119,6 +1099,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/escuela-de-esclavos-presentada-por-la-ama-rike</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/gatos-domesticos-de-klubkneipe</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/juego</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/legado</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/rodeo-navideno-2026</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/soda-social-club</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/13-12-26/the-sunday-club</loc><lastmod>2026-11-21</lastmod></url>
@@ -1127,14 +1108,17 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/14-01-27/heart-of-berlin-der-neue-donnerstag-im-maxxim</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/14-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/14-12-26/monday-nite-club</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/14-12-26/reiniciar</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/14-12-26/singularidad</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-01-27/la-noche-de-onda</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-01-27/wknd-2-years-anniversary</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-12-26/asuntos-internacionales</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-12-26/cambiar</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-12-26/far-out-after-work</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-12-26/klubkneipe-x-martes-ritual-practica-de-momificacion-envuelta-y-atada-y-envuelta</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/15-12-26/tenis-de-mesa-en-cubiertas-abiertas</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/16-01-27/la-banda-de-blues-de-hamburgo-con-will-wilde-y-krissy-matthews</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/16-01-27/millenium-memories</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/16-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/16-12-26/100-gramos-lounge-bebidas-elegantes-y-gente-encantadora</loc><lastmod>2026-10-17</lastmod></url>
@@ -1185,6 +1169,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/19-12-26/carambar-saturday-night</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/19-12-26/casa-de-locos-lars-christmas</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/19-12-26/deep-dibe-1er-aniversario</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/19-12-26/fiesta-de-ma-baker</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/19-12-26/llevame-de-paseo-por-berlin</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/19-12-26/luces-encendidas-por-jack-daniels-x-fresh-kidz</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/19-12-26/neelix-friends-showcase-berlin</loc><lastmod>2026-11-23</lastmod></url>
@@ -1228,6 +1213,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/23-12-26/noche-de-cerveza-pong</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/23-12-26/queens-night-christmas-warm-up</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/23-12-26/salsa-bachata-after-work</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/24-01-27/elysium-el-espectaculo-drag</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/24-01-27/salsa-on2-introduction-to-new-york-style-workshop</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/24-01-27/the-sunday-club</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/24-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini</loc><lastmod>2026-10-25</lastmod></url>
@@ -1253,6 +1239,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/26-12-26/carambar-saturday-night</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/26-12-26/edicion-navidena-de-perreo-galactiko</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/26-12-26/fiesta-de-cumpleanos</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/26-12-26/fiesta-salvaje</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/26-12-26/goldkind-christmas-edition</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/26-12-26/heartbreaks-promises-xmas</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/fiesta/26-12-26/piratas-schlager-sabado</loc><lastmod>2026-10-27</lastmod></url>
@@ -1373,10 +1360,10 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/halloween/zapfwerk-grobeeren</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/halloween/zita-club456</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/halloween/zoo-club-berlin</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/hip-hop/10-12-26/una-noche-de-beatbox-con-marvelin</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/hip-hop/18-12-26/conexion-francesa-en-berlin-con-el9six-witten-ud-swift-en-guad-montreuil</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/01-01-27</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/05-01-27</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/30-12-26</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/31-12-26</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/900yard</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/about-blank</loc><lastmod>2026-12-02</lastmod></url>
@@ -1387,7 +1374,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/bar-tausend</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/bricks</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/carambar</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/cassiopeia</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/cassiopeia</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/cassiopeia/31-12-2026</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/cherry-on-top-im-kalle-neukolln-rooftop</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/club-weekend</loc><lastmod>2026-11-16</lastmod></url>
@@ -1406,6 +1393,7 @@
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/m-bia</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/maaya</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/maxxim</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/maxxim/30-12-2026</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/maxxim/31-12-2026</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/metropol</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://www.gaesteliste030.de/es/berlin/eventos/nochevieja/mio</loc><lastmod>2026-12-02</lastmod></url>
