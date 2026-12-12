@@ -24,5 +24,6 @@ jobs:
           UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126"
           OUT=$(curl -sS -A "$UA" -H "X-GL030-Auth: $GL030_BYPASS_TOKEN" --resolve www.gaesteliste030.de:443:162.55.199.33 --insecure --pinnedpubkey "sha256//kkyyi4ZDFrhsty23IvgWR+qYz0EhdbyqXPPZ4bplknY=" --max-time 420 -w "\n__CODE__%{http_code}" "https://www.gaesteliste030.de/tickets.ashx?remind=$KEY")
           CODE=${OUT##*__CODE__}; BODY=${OUT%__CODE__*}
-          echo "HTTP $CODE"; echo "$BODY" | head -c 2000; echo
+          # 12.12.2026: Antwortinhalt nicht mehr loggen - das Repo ist oeffentlich, die Logs damit auch.
+          echo "HTTP $CODE, Antwort ${#BODY} Zeichen (Inhalt wird nicht geloggt)"
           [ "$CODE" = "200" ] || { echo "Erinnerung fehlgeschlagen (HTTP $CODE)"; exit 1; }
