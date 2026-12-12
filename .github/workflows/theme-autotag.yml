@@ -17,6 +17,6 @@ jobs:
             "https://www.gaesteliste030.de/account/register/themeautotag?key=${{ secrets.PARTNER_FLUSH_KEY }}")
           BODY=$(echo "$RESPONSE" | head -n -1)
           CODE=$(echo "$RESPONSE" | tail -n 1)
-          echo "HTTP $CODE"
-          echo "$BODY"
+          # 12.12.2026: Antwortinhalt nicht mehr loggen - das Repo ist oeffentlich, die Logs damit auch.
+          echo "HTTP $CODE, Antwort ${#BODY} Zeichen (Inhalt wird nicht geloggt)"
           if [ "$CODE" != "200" ]; then echo "::warning::Aufruf fehlgeschlagen ($CODE)"; fi
