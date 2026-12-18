@@ -1,4 +1,4 @@
-# Crawl-Freshness Events – Stand 17.12.2026 11:00 UTC
+# Crawl-Freshness Events – Stand 18.12.2026 11:00 UTC
 
 Basis: Event-URLs der Sitemap mit Eintrag ab 2026-10-09. Stundenraster, nur HTTP 200.
 
@@ -6,23 +6,23 @@ Basis: Event-URLs der Sitemap mit Eintrag ab 2026-10-09. Stundenraster, nur HTTP
 
 | Vorlauf | URLs | erster Abruf erfolgt | Median Std. bis Abruf | 75 %-Wert |
 |---|---|---|---|---|
-| < 7 Tage | 111 | 106 (95 %) | -2 | 17 |
-| 7–20 Tage | 140 | 116 (83 %) | 14 | 114 |
-| ≥ 21 Tage | 801 | 630 (79 %) | 46 | 241 |
+| < 7 Tage | 92 | 91 (99 %) | 19 | 30 |
+| 7–20 Tage | 164 | 147 (90 %) | 19 | 60 |
+| ≥ 21 Tage | 825 | 724 (88 %) | 44 | 235 |
 
-Events mit Termin bis heute: 66, davon vor dem Termin abgerufen: 62 (94 %).
+Events mit Termin bis heute: 161, davon vor dem Termin abgerufen: 155 (96 %).
 
 ## Bingbot
 
 | Vorlauf | URLs | erster Abruf erfolgt | Median Std. bis Abruf | 75 %-Wert |
 |---|---|---|---|---|
-| < 7 Tage | 111 | 96 (86 %) | -2 | 6 |
-| 7–20 Tage | 140 | 113 (81 %) | 7 | 20 |
-| ≥ 21 Tage | 801 | 653 (82 %) | 21 | 57 |
+| < 7 Tage | 92 | 77 (84 %) | 6 | 17 |
+| 7–20 Tage | 164 | 137 (84 %) | 7 | 18 |
+| ≥ 21 Tage | 825 | 679 (82 %) | 21 | 57 |
 
-Events mit Termin bis heute: 66, davon vor dem Termin abgerufen: 56 (85 %).
+Events mit Termin bis heute: 161, davon vor dem Termin abgerufen: 136 (84 %).
 
 ## Reaktion auf lastmod-Aenderungen (Googlebot)
 
-Geänderte URLs: 434, danach erneut abgerufen: 209, Median 511 Std.
+Geänderte URLs: 440, danach erneut abgerufen: 239, Median 258 Std.
 
