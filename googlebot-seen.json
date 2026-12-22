@@ -11,12 +11,6 @@
 "g_first": "2026-12-21T01:00:00Z",
 "g_last": "2026-12-21T08:00:00Z"
 },
-"/de/berlin/events/electro/21-12-26/electric-monday-christmas-party-kitkat-club": {
-"b_first": "2026-12-20T20:00:00Z",
-"b_last": "2026-12-21T07:00:00Z",
-"g_first": "2026-12-20T19:00:00Z",
-"g_last": "2026-12-21T00:00:00Z"
-},
 "/de/berlin/events/electro/22-12-26/smash-hart-tuesday-rave-garden": {
 "b_first": "2026-11-09T21:00:00Z",
 "b_last": "2026-11-09T21:00:00Z",
@@ -27,7 +21,7 @@
 "b_first": "2026-12-12T06:00:00Z",
 "b_last": "2026-12-12T06:00:00Z",
 "g_first": "2026-12-16T22:00:00Z",
-"g_last": "2026-12-20T00:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/electro/23-12-26/signals-5-tickets-with-paul-meier-melushka-pagan": {
 "b_first": "2026-12-20T20:00:00Z",
@@ -101,13 +95,13 @@
 },
 "/de/berlin/events/electro/29-12-26/the-unknown": {
 "b_first": "2026-12-12T06:00:00Z",
-"b_last": "2026-12-12T06:00:00Z",
+"b_last": "2026-12-22T01:00:00Z",
 "g_first": "2026-12-17T02:00:00Z",
 "g_last": "2026-12-17T02:00:00Z"
 },
 "/de/berlin/events/electro/30-12-26/symbiotikka-at-kitkat-club-berlin": {
 "b_first": "2026-12-18T07:00:00Z",
-"b_last": "2026-12-18T07:00:00Z",
+"b_last": "2026-12-21T17:00:00Z",
 "g_first": "2026-12-18T03:00:00Z",
 "g_last": "2026-12-18T03:00:00Z"
 },
@@ -121,7 +115,7 @@
 "b_first": "2026-10-07T10:00:00Z",
 "b_last": "2026-12-21T02:00:00Z",
 "g_first": "2026-10-14T19:00:00Z",
-"g_last": "2026-12-21T00:00:00Z"
+"g_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/halloween/808": {
 "b_first": "2026-10-29T03:00:00Z",
@@ -133,13 +127,13 @@
 "b_first": "2026-10-08T11:00:00Z",
 "b_last": "2026-12-18T06:00:00Z",
 "g_first": "2026-10-09T13:00:00Z",
-"g_last": "2026-12-12T10:00:00Z"
+"g_last": "2026-12-21T15:00:00Z"
 },
 "/de/berlin/events/halloween/808/31-10-2026": {
 "b_first": "2026-10-08T19:00:00Z",
 "b_last": "2026-11-24T14:00:00Z",
 "g_first": "2026-10-20T11:00:00Z",
-"g_last": "2026-12-18T23:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/de/berlin/events/halloween/about-blank": {
 "b_first": "2026-10-27T11:00:00Z",
@@ -175,13 +169,13 @@
 "b_first": "2026-10-11T20:00:00Z",
 "b_last": "2026-11-24T08:00:00Z",
 "g_first": "2026-10-11T20:00:00Z",
-"g_last": "2026-12-21T06:00:00Z"
+"g_last": "2026-12-21T16:00:00Z"
 },
 "/de/berlin/events/halloween/amano-grand-central/31-10-2026": {
 "b_first": "2026-10-11T20:00:00Z",
 "b_last": "2026-12-21T10:00:00Z",
 "g_first": "2026-10-11T20:00:00Z",
-"g_last": "2026-12-14T03:00:00Z"
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/de/berlin/events/halloween/anlegestelle-tegelgreenwichpromenade": {
 "b_first": "2026-10-20T13:00:00Z",
@@ -191,15 +185,15 @@
 },
 "/de/berlin/events/halloween/aqua-hofe": {
 "b_first": "2026-10-10T10:00:00Z",
-"b_last": "2026-12-19T23:00:00Z",
+"b_last": "2026-12-22T08:00:00Z",
 "g_first": "2026-10-12T15:00:00Z",
 "g_last": "2026-12-15T01:00:00Z"
 },
 "/de/berlin/events/halloween/artisma-eventstudio": {
 "b_first": "2026-10-21T11:00:00Z",
-"b_last": "2026-11-30T09:00:00Z",
+"b_last": "2026-12-21T17:00:00Z",
 "g_first": "2026-10-21T13:00:00Z",
-"g_last": "2026-12-20T00:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/halloween/badehaus": {
 "b_first": "2026-10-11T17:00:00Z",
@@ -229,11 +223,11 @@
 "b_first": "2026-10-07T23:00:00Z",
 "b_last": "2026-12-21T00:00:00Z",
 "g_first": "2026-10-07T10:00:00Z",
-"g_last": "2026-12-21T09:00:00Z"
+"g_last": "2026-12-22T09:00:00Z"
 },
 "/de/berlin/events/halloween/bricks/30-10-2026": {
 "b_first": "2026-10-19T07:00:00Z",
-"b_last": "2026-12-05T16:00:00Z",
+"b_last": "2026-12-22T04:00:00Z",
 "g_first": "2026-10-13T02:00:00Z",
 "g_last": "2026-12-18T06:00:00Z"
 },
@@ -241,7 +235,7 @@
 "b_first": "2026-10-25T09:00:00Z",
 "b_last": "2026-12-03T19:00:00Z",
 "g_first": "2026-10-13T10:00:00Z",
-"g_last": "2026-12-21T08:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/de/berlin/events/halloween/carambar": {
 "b_first": "2026-10-10T12:00:00Z",
@@ -253,7 +247,7 @@
 "b_first": "2026-10-07T18:00:00Z",
 "b_last": "2026-12-14T13:00:00Z",
 "g_first": "2026-10-14T09:00:00Z",
-"g_last": "2026-12-21T10:00:00Z"
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/de/berlin/events/halloween/cherry-on-top-im-kalle-neukolln-rooftop": {
 "b_first": "2026-10-11T04:00:00Z",
@@ -277,17 +271,17 @@
 "b_first": "2026-10-08T17:00:00Z",
 "b_last": "2026-11-19T08:00:00Z",
 "g_first": "2026-10-09T13:00:00Z",
-"g_last": "2026-12-21T09:00:00Z"
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/de/berlin/events/halloween/dersim-kultur-gemeinde": {
 "b_first": "2026-10-27T08:00:00Z",
 "b_last": "2026-12-12T13:00:00Z",
 "g_first": "2026-10-27T13:00:00Z",
-"g_last": "2026-12-18T12:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/de/berlin/events/halloween/greifswalder-str.-23a163": {
 "b_first": "2026-10-26T01:00:00Z",
-"b_last": "2026-12-17T09:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-10-11T13:00:00Z",
 "g_last": "2026-12-19T09:00:00Z"
 },
@@ -323,7 +317,7 @@
 },
 "/de/berlin/events/halloween/kalle-neukolln": {
 "b_first": "2026-10-08T08:00:00Z",
-"b_last": "2026-12-19T06:00:00Z",
+"b_last": "2026-12-22T07:00:00Z",
 "g_first": "2026-10-08T12:00:00Z",
 "g_last": "2026-12-17T08:00:00Z"
 },
@@ -335,13 +329,13 @@
 },
 "/de/berlin/events/halloween/kitty-cheng-bar": {
 "b_first": "2026-10-30T18:00:00Z",
-"b_last": "2026-12-18T16:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-10-28T13:00:00Z",
-"g_last": "2026-12-12T11:00:00Z"
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/de/berlin/events/halloween/kulturbrauerei": {
 "b_first": "2026-10-13T13:00:00Z",
-"b_last": "2026-12-20T19:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-10-08T02:00:00Z",
 "g_last": "2026-12-19T06:00:00Z"
 },
@@ -349,7 +343,7 @@
 "b_first": "2026-10-10T11:00:00Z",
 "b_last": "2026-12-15T17:00:00Z",
 "g_first": "2026-10-29T19:00:00Z",
-"g_last": "2026-12-02T20:00:00Z"
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/de/berlin/events/halloween/kulturbrauerei/31-10-2026": {
 "b_first": "2026-11-01T20:00:00Z",
@@ -359,13 +353,13 @@
 },
 "/de/berlin/events/halloween/loci-loft": {
 "b_first": "2026-10-07T22:00:00Z",
-"b_last": "2026-12-20T04:00:00Z",
+"b_last": "2026-12-22T03:00:00Z",
 "g_first": "2026-10-19T16:00:00Z",
 "g_last": "2026-12-19T00:00:00Z"
 },
 "/de/berlin/events/halloween/loretta-am-wannsee": {
 "b_first": "2026-10-13T12:00:00Z",
-"b_last": "2026-12-20T13:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-10-13T12:00:00Z",
 "g_last": "2026-12-17T21:00:00Z"
 },
@@ -373,11 +367,11 @@
 "b_first": "2026-10-20T12:00:00Z",
 "b_last": "2026-12-20T03:00:00Z",
 "g_first": "2026-10-20T13:00:00Z",
-"g_last": "2026-12-12T01:00:00Z"
+"g_last": "2026-12-21T12:00:00Z"
 },
 "/de/berlin/events/halloween/maaya": {
 "b_first": "2026-10-22T09:00:00Z",
-"b_last": "2026-12-15T03:00:00Z",
+"b_last": "2026-12-21T15:00:00Z",
 "g_first": "2026-10-24T04:00:00Z",
 "g_last": "2026-12-17T00:00:00Z"
 },
@@ -385,7 +379,7 @@
 "b_first": "2026-10-17T21:00:00Z",
 "b_last": "2026-12-05T17:00:00Z",
 "g_first": "2026-10-13T01:00:00Z",
-"g_last": "2026-12-12T03:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/halloween/maaya/31-10-2026": {
 "b_first": "2026-10-23T05:00:00Z",
@@ -395,13 +389,13 @@
 },
 "/de/berlin/events/halloween/maxxim": {
 "b_first": "2026-10-26T14:00:00Z",
-"b_last": "2026-12-18T02:00:00Z",
+"b_last": "2026-12-21T14:00:00Z",
 "g_first": "2026-10-10T07:00:00Z",
-"g_last": "2026-12-19T08:00:00Z"
+"g_last": "2026-12-21T21:00:00Z"
 },
 "/de/berlin/events/halloween/maxxim/30-10-2026": {
 "b_first": "2026-10-25T12:00:00Z",
-"b_last": "2026-12-21T06:00:00Z",
+"b_last": "2026-12-22T06:00:00Z",
 "g_first": "2026-10-28T14:00:00Z",
 "g_last": "2026-12-17T20:00:00Z"
 },
@@ -415,11 +409,11 @@
 "b_first": "2026-10-20T21:00:00Z",
 "b_last": "2026-12-15T09:00:00Z",
 "g_first": "2026-10-17T23:00:00Z",
-"g_last": "2026-12-17T20:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/halloween/mio": {
 "b_first": "2026-10-10T22:00:00Z",
-"b_last": "2026-12-20T03:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-10-09T20:00:00Z",
 "g_last": "2026-12-18T12:00:00Z"
 },
@@ -427,25 +421,25 @@
 "b_first": "2026-10-09T11:00:00Z",
 "b_last": "2026-12-15T16:00:00Z",
 "g_first": "2026-10-09T12:00:00Z",
-"g_last": "2026-12-21T04:00:00Z"
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/de/berlin/events/halloween/napoleon-komplex": {
 "b_first": "2026-10-10T00:00:00Z",
 "b_last": "2026-12-20T18:00:00Z",
 "g_first": "2026-10-19T05:00:00Z",
-"g_last": "2026-12-18T02:00:00Z"
+"g_last": "2026-12-21T18:00:00Z"
 },
 "/de/berlin/events/halloween/napoleon-komplex/30-10-2026": {
 "b_first": "2026-10-19T06:00:00Z",
-"b_last": "2026-12-16T17:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
 "g_first": "2026-10-25T08:00:00Z",
-"g_last": "2026-12-17T20:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/halloween/napoleon-komplex/31-10-2026": {
 "b_first": "2026-10-11T03:00:00Z",
 "b_last": "2026-12-20T08:00:00Z",
 "g_first": "2026-10-24T08:00:00Z",
-"g_last": "2026-12-17T20:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/halloween/narva-lounge": {
 "b_first": "2026-10-18T05:00:00Z",
@@ -457,19 +451,19 @@
 "b_first": "2026-10-07T20:00:00Z",
 "b_last": "2026-12-20T03:00:00Z",
 "g_first": "2026-10-24T08:00:00Z",
-"g_last": "2026-12-18T07:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/de/berlin/events/halloween/paradise-club/30-10-2026": {
 "b_first": "2026-10-07T22:00:00Z",
 "b_last": "2026-11-27T20:00:00Z",
 "g_first": "2026-10-15T16:00:00Z",
-"g_last": "2026-12-16T03:00:00Z"
+"g_last": "2026-12-21T15:00:00Z"
 },
 "/de/berlin/events/halloween/paradise-club/31-10-2026": {
 "b_first": "2026-10-07T19:00:00Z",
-"b_last": "2026-12-21T07:00:00Z",
+"b_last": "2026-12-22T09:00:00Z",
 "g_first": "2026-10-20T02:00:00Z",
-"g_last": "2026-12-20T16:00:00Z"
+"g_last": "2026-12-22T08:00:00Z"
 },
 "/de/berlin/events/halloween/pirates": {
 "b_first": "2026-10-16T12:00:00Z",
@@ -481,13 +475,13 @@
 "b_first": "2026-10-13T09:00:00Z",
 "b_last": "2026-12-11T19:00:00Z",
 "g_first": "2026-10-11T11:00:00Z",
-"g_last": "2026-12-12T03:00:00Z"
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/de/berlin/events/halloween/pirates/31-10-2026": {
 "b_first": "2026-10-11T23:00:00Z",
-"b_last": "2026-12-20T03:00:00Z",
+"b_last": "2026-12-22T09:00:00Z",
 "g_first": "2026-10-09T18:00:00Z",
-"g_last": "2026-12-19T05:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/de/berlin/events/halloween/roll26": {
 "b_first": "2026-10-08T03:00:00Z",
@@ -503,7 +497,7 @@
 },
 "/de/berlin/events/halloween/sisyphos": {
 "b_first": "2026-10-16T12:00:00Z",
-"b_last": "2026-12-20T19:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-10-16T16:00:00Z",
 "g_last": "2026-12-20T15:00:00Z"
 },
@@ -511,13 +505,13 @@
 "b_first": "2026-10-15T13:00:00Z",
 "b_last": "2026-12-11T23:00:00Z",
 "g_first": "2026-10-15T12:00:00Z",
-"g_last": "2026-12-13T10:00:00Z"
+"g_last": "2026-12-22T03:00:00Z"
 },
 "/de/berlin/events/halloween/spindler-klatt": {
 "b_first": "2026-10-08T07:00:00Z",
 "b_last": "2026-12-18T15:00:00Z",
 "g_first": "2026-10-10T02:00:00Z",
-"g_last": "2026-12-21T10:00:00Z"
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/de/berlin/events/halloween/spindler-klatt/30-10-2026": {
 "b_first": "2026-10-08T06:00:00Z",
@@ -527,13 +521,13 @@
 },
 "/de/berlin/events/halloween/spindler-klatt/31-10-2026": {
 "b_first": "2026-10-07T15:00:00Z",
-"b_last": "2026-12-19T01:00:00Z",
+"b_last": "2026-12-22T01:00:00Z",
 "g_first": "2026-10-29T14:00:00Z",
-"g_last": "2026-12-17T21:00:00Z"
+"g_last": "2026-12-21T13:00:00Z"
 },
 "/de/berlin/events/halloween/suss-war-gestern": {
 "b_first": "2026-11-01T20:00:00Z",
-"b_last": "2026-12-20T10:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-10-19T07:00:00Z",
 "g_last": "2026-12-16T21:00:00Z"
 },
@@ -543,7 +537,7 @@
 },
 "/de/berlin/events/halloween/suss-war-gestern/31-10-2026": {
 "b_first": "2026-10-11T23:00:00Z",
-"b_last": "2026-12-19T19:00:00Z",
+"b_last": "2026-12-22T07:00:00Z",
 "g_first": "2026-10-30T18:00:00Z",
 "g_last": "2026-12-19T17:00:00Z"
 },
@@ -555,7 +549,7 @@
 },
 "/de/berlin/events/halloween/the-door": {
 "b_first": "2026-10-13T12:00:00Z",
-"b_last": "2026-12-16T10:00:00Z",
+"b_last": "2026-12-21T21:00:00Z",
 "g_first": "2026-10-14T17:00:00Z",
 "g_last": "2026-12-01T02:00:00Z"
 },
@@ -563,11 +557,11 @@
 "b_first": "2026-10-13T12:00:00Z",
 "b_last": "2026-12-13T09:00:00Z",
 "g_first": "2026-10-13T12:00:00Z",
-"g_last": "2026-12-21T11:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/de/berlin/events/halloween/the-door/31-10-2026": {
 "b_first": "2026-10-13T08:00:00Z",
-"b_last": "2026-12-21T04:00:00Z",
+"b_last": "2026-12-22T04:00:00Z",
 "g_first": "2026-10-13T12:00:00Z",
 "g_last": "2026-12-03T15:00:00Z"
 },
@@ -591,13 +585,13 @@
 },
 "/de/berlin/events/halloween/zapfwerk-grobeeren": {
 "b_first": "2026-10-12T19:00:00Z",
-"b_last": "2026-12-19T00:00:00Z",
+"b_last": "2026-12-21T12:00:00Z",
 "g_first": "2026-10-12T20:00:00Z",
 "g_last": "2026-12-17T20:00:00Z"
 },
 "/de/berlin/events/halloween/zita-club456": {
 "b_first": "2026-10-15T12:00:00Z",
-"b_last": "2026-12-08T09:00:00Z",
+"b_last": "2026-12-22T05:00:00Z",
 "g_first": "2026-10-15T12:00:00Z",
 "g_last": "2026-12-18T10:00:00Z"
 },
@@ -606,6 +600,12 @@
 "b_last": "2026-12-19T00:00:00Z",
 "g_first": "2026-10-19T13:00:00Z",
 "g_last": "2026-12-10T03:00:00Z"
+},
+"/de/berlin/events/party/01-01-27/808-new-years-rave-the-night-after": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T21:00:00Z",
+"g_last": "2026-12-21T21:00:00Z"
 },
 "/de/berlin/events/party/01-01-27/carambar-friday": {
 "b_first": "2026-12-04T07:00:00Z",
@@ -625,7 +625,7 @@
 },
 "/de/berlin/events/party/01-01-27/i-cant-stop-dancing-party": {
 "b_first": "2026-12-10T04:00:00Z",
-"b_last": "2026-12-10T04:00:00Z",
+"b_last": "2026-12-22T01:00:00Z",
 "g_first": "2026-12-10T14:00:00Z",
 "g_last": "2026-12-10T17:00:00Z"
 },
@@ -646,6 +646,18 @@
 "/de/berlin/events/party/01-02-27/monday-nite-club": {
 "b_first": "2026-12-19T16:00:00Z",
 "b_last": "2026-12-19T16:00:00Z"
+},
+"/de/berlin/events/party/02-01-27/2027er-party-kick-off": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T22:00:00Z",
+"g_last": "2026-12-21T22:00:00Z"
+},
+"/de/berlin/events/party/02-01-27/808-new-years-rave-the-night-after-after": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T21:00:00Z",
+"g_last": "2026-12-21T21:00:00Z"
 },
 "/de/berlin/events/party/02-01-27/80er-jahre-fest": {
 "b_first": "2026-12-04T07:00:00Z",
@@ -673,9 +685,9 @@
 },
 "/de/berlin/events/party/02-01-27/kalin-brothers-first-time-in-berlin-mad-series": {
 "b_first": "2026-12-18T07:00:00Z",
-"b_last": "2026-12-20T20:00:00Z",
+"b_last": "2026-12-22T03:00:00Z",
 "g_first": "2026-12-18T01:00:00Z",
-"g_last": "2026-12-18T01:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/party/02-01-27/ma-baker-party": {
 "b_first": "2026-12-16T00:00:00Z",
@@ -727,7 +739,9 @@
 },
 "/de/berlin/events/party/03-02-27/queens-night-icy": {
 "b_first": "2026-12-18T14:00:00Z",
-"b_last": "2026-12-18T14:00:00Z"
+"b_last": "2026-12-18T14:00:00Z",
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/party/04-01-27/monday-nite-club": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -752,6 +766,10 @@
 "b_last": "2026-12-20T21:00:00Z",
 "g_first": "2026-12-17T10:00:00Z",
 "g_last": "2026-12-17T10:00:00Z"
+},
+"/de/berlin/events/party/05-02-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/05-02-27/wknd-x-operator": {
 "b_first": "2026-12-08T00:00:00Z",
@@ -787,6 +805,10 @@
 "g_first": "2026-12-17T16:00:00Z",
 "g_last": "2026-12-17T16:00:00Z"
 },
+"/de/berlin/events/party/06-02-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/06-02-27/small-great-house-saisoneroffnung-2027-mit-jimpster-und-sven-weisemann": {
 "b_first": "2026-12-12T06:00:00Z",
 "b_last": "2026-12-12T06:00:00Z",
@@ -807,7 +829,7 @@
 },
 "/de/berlin/events/party/07-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
-"b_last": "2026-12-17T18:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-12-17T20:00:00Z",
 "g_last": "2026-12-17T21:00:00Z"
 },
@@ -823,9 +845,15 @@
 "g_first": "2026-12-17T19:00:00Z",
 "g_last": "2026-12-21T08:00:00Z"
 },
+"/de/berlin/events/party/07-01-27/tausend-electronica-hideo": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/07-02-27/the-sunday-club": {
 "b_first": "2026-12-19T15:00:00Z",
-"b_last": "2026-12-19T15:00:00Z"
+"b_last": "2026-12-19T15:00:00Z",
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/party/08-01-27/any-given-friday": {
 "b_first": "2026-12-21T01:00:00Z",
@@ -833,7 +861,7 @@
 },
 "/de/berlin/events/party/08-01-27/barhopping-pelz-singles-berlin": {
 "g_first": "2026-11-19T21:00:00Z",
-"g_last": "2026-11-19T22:00:00Z"
+"g_last": "2026-12-21T14:00:00Z"
 },
 "/de/berlin/events/party/08-01-27/carambar-friday": {
 "b_first": "2026-12-04T07:00:00Z",
@@ -846,6 +874,12 @@
 "b_last": "2026-12-13T21:00:00Z",
 "g_first": "2026-12-05T05:00:00Z",
 "g_last": "2026-12-20T19:00:00Z"
+},
+"/de/berlin/events/party/08-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T20:00:00Z",
+"g_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/08-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
@@ -887,6 +921,12 @@
 "g_first": "2026-12-05T09:00:00Z",
 "g_last": "2026-12-05T10:00:00Z"
 },
+"/de/berlin/events/party/09-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
+},
 "/de/berlin/events/party/09-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
 "b_last": "2026-12-17T18:00:00Z",
@@ -903,7 +943,7 @@
 "b_first": "2026-11-08T08:00:00Z",
 "b_last": "2026-11-20T18:00:00Z",
 "g_first": "2026-11-21T10:00:00Z",
-"g_last": "2026-12-06T12:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/de/berlin/events/party/09-01-27/sodalicious": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -967,6 +1007,10 @@
 "g_first": "2026-12-14T16:00:00Z",
 "g_last": "2026-12-17T10:00:00Z"
 },
+"/de/berlin/events/party/12-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/12-01-27/far-out-after-work": {
 "b_first": "2026-12-07T01:00:00Z",
 "b_last": "2026-12-10T18:00:00Z",
@@ -978,6 +1022,10 @@
 "b_last": "2026-12-17T02:00:00Z",
 "g_first": "2026-12-18T01:00:00Z",
 "g_last": "2026-12-18T01:00:00Z"
+},
+"/de/berlin/events/party/12-02-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/12-02-27/wknd-x-stuck-in-space-berlinale-miguel-b-day-bash": {
 "b_first": "2026-12-14T06:00:00Z",
@@ -991,9 +1039,13 @@
 "g_first": "2026-11-12T02:00:00Z",
 "g_last": "2026-11-12T02:00:00Z"
 },
+"/de/berlin/events/party/13-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-22T06:00:00Z"
+},
 "/de/berlin/events/party/13-01-27/feier-zum-neuen-jahr-oder-katerparty": {
 "b_first": "2026-12-10T04:00:00Z",
-"b_last": "2026-12-15T19:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
 "g_first": "2026-12-17T22:00:00Z",
 "g_last": "2026-12-17T22:00:00Z"
 },
@@ -1002,6 +1054,10 @@
 "b_last": "2026-12-13T10:00:00Z",
 "g_first": "2026-12-11T20:00:00Z",
 "g_last": "2026-12-11T20:00:00Z"
+},
+"/de/berlin/events/party/13-02-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/13-02-27/heartbreaks-promises-valentines-day": {
 "b_first": "2026-12-15T04:00:00Z",
@@ -1027,6 +1083,10 @@
 "g_first": "2026-12-09T15:00:00Z",
 "g_last": "2026-12-09T15:00:00Z"
 },
+"/de/berlin/events/party/14-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/14-01-27/chromante-with-chroma-friends": {
 "b_first": "2026-11-16T12:00:00Z",
 "b_last": "2026-11-19T15:00:00Z"
@@ -1041,11 +1101,25 @@
 "b_first": "2026-12-16T22:00:00Z",
 "b_last": "2026-12-16T22:00:00Z",
 "g_first": "2026-12-17T19:00:00Z",
-"g_last": "2026-12-17T19:00:00Z"
+"g_last": "2026-12-21T23:00:00Z"
 },
 "/de/berlin/events/party/14-02-27/the-sunday-club": {
 "b_first": "2026-12-19T15:00:00Z",
 "b_last": "2026-12-19T15:00:00Z"
+},
+"/de/berlin/events/party/15-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/de/berlin/events/party/15-01-27/boris-grebenshchikov-und-die-band-aquarium": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/de/berlin/events/party/15-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/party/15-01-27/famous-friday": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -1069,6 +1143,16 @@
 "b_first": "2026-12-19T16:00:00Z",
 "b_last": "2026-12-19T16:00:00Z"
 },
+"/de/berlin/events/party/16-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/de/berlin/events/party/16-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T00:00:00Z"
+},
 "/de/berlin/events/party/16-01-27/millenium-memories": {
 "b_first": "2026-12-01T07:00:00Z",
 "b_last": "2026-12-15T04:00:00Z"
@@ -1090,6 +1174,10 @@
 "b_last": "2026-12-16T22:00:00Z",
 "g_first": "2026-12-17T20:00:00Z",
 "g_last": "2026-12-19T03:00:00Z"
+},
+"/de/berlin/events/party/17-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/17-01-27/grune-woche-special-the-sunday-club": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -1137,6 +1225,10 @@
 "g_first": "2026-12-15T19:00:00Z",
 "g_last": "2026-12-15T19:00:00Z"
 },
+"/de/berlin/events/party/19-02-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/19-02-27/wepa-bunny": {
 "b_first": "2026-12-21T01:00:00Z",
 "b_last": "2026-12-21T01:00:00Z"
@@ -1155,6 +1247,14 @@
 "g_first": "2026-12-11T17:00:00Z",
 "g_last": "2026-12-11T17:00:00Z"
 },
+"/de/berlin/events/party/20-02-27/avaion": {
+"b_first": "2026-12-22T02:00:00Z",
+"b_last": "2026-12-22T02:00:00Z"
+},
+"/de/berlin/events/party/20-02-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-22T02:00:00Z",
+"b_last": "2026-12-22T02:00:00Z"
+},
 "/de/berlin/events/party/21-01-27/best-mistake-kitty-cheng": {
 "b_first": "2026-12-09T00:00:00Z",
 "b_last": "2026-12-16T22:00:00Z",
@@ -1167,29 +1267,23 @@
 "g_first": "2026-11-23T20:00:00Z",
 "g_last": "2026-11-23T21:00:00Z"
 },
+"/de/berlin/events/party/21-01-27/lana-del-rave-a-prayer-for-stove": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/21-01-27/soda-social-club": {
 "b_first": "2026-12-16T22:00:00Z",
 "b_last": "2026-12-16T22:00:00Z",
 "g_first": "2026-12-17T19:00:00Z",
 "g_last": "2026-12-18T02:00:00Z"
 },
-"/de/berlin/events/party/21-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
-"b_first": "2026-10-24T20:00:00Z",
-"b_last": "2026-12-14T00:00:00Z",
-"g_first": "2026-12-20T06:00:00Z",
-"g_last": "2026-12-20T06:00:00Z"
+"/de/berlin/events/party/21-01-27/sssmile-afterhour-vinyl-special": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
-"/de/berlin/events/party/21-12-26/monday-nite-club": {
-"b_first": "2026-12-18T10:00:00Z",
-"b_last": "2026-12-18T10:00:00Z",
-"g_first": "2026-12-03T05:00:00Z",
-"g_last": "2026-12-21T09:00:00Z"
-},
-"/de/berlin/events/party/21-12-26/singularitat": {
-"b_first": "2026-11-18T19:00:00Z",
-"b_last": "2026-12-18T00:00:00Z",
-"g_first": "2026-11-19T00:00:00Z",
-"g_last": "2026-12-21T09:00:00Z"
+"/de/berlin/events/party/22-01-27/any-given-friday": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/22-01-27/beruhmter-freitag": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -1197,9 +1291,17 @@
 },
 "/de/berlin/events/party/22-01-27/dancing-queen": {
 "b_first": "2026-12-01T07:00:00Z",
-"b_last": "2026-12-16T22:00:00Z",
+"b_last": "2026-12-21T14:00:00Z",
 "g_first": "2026-12-17T06:00:00Z",
 "g_last": "2026-12-17T06:00:00Z"
+},
+"/de/berlin/events/party/22-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/de/berlin/events/party/22-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/22-01-27/wknd-x-move-roof-2027-opening-series": {
 "b_first": "2026-11-23T00:00:00Z",
@@ -1223,7 +1325,7 @@
 "b_first": "2026-12-09T00:00:00Z",
 "b_last": "2026-12-12T12:00:00Z",
 "g_first": "2026-12-17T18:00:00Z",
-"g_last": "2026-12-19T00:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/party/22-12-26/klubkneipe-x-dienstag-ritual-high-on-life-workshop": {
 "b_first": "2026-11-28T00:00:00Z",
@@ -1235,13 +1337,23 @@
 "b_first": "2026-12-20T20:00:00Z",
 "b_last": "2026-12-20T20:00:00Z",
 "g_first": "2026-12-20T19:00:00Z",
-"g_last": "2026-12-21T06:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
+},
+"/de/berlin/events/party/22-12-26/switch": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
+"g_first": "2026-12-21T22:00:00Z",
+"g_last": "2026-12-21T22:00:00Z"
 },
 "/de/berlin/events/party/23-01-27/call-me-maybe-2000s-2010s-pop-party": {
 "b_first": "2026-12-01T07:00:00Z",
 "b_last": "2026-12-13T13:00:00Z",
 "g_first": "2026-12-17T01:00:00Z",
 "g_last": "2026-12-20T11:00:00Z"
+},
+"/de/berlin/events/party/23-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/23-01-27/heads-up-high-reggaedancehall-nacht-brainfac-geburtstagsspecial": {
 "b_first": "2026-12-17T18:00:00Z",
@@ -1253,21 +1365,29 @@
 "b_first": "2026-11-28T00:00:00Z",
 "b_last": "2026-12-09T00:00:00Z",
 "g_first": "2026-12-16T11:00:00Z",
-"g_last": "2026-12-19T07:00:00Z"
+"g_last": "2026-12-21T16:00:00Z"
 },
 "/de/berlin/events/party/23-01-27/salsa-on2-introduction-to-new-york-style-workshop": {
 "g_first": "2026-12-15T20:00:00Z",
 "g_last": "2026-12-15T20:00:00Z"
 },
+"/de/berlin/events/party/23-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/23-01-27/sodalicious": {
 "b_first": "2026-12-16T22:00:00Z",
-"b_last": "2026-12-16T22:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
 "g_first": "2026-12-17T22:00:00Z",
 "g_last": "2026-12-17T22:00:00Z"
 },
+"/de/berlin/events/party/23-01-27/standige-vertretung-loss-mer-singe": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/23-01-27/twilight-zone-by-omzone-konzert-trifft-rave": {
 "b_first": "2026-12-16T00:00:00Z",
-"b_last": "2026-12-20T12:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-12-16T19:00:00Z",
 "g_last": "2026-12-16T19:00:00Z"
 },
@@ -1279,15 +1399,19 @@
 },
 "/de/berlin/events/party/23-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
 "b_first": "2026-10-26T22:00:00Z",
-"b_last": "2026-12-20T13:00:00Z",
+"b_last": "2026-12-22T08:00:00Z",
 "g_first": "2026-11-27T19:00:00Z",
 "g_last": "2026-12-21T01:00:00Z"
+},
+"/de/berlin/events/party/23-12-26/100-gramm-lounge-fancy-drinks-and-lovlely-people": {
+"g_first": "2026-12-22T06:00:00Z",
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/de/berlin/events/party/23-12-26/beer-pong-night": {
 "b_first": "2026-11-05T12:00:00Z",
 "b_last": "2026-12-18T12:00:00Z",
 "g_first": "2026-11-06T02:00:00Z",
-"g_last": "2026-12-11T23:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/de/berlin/events/party/23-12-26/clubraum-16plus-party-chaos-weihnachtsspecial": {
 "b_first": "2026-12-14T22:00:00Z",
@@ -1297,7 +1421,9 @@
 },
 "/de/berlin/events/party/23-12-26/lilith-5-vorverkauf": {
 "b_first": "2026-12-20T20:00:00Z",
-"b_last": "2026-12-20T20:00:00Z"
+"b_last": "2026-12-20T20:00:00Z",
+"g_first": "2026-12-22T06:00:00Z",
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/de/berlin/events/party/23-12-26/mittendrin-with-julian-moritz": {
 "g_first": "2026-11-13T09:00:00Z",
@@ -1311,9 +1437,15 @@
 },
 "/de/berlin/events/party/23-12-26/salsa-bachata-after-work": {
 "b_first": "2026-10-24T06:00:00Z",
-"b_last": "2026-12-20T22:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-10-24T14:00:00Z",
 "g_last": "2026-12-10T09:00:00Z"
+},
+"/de/berlin/events/party/23-12-26/velvet": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/de/berlin/events/party/24-01-27/elysium-the-drag-show": {
 "b_first": "2026-12-10T04:00:00Z",
@@ -1326,6 +1458,10 @@
 "b_last": "2026-11-26T21:00:00Z",
 "g_first": "2026-11-25T11:00:00Z",
 "g_last": "2026-12-01T16:00:00Z"
+},
+"/de/berlin/events/party/24-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/24-01-27/soda-social-club": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -1351,7 +1487,9 @@
 },
 "/de/berlin/events/party/24-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T02:00:00Z"
 },
 "/de/berlin/events/party/24-12-26/kiss-me-xmas": {
 "b_first": "2026-11-21T17:00:00Z",
@@ -1367,9 +1505,19 @@
 },
 "/de/berlin/events/party/24-12-26/sssmile-afterhour": {
 "b_first": "2026-11-20T19:00:00Z",
-"b_last": "2026-12-20T23:00:00Z",
+"b_last": "2026-12-22T01:00:00Z",
 "g_first": "2026-12-03T02:00:00Z",
 "g_last": "2026-12-20T06:00:00Z"
+},
+"/de/berlin/events/party/24-12-26/x-mas-free-entry": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
+},
+"/de/berlin/events/party/25-01-27/abba-gold-the-concert-show-emotion": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/25-01-27/monday-nite-club": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -1381,7 +1529,7 @@
 "b_first": "2026-11-12T13:00:00Z",
 "b_last": "2026-12-19T13:00:00Z",
 "g_first": "2026-11-12T19:00:00Z",
-"g_last": "2026-12-21T01:00:00Z"
+"g_last": "2026-12-22T08:00:00Z"
 },
 "/de/berlin/events/party/25-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
 "b_first": "2026-10-28T18:00:00Z",
@@ -1423,13 +1571,25 @@
 },
 "/de/berlin/events/party/25-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-22T02:00:00Z"
 },
 "/de/berlin/events/party/25-12-26/santa-ana-x-808": {
 "b_first": "2026-12-02T05:00:00Z",
 "b_last": "2026-12-11T20:00:00Z",
 "g_first": "2026-12-01T21:00:00Z",
 "g_last": "2026-12-08T22:00:00Z"
+},
+"/de/berlin/events/party/25-12-26/x-mas-friday": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
+},
+"/de/berlin/events/party/26-01-27/abba-gold-the-concert-show-emotion": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/26-01-27/far-out-after-work": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -1497,7 +1657,9 @@
 },
 "/de/berlin/events/party/26-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-22T02:00:00Z"
 },
 "/de/berlin/events/party/26-12-26/latin-x-hip-hop35": {
 "b_first": "2026-12-17T17:00:00Z",
@@ -1510,6 +1672,18 @@
 "b_last": "2026-12-18T14:00:00Z",
 "g_first": "2026-11-26T10:00:00Z",
 "g_last": "2026-11-26T10:00:00Z"
+},
+"/de/berlin/events/party/26-12-26/malle-ist-nur-einmal-zwischen-den-jahrn": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-22T11:00:00Z",
+"g_last": "2026-12-22T11:00:00Z"
+},
+"/de/berlin/events/party/26-12-26/matrix": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
+"g_first": "2026-12-22T03:00:00Z",
+"g_last": "2026-12-22T03:00:00Z"
 },
 "/de/berlin/events/party/26-12-26/perreo-galactiko-christimas-edition": {
 "b_first": "2026-11-18T21:00:00Z",
@@ -1525,7 +1699,7 @@
 },
 "/de/berlin/events/party/26-12-26/rebel-yell-love-the-80s-xmas-edition": {
 "b_first": "2026-12-09T00:00:00Z",
-"b_last": "2026-12-09T00:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-12-09T00:00:00Z",
 "g_last": "2026-12-09T00:00:00Z"
 },
@@ -1545,7 +1719,7 @@
 "b_first": "2026-12-04T00:00:00Z",
 "b_last": "2026-12-12T15:00:00Z",
 "g_first": "2026-12-17T09:00:00Z",
-"g_last": "2026-12-20T00:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/party/26-12-26/sodalicious-weihnachtsspecial": {
 "b_first": "2026-12-15T04:00:00Z",
@@ -1579,6 +1753,12 @@
 "g_first": "2026-11-23T20:00:00Z",
 "g_last": "2026-11-30T18:00:00Z"
 },
+"/de/berlin/events/party/27-12-26/legacy": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
+"g_first": "2026-12-22T09:00:00Z",
+"g_last": "2026-12-22T09:00:00Z"
+},
 "/de/berlin/events/party/27-12-26/morgen-ist-herzschmerz-party": {
 "b_first": "2026-11-16T20:00:00Z",
 "b_last": "2026-11-20T03:00:00Z",
@@ -1595,7 +1775,7 @@
 "b_first": "2026-12-02T01:00:00Z",
 "b_last": "2026-12-17T18:00:00Z",
 "g_first": "2026-12-03T06:00:00Z",
-"g_last": "2026-12-21T04:00:00Z"
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/de/berlin/events/party/27-12-26/soda-social-club": {
 "b_first": "2026-11-12T03:00:00Z",
@@ -1627,23 +1807,35 @@
 "g_first": "2026-12-17T20:00:00Z",
 "g_last": "2026-12-20T16:00:00Z"
 },
+"/de/berlin/events/party/28-01-27/sssmile-afterhour": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/28-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
 "b_first": "2026-10-31T04:00:00Z",
 "b_last": "2026-10-31T04:00:00Z",
 "g_first": "2026-12-11T04:00:00Z",
 "g_last": "2026-12-11T04:00:00Z"
 },
+"/de/berlin/events/party/28-12-26/blaulicht-silvester-blaulicht-party": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/28-12-26/im-still-standing-party": {
 "b_first": "2026-11-16T20:00:00Z",
-"b_last": "2026-12-20T10:00:00Z",
+"b_last": "2026-12-22T07:00:00Z",
 "g_first": "2026-11-16T22:00:00Z",
-"g_last": "2026-12-06T14:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/party/28-12-26/monday-nite-club": {
 "b_first": "2026-11-19T23:00:00Z",
 "b_last": "2026-12-18T06:00:00Z",
 "g_first": "2026-11-21T22:00:00Z",
-"g_last": "2026-11-21T22:00:00Z"
+"g_last": "2026-12-22T07:00:00Z"
+},
+"/de/berlin/events/party/29-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/29-01-27/famous-friday": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -1691,9 +1883,13 @@
 },
 "/de/berlin/events/party/30-01-27/blaue-zebras-kusst-man-nicht": {
 "b_first": "2026-12-14T06:00:00Z",
-"b_last": "2026-12-14T06:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-12-14T16:00:00Z",
 "g_last": "2026-12-14T21:00:00Z"
+},
+"/de/berlin/events/party/30-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/30-01-27/goldkind-neon-district": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -1705,17 +1901,25 @@
 "b_first": "2026-12-03T11:00:00Z",
 "b_last": "2026-12-09T23:00:00Z"
 },
+"/de/berlin/events/party/30-01-27/raw-energy-tiefundton-taktstorer": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/party/30-01-27/sodalicious": {
 "b_first": "2026-12-17T02:00:00Z",
 "b_last": "2026-12-17T02:00:00Z",
 "g_first": "2026-12-17T21:00:00Z",
-"g_last": "2026-12-17T21:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/party/30-01-27/wir-lieben-die-80er-jahre-party": {
 "b_first": "2026-12-11T20:00:00Z",
 "b_last": "2026-12-19T03:00:00Z",
 "g_first": "2026-12-12T03:00:00Z",
 "g_last": "2026-12-12T03:00:00Z"
+},
+"/de/berlin/events/party/30-01-27/ziber-destiny-with-brooke-candy-live": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/party/30-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
 "b_first": "2026-10-31T07:00:00Z",
@@ -1733,7 +1937,7 @@
 },
 "/de/berlin/events/party/30-12-26/clubraum-party-ab-16-jahren-silvester-special": {
 "b_first": "2026-12-14T22:00:00Z",
-"b_last": "2026-12-18T09:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-12-15T01:00:00Z",
 "g_last": "2026-12-20T12:00:00Z"
 },
@@ -1745,7 +1949,7 @@
 },
 "/de/berlin/events/party/30-12-26/jahresausklang-wo-die-lerche-singt-neue-philharmonie-frankfurt": {
 "b_first": "2026-12-17T18:00:00Z",
-"b_last": "2026-12-17T18:00:00Z",
+"b_last": "2026-12-22T03:00:00Z",
 "g_first": "2026-12-17T22:00:00Z",
 "g_last": "2026-12-20T16:00:00Z"
 },
@@ -1757,7 +1961,7 @@
 },
 "/de/berlin/events/party/30-12-26/onyx-pre-nye-new-era": {
 "b_first": "2026-11-20T19:00:00Z",
-"b_last": "2026-12-21T01:00:00Z",
+"b_last": "2026-12-21T22:00:00Z",
 "g_first": "2026-11-20T18:00:00Z",
 "g_last": "2026-11-20T18:00:00Z"
 },
@@ -1765,11 +1969,11 @@
 "b_first": "2026-12-11T21:00:00Z",
 "b_last": "2026-12-16T06:00:00Z",
 "g_first": "2026-12-17T14:00:00Z",
-"g_last": "2026-12-17T14:00:00Z"
+"g_last": "2026-12-21T16:00:00Z"
 },
 "/de/berlin/events/party/30-12-26/tausend-live-cedric-scheibel": {
 "b_first": "2026-12-16T00:00:00Z",
-"b_last": "2026-12-21T03:00:00Z",
+"b_last": "2026-12-22T07:00:00Z",
 "g_first": "2026-12-16T05:00:00Z",
 "g_last": "2026-12-16T05:00:00Z"
 },
@@ -1803,13 +2007,17 @@
 },
 "/de/berlin/events/silvester/31-12-26": {
 "b_first": "2026-10-13T22:00:00Z",
-"b_last": "2026-12-21T09:00:00Z",
+"b_last": "2026-12-22T03:00:00Z",
 "g_first": "2026-11-28T23:00:00Z",
-"g_last": "2026-12-19T19:00:00Z"
+"g_last": "2026-12-21T20:00:00Z"
+},
+"/de/berlin/events/silvester/808": {
+"g_first": "2026-12-20T16:00:00Z",
+"g_last": "2026-12-21T02:00:00Z"
 },
 "/de/berlin/events/silvester/900yard": {
 "b_first": "2026-11-16T13:00:00Z",
-"b_last": "2026-12-21T01:00:00Z",
+"b_last": "2026-12-21T21:00:00Z",
 "g_first": "2026-11-17T17:00:00Z",
 "g_last": "2026-12-19T18:00:00Z"
 },
@@ -1821,15 +2029,21 @@
 },
 "/de/berlin/events/silvester/admiralspalast": {
 "b_first": "2026-12-17T06:00:00Z",
-"b_last": "2026-12-20T13:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-12-18T00:00:00Z",
 "g_last": "2026-12-18T00:00:00Z"
 },
 "/de/berlin/events/silvester/amano-eastside": {
 "b_first": "2026-10-18T14:00:00Z",
-"b_last": "2026-12-21T00:00:00Z",
+"b_last": "2026-12-22T08:00:00Z",
 "g_first": "2026-10-21T15:00:00Z",
-"g_last": "2026-12-16T18:00:00Z"
+"g_last": "2026-12-21T13:00:00Z"
+},
+"/de/berlin/events/silvester/amano-hotel": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T21:00:00Z",
+"g_first": "2026-12-21T09:00:00Z",
+"g_last": "2026-12-21T09:00:00Z"
 },
 "/de/berlin/events/silvester/ambassade": {
 "b_first": "2026-11-19T14:00:00Z",
@@ -1845,31 +2059,31 @@
 },
 "/de/berlin/events/silvester/ava": {
 "b_first": "2026-12-04T21:00:00Z",
-"b_last": "2026-12-21T09:00:00Z",
+"b_last": "2026-12-21T21:00:00Z",
 "g_first": "2026-12-16T04:00:00Z",
 "g_last": "2026-12-21T10:00:00Z"
 },
 "/de/berlin/events/silvester/bar-tausend": {
 "b_first": "2026-12-08T11:00:00Z",
-"b_last": "2026-12-21T00:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-12-08T18:00:00Z",
 "g_last": "2026-12-17T14:00:00Z"
 },
 "/de/berlin/events/silvester/bricks": {
 "b_first": "2026-12-03T09:00:00Z",
-"b_last": "2026-12-20T21:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-12-03T08:00:00Z",
 "g_last": "2026-12-17T06:00:00Z"
 },
 "/de/berlin/events/silvester/carambar": {
 "b_first": "2026-12-04T13:00:00Z",
-"b_last": "2026-12-21T08:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-12-02T11:00:00Z",
 "g_last": "2026-12-21T09:00:00Z"
 },
 "/de/berlin/events/silvester/cassiopeia": {
 "b_first": "2026-12-01T09:00:00Z",
-"b_last": "2026-12-21T10:00:00Z",
+"b_last": "2026-12-21T22:00:00Z",
 "g_first": "2026-12-01T11:00:00Z",
 "g_last": "2026-12-19T12:00:00Z"
 },
@@ -1883,11 +2097,11 @@
 "b_first": "2026-10-07T19:00:00Z",
 "b_last": "2026-12-20T20:00:00Z",
 "g_first": "2026-10-12T02:00:00Z",
-"g_last": "2026-12-10T06:00:00Z"
+"g_last": "2026-12-22T07:00:00Z"
 },
 "/de/berlin/events/silvester/dstrkt": {
 "b_first": "2026-12-01T18:00:00Z",
-"b_last": "2026-12-10T22:00:00Z",
+"b_last": "2026-12-21T14:00:00Z",
 "g_first": "2026-12-11T02:00:00Z",
 "g_last": "2026-12-19T10:00:00Z"
 },
@@ -1895,11 +2109,11 @@
 "b_first": "2026-12-03T08:00:00Z",
 "b_last": "2026-12-18T23:00:00Z",
 "g_first": "2026-11-30T10:00:00Z",
-"g_last": "2026-12-18T14:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/silvester/freiheit-funfzehn": {
 "b_first": "2026-12-17T18:00:00Z",
-"b_last": "2026-12-21T02:00:00Z",
+"b_last": "2026-12-22T02:00:00Z",
 "g_first": "2026-12-16T22:00:00Z",
 "g_last": "2026-12-17T01:00:00Z"
 },
@@ -1909,51 +2123,55 @@
 "g_first": "2026-10-08T20:00:00Z",
 "g_last": "2026-12-17T03:00:00Z"
 },
+"/de/berlin/events/silvester/harrys-legacy": {
+"b_first": "2026-12-21T18:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/de/berlin/events/silvester/haus-ungarn": {
 "b_first": "2026-10-07T17:00:00Z",
-"b_last": "2026-12-21T10:00:00Z",
+"b_last": "2026-12-22T09:00:00Z",
 "g_first": "2026-10-09T13:00:00Z",
-"g_last": "2026-12-17T20:00:00Z"
+"g_last": "2026-12-21T18:00:00Z"
 },
 "/de/berlin/events/silvester/havanna": {
 "b_first": "2026-11-15T17:00:00Z",
 "b_last": "2026-12-20T12:00:00Z",
 "g_first": "2026-11-17T23:00:00Z",
-"g_last": "2026-12-13T04:00:00Z"
+"g_last": "2026-12-21T15:00:00Z"
 },
 "/de/berlin/events/silvester/humboldthain": {
 "b_first": "2026-12-02T05:00:00Z",
 "b_last": "2026-12-19T01:00:00Z",
 "g_first": "2026-12-03T00:00:00Z",
-"g_last": "2026-12-17T08:00:00Z"
+"g_last": "2026-12-21T23:00:00Z"
 },
 "/de/berlin/events/silvester/kater-blau": {
 "b_first": "2026-12-03T17:00:00Z",
 "b_last": "2026-12-16T12:00:00Z",
 "g_first": "2026-12-03T20:00:00Z",
-"g_last": "2026-12-20T05:00:00Z"
+"g_last": "2026-12-22T09:00:00Z"
 },
 "/de/berlin/events/silvester/kino-union": {
 "b_first": "2026-12-04T07:00:00Z",
-"b_last": "2026-12-19T22:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-12-10T05:00:00Z",
-"g_last": "2026-12-17T12:00:00Z"
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/de/berlin/events/silvester/kitkat": {
 "b_first": "2026-12-10T02:00:00Z",
-"b_last": "2026-12-21T11:00:00Z",
+"b_last": "2026-12-21T15:00:00Z",
 "g_first": "2026-12-09T21:00:00Z",
 "g_last": "2026-12-20T16:00:00Z"
 },
 "/de/berlin/events/silvester/kitkat/31-12-2026": {
 "b_first": "2026-12-10T20:00:00Z",
-"b_last": "2026-12-21T02:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-12-10T13:00:00Z",
 "g_last": "2026-12-17T04:00:00Z"
 },
 "/de/berlin/events/silvester/kitty-cheng-bar": {
 "b_first": "2026-12-10T19:00:00Z",
-"b_last": "2026-12-17T09:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-12-09T17:00:00Z",
 "g_last": "2026-12-20T15:00:00Z"
 },
@@ -1965,13 +2183,13 @@
 },
 "/de/berlin/events/silvester/kulturbrauerei": {
 "b_first": "2026-10-07T12:00:00Z",
-"b_last": "2026-12-21T10:00:00Z",
+"b_last": "2026-12-22T03:00:00Z",
 "g_first": "2026-10-09T10:00:00Z",
 "g_last": "2026-12-21T07:00:00Z"
 },
 "/de/berlin/events/silvester/m-bia": {
 "b_first": "2026-12-04T14:00:00Z",
-"b_last": "2026-12-20T05:00:00Z",
+"b_last": "2026-12-22T06:00:00Z",
 "g_first": "2026-12-01T17:00:00Z",
 "g_last": "2026-12-21T11:00:00Z"
 },
@@ -1979,13 +2197,13 @@
 "b_first": "2026-10-29T17:00:00Z",
 "b_last": "2026-12-09T06:00:00Z",
 "g_first": "2026-10-27T22:00:00Z",
-"g_last": "2026-12-21T00:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/de/berlin/events/silvester/maxxim": {
 "b_first": "2026-11-20T15:00:00Z",
 "b_last": "2026-12-20T15:00:00Z",
 "g_first": "2026-12-02T10:00:00Z",
-"g_last": "2026-12-21T02:00:00Z"
+"g_last": "2026-12-21T16:00:00Z"
 },
 "/de/berlin/events/silvester/maxxim/31-12-2026": {
 "b_first": "2026-11-21T18:00:00Z",
@@ -1995,19 +2213,19 @@
 },
 "/de/berlin/events/silvester/metropol": {
 "b_first": "2026-10-31T14:00:00Z",
-"b_last": "2026-12-21T03:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-11-03T01:00:00Z",
 "g_last": "2026-12-16T03:00:00Z"
 },
 "/de/berlin/events/silvester/mio": {
 "b_first": "2026-12-04T03:00:00Z",
-"b_last": "2026-12-20T00:00:00Z",
+"b_last": "2026-12-21T14:00:00Z",
 "g_first": "2026-12-03T08:00:00Z",
 "g_last": "2026-12-17T06:00:00Z"
 },
 "/de/berlin/events/silvester/mokka-mitte-bar": {
 "b_first": "2026-12-09T10:00:00Z",
-"b_last": "2026-12-20T14:00:00Z",
+"b_last": "2026-12-22T09:00:00Z",
 "g_first": "2026-12-16T07:00:00Z",
 "g_last": "2026-12-16T20:00:00Z"
 },
@@ -2015,7 +2233,7 @@
 "b_first": "2026-10-08T16:00:00Z",
 "b_last": "2026-12-16T05:00:00Z",
 "g_first": "2026-10-08T11:00:00Z",
-"g_last": "2026-11-28T00:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/silvester/octogon": {
 "b_first": "2026-12-01T17:00:00Z",
@@ -2025,7 +2243,7 @@
 },
 "/de/berlin/events/silvester/oxi": {
 "b_first": "2026-12-01T16:00:00Z",
-"b_last": "2026-12-20T09:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-12-01T20:00:00Z",
 "g_last": "2026-12-17T06:00:00Z"
 },
@@ -2037,13 +2255,13 @@
 },
 "/de/berlin/events/silvester/paul-gerhardt-saal": {
 "b_first": "2026-10-07T15:00:00Z",
-"b_last": "2026-12-21T03:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-10-22T15:00:00Z",
-"g_last": "2026-12-12T15:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/de/berlin/events/silvester/pirates": {
 "b_first": "2026-10-08T09:00:00Z",
-"b_last": "2026-12-21T08:00:00Z",
+"b_last": "2026-12-22T08:00:00Z",
 "g_first": "2026-10-12T15:00:00Z",
 "g_last": "2026-12-20T08:00:00Z"
 },
@@ -2067,9 +2285,9 @@
 },
 "/de/berlin/events/silvester/quasimodo": {
 "b_first": "2026-11-12T13:00:00Z",
-"b_last": "2026-12-21T04:00:00Z",
+"b_last": "2026-12-22T02:00:00Z",
 "g_first": "2026-11-13T13:00:00Z",
-"g_last": "2026-12-21T08:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/de/berlin/events/silvester/renate": {
 "b_first": "2026-12-01T14:00:00Z",
@@ -2079,7 +2297,7 @@
 },
 "/de/berlin/events/silvester/rso": {
 "b_first": "2026-12-04T13:00:00Z",
-"b_last": "2026-12-08T17:00:00Z",
+"b_last": "2026-12-21T22:00:00Z",
 "g_first": "2026-12-02T08:00:00Z",
 "g_last": "2026-12-17T22:00:00Z"
 },
@@ -2091,7 +2309,7 @@
 },
 "/de/berlin/events/silvester/spindler-klatt": {
 "b_first": "2026-10-08T00:00:00Z",
-"b_last": "2026-12-18T20:00:00Z",
+"b_last": "2026-12-21T22:00:00Z",
 "g_first": "2026-10-07T10:00:00Z",
 "g_last": "2026-12-21T07:00:00Z"
 },
@@ -2105,23 +2323,23 @@
 "b_first": "2026-10-09T17:00:00Z",
 "b_last": "2026-12-18T21:00:00Z",
 "g_first": "2026-10-10T11:00:00Z",
-"g_last": "2026-12-21T10:00:00Z"
+"g_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/silvester/strandbad-grunau": {
 "b_first": "2026-11-24T15:00:00Z",
-"b_last": "2026-12-21T11:00:00Z",
+"b_last": "2026-12-22T07:00:00Z",
 "g_first": "2026-11-30T01:00:00Z",
-"g_last": "2026-12-20T08:00:00Z"
+"g_last": "2026-12-21T20:00:00Z"
 },
 "/de/berlin/events/silvester/the-cloud285": {
 "b_first": "2026-11-15T17:00:00Z",
-"b_last": "2026-12-12T13:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-11-16T15:00:00Z",
-"g_last": "2026-12-21T07:00:00Z"
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/de/berlin/events/silvester/the-door": {
 "b_first": "2026-10-26T13:00:00Z",
-"b_last": "2026-12-21T08:00:00Z",
+"b_last": "2026-12-22T09:00:00Z",
 "g_first": "2026-10-30T01:00:00Z",
 "g_last": "2026-12-17T15:00:00Z"
 },
@@ -2129,7 +2347,7 @@
 "b_first": "2026-11-13T20:00:00Z",
 "b_last": "2026-12-20T12:00:00Z",
 "g_first": "2026-11-13T10:00:00Z",
-"g_last": "2026-12-11T00:00:00Z"
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/de/berlin/events/silvester/tresor": {
 "b_first": "2026-12-04T16:00:00Z",
@@ -2139,7 +2357,7 @@
 },
 "/de/berlin/events/silvester/uber-arena": {
 "b_first": "2026-10-31T10:00:00Z",
-"b_last": "2026-12-20T18:00:00Z",
+"b_last": "2026-12-21T15:00:00Z",
 "g_first": "2026-10-12T13:00:00Z",
 "g_last": "2026-12-12T16:00:00Z"
 },
@@ -2161,17 +2379,11 @@
 "g_first": "2026-12-21T00:00:00Z",
 "g_last": "2026-12-21T02:00:00Z"
 },
-"/en/berlin/events/electro/21-12-26/electric-monday-christmas-party-kitkat-club": {
-"b_first": "2026-12-20T20:00:00Z",
-"b_last": "2026-12-20T20:00:00Z",
-"g_first": "2026-12-20T19:00:00Z",
-"g_last": "2026-12-20T19:00:00Z"
-},
 "/en/berlin/events/electro/22-12-26/smash-hart-tuesday-rave-garden": {
 "b_first": "2026-11-09T21:00:00Z",
 "b_last": "2026-11-09T21:00:00Z",
 "g_first": "2026-11-09T16:00:00Z",
-"g_last": "2026-12-19T11:00:00Z"
+"g_last": "2026-12-22T09:00:00Z"
 },
 "/en/berlin/events/electro/22-12-26/the-unknown": {
 "b_first": "2026-12-12T06:00:00Z",
@@ -2213,19 +2425,25 @@
 },
 "/en/berlin/events/electro/24-12-26/confluencia-xmas-edition-03": {
 "b_first": "2026-12-20T20:00:00Z",
-"b_last": "2026-12-20T20:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-12-20T22:00:00Z",
 "g_last": "2026-12-20T23:00:00Z"
 },
 "/en/berlin/events/electro/24-12-26/knusperhouse": {
+"b_first": "2026-12-21T16:00:00Z",
+"b_last": "2026-12-21T16:00:00Z",
 "g_first": "2026-12-20T23:00:00Z",
 "g_last": "2026-12-20T23:00:00Z"
 },
 "/en/berlin/events/electro/24-12-26/straff-x-mas-techno-5-until-midnight-with-ticket-": {
+"b_first": "2026-12-22T04:00:00Z",
+"b_last": "2026-12-22T04:00:00Z",
 "g_first": "2026-12-21T00:00:00Z",
 "g_last": "2026-12-21T09:00:00Z"
 },
 "/en/berlin/events/electro/25-12-26/renate-klubnacht-daytime-w-apricots-jam-italian-dance-wave": {
+"b_first": "2026-12-22T11:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-12-20T20:00:00Z",
 "g_last": "2026-12-20T20:00:00Z"
 },
@@ -2255,7 +2473,7 @@
 "b_first": "2026-10-12T08:00:00Z",
 "b_last": "2026-12-09T22:00:00Z",
 "g_first": "2026-10-14T15:00:00Z",
-"g_last": "2026-12-14T04:00:00Z"
+"g_last": "2026-12-22T04:00:00Z"
 },
 "/en/berlin/events/halloween/31-10-26": {
 "b_first": "2026-10-07T09:00:00Z",
@@ -2287,7 +2505,7 @@
 },
 "/en/berlin/events/halloween/amano-eastside/30-10-2026": {
 "b_first": "2026-10-29T05:00:00Z",
-"b_last": "2026-12-20T03:00:00Z",
+"b_last": "2026-12-21T22:00:00Z",
 "g_first": "2026-10-07T19:00:00Z",
 "g_last": "2026-11-05T02:00:00Z"
 },
@@ -2335,7 +2553,7 @@
 "b_first": "2026-10-14T04:00:00Z",
 "b_last": "2026-12-11T10:00:00Z",
 "g_first": "2026-10-23T17:00:00Z",
-"g_last": "2026-11-23T18:00:00Z"
+"g_last": "2026-12-21T18:00:00Z"
 },
 "/en/berlin/events/halloween/badehaus/30-10-2026": {
 "b_first": "2026-10-09T11:00:00Z",
@@ -2363,7 +2581,7 @@
 },
 "/en/berlin/events/halloween/bricks/30-10-2026": {
 "b_first": "2026-10-27T12:00:00Z",
-"b_last": "2026-12-19T22:00:00Z",
+"b_last": "2026-12-22T00:00:00Z",
 "g_first": "2026-10-08T09:00:00Z",
 "g_last": "2026-11-09T08:00:00Z"
 },
@@ -2385,11 +2603,11 @@
 },
 "/en/berlin/events/halloween/cherry-on-top-im-kalle-neukolln-rooftop": {
 "g_first": "2026-10-07T11:00:00Z",
-"g_last": "2026-12-13T03:00:00Z"
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/en/berlin/events/halloween/club-weekend": {
 "b_first": "2026-11-02T12:00:00Z",
-"b_last": "2026-12-20T16:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-10-29T08:00:00Z",
 "g_last": "2026-12-12T20:00:00Z"
 },
@@ -2433,7 +2651,7 @@
 "b_first": "2026-10-18T09:00:00Z",
 "b_last": "2026-12-14T16:00:00Z",
 "g_first": "2026-10-12T12:00:00Z",
-"g_last": "2026-12-21T10:00:00Z"
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/en/berlin/events/halloween/insomnia-erotic-nightclub": {
 "b_first": "2026-10-08T07:00:00Z",
@@ -2455,7 +2673,7 @@
 "b_first": "2026-11-01T04:00:00Z",
 "b_last": "2026-12-02T02:00:00Z",
 "g_first": "2026-10-28T12:00:00Z",
-"g_last": "2026-12-17T03:00:00Z"
+"g_last": "2026-12-21T14:00:00Z"
 },
 "/en/berlin/events/halloween/kulturbrauerei": {
 "b_first": "2026-11-01T10:00:00Z",
@@ -2499,7 +2717,7 @@
 },
 "/en/berlin/events/halloween/maaya/30-10-2026": {
 "b_first": "2026-10-17T19:00:00Z",
-"b_last": "2026-12-20T09:00:00Z",
+"b_last": "2026-12-22T05:00:00Z",
 "g_first": "2026-10-18T13:00:00Z",
 "g_last": "2026-12-21T07:00:00Z"
 },
@@ -2531,7 +2749,7 @@
 "b_first": "2026-10-22T07:00:00Z",
 "b_last": "2026-12-12T05:00:00Z",
 "g_first": "2026-10-18T00:00:00Z",
-"g_last": "2026-12-21T04:00:00Z"
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/en/berlin/events/halloween/mio": {
 "b_first": "2026-11-17T10:00:00Z",
@@ -2559,7 +2777,7 @@
 "b_first": "2026-10-10T09:00:00Z",
 "b_last": "2026-12-17T21:00:00Z",
 "g_first": "2026-10-14T11:00:00Z",
-"g_last": "2026-12-21T11:00:00Z"
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/en/berlin/events/halloween/narva-lounge": {
 "b_first": "2026-10-18T03:00:00Z",
@@ -2571,7 +2789,7 @@
 "b_first": "2026-10-08T05:00:00Z",
 "b_last": "2026-12-08T16:00:00Z",
 "g_first": "2026-10-21T21:00:00Z",
-"g_last": "2026-12-19T19:00:00Z"
+"g_last": "2026-12-22T08:00:00Z"
 },
 "/en/berlin/events/halloween/paradise-club/30-10-2026": {
 "b_first": "2026-10-24T20:00:00Z",
@@ -2581,7 +2799,7 @@
 },
 "/en/berlin/events/halloween/paradise-club/31-10-2026": {
 "g_first": "2026-10-24T21:00:00Z",
-"g_last": "2026-12-11T00:00:00Z"
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/en/berlin/events/halloween/pirates": {
 "b_first": "2026-11-02T08:00:00Z",
@@ -2591,7 +2809,7 @@
 },
 "/en/berlin/events/halloween/pirates/30-10-2026": {
 "b_first": "2026-11-01T13:00:00Z",
-"b_last": "2026-12-20T15:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-10-25T04:00:00Z",
 "g_last": "2026-11-30T17:00:00Z"
 },
@@ -2613,7 +2831,7 @@
 },
 "/en/berlin/events/halloween/sisyphos": {
 "b_first": "2026-10-18T08:00:00Z",
-"b_last": "2026-12-20T17:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-10-16T12:00:00Z",
 "g_last": "2026-12-19T14:00:00Z"
 },
@@ -2625,7 +2843,7 @@
 },
 "/en/berlin/events/halloween/spindler-klatt": {
 "b_first": "2026-10-31T21:00:00Z",
-"b_last": "2026-12-20T21:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
 "g_first": "2026-10-22T16:00:00Z",
 "g_last": "2026-12-07T11:00:00Z"
 },
@@ -2709,6 +2927,12 @@
 "g_first": "2026-10-19T13:00:00Z",
 "g_last": "2026-10-30T17:00:00Z"
 },
+"/en/berlin/events/party/01-01-27/808-new-years-rave-the-night-after": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T20:00:00Z",
+"g_last": "2026-12-21T20:00:00Z"
+},
 "/en/berlin/events/party/01-01-27/carambar-friday": {
 "b_first": "2026-12-04T07:00:00Z",
 "b_last": "2026-12-17T16:00:00Z",
@@ -2751,6 +2975,16 @@
 "b_first": "2026-12-21T04:00:00Z",
 "b_last": "2026-12-21T04:00:00Z"
 },
+"/en/berlin/events/party/02-01-27/2027er-party-kick-off": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/en/berlin/events/party/02-01-27/808-new-years-rave-the-night-after-after": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T20:00:00Z",
+"g_last": "2026-12-21T20:00:00Z"
+},
 "/en/berlin/events/party/02-01-27/80er-fete": {
 "b_first": "2026-12-04T07:00:00Z",
 "b_last": "2026-12-10T22:00:00Z",
@@ -2777,7 +3011,7 @@
 },
 "/en/berlin/events/party/02-01-27/kalin-brothers-first-time-in-berlin-mad-series": {
 "b_first": "2026-12-18T07:00:00Z",
-"b_last": "2026-12-21T10:00:00Z"
+"b_last": "2026-12-22T03:00:00Z"
 },
 "/en/berlin/events/party/02-01-27/roots-corner": {
 "b_first": "2026-12-03T13:00:00Z",
@@ -2815,7 +3049,9 @@
 },
 "/en/berlin/events/party/03-02-27/queens-night-icy": {
 "b_first": "2026-12-18T14:00:00Z",
-"b_last": "2026-12-20T23:00:00Z"
+"b_last": "2026-12-22T10:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/en/berlin/events/party/04-01-27/monday-nite-club": {
 "g_first": "2026-12-17T22:00:00Z",
@@ -2891,7 +3127,7 @@
 },
 "/en/berlin/events/party/07-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
-"b_last": "2026-12-17T18:00:00Z",
+"b_last": "2026-12-21T18:00:00Z",
 "g_first": "2026-12-17T22:00:00Z",
 "g_last": "2026-12-18T01:00:00Z"
 },
@@ -2907,7 +3143,9 @@
 },
 "/en/berlin/events/party/07-02-27/the-sunday-club": {
 "b_first": "2026-12-19T15:00:00Z",
-"b_last": "2026-12-19T15:00:00Z"
+"b_last": "2026-12-21T21:00:00Z",
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T02:00:00Z"
 },
 "/en/berlin/events/party/08-01-27/barhopping-fur-singles-berlin": {
 "b_first": "2026-11-21T14:00:00Z",
@@ -2926,6 +3164,10 @@
 "b_last": "2026-12-08T19:00:00Z",
 "g_first": "2026-12-05T08:00:00Z",
 "g_last": "2026-12-05T08:00:00Z"
+},
+"/en/berlin/events/party/08-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T07:00:00Z"
 },
 "/en/berlin/events/party/08-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
@@ -2963,6 +3205,10 @@
 "g_first": "2026-12-05T07:00:00Z",
 "g_last": "2026-12-05T07:00:00Z"
 },
+"/en/berlin/events/party/09-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T00:00:00Z"
+},
 "/en/berlin/events/party/09-01-27/falco-meets-amadeus-das-musical": {
 "g_first": "2026-12-17T19:00:00Z",
 "g_last": "2026-12-17T19:00:00Z"
@@ -2989,7 +3235,7 @@
 },
 "/en/berlin/events/party/10-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
-"b_last": "2026-12-17T18:00:00Z",
+"b_last": "2026-12-22T06:00:00Z",
 "g_first": "2026-12-17T20:00:00Z",
 "g_last": "2026-12-17T20:00:00Z"
 },
@@ -3009,7 +3255,9 @@
 },
 "/en/berlin/events/party/10-02-27/queens-night-royal-hustle": {
 "b_first": "2026-12-18T14:00:00Z",
-"b_last": "2026-12-18T14:00:00Z"
+"b_last": "2026-12-18T14:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/en/berlin/events/party/11-01-27/monday-nite-club": {
 "b_first": "2026-12-10T02:00:00Z",
@@ -3029,6 +3277,10 @@
 "g_first": "2026-12-14T16:00:00Z",
 "g_last": "2026-12-17T01:00:00Z"
 },
+"/en/berlin/events/party/12-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/en/berlin/events/party/12-02-27/disco-pirates": {
 "g_first": "2026-12-17T20:00:00Z",
 "g_last": "2026-12-17T20:00:00Z"
@@ -3044,6 +3296,10 @@
 "b_last": "2026-12-18T13:00:00Z",
 "g_first": "2026-11-12T09:00:00Z",
 "g_last": "2026-11-12T09:00:00Z"
+},
+"/en/berlin/events/party/13-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/13-01-27/happy-old-year-or-hangover-party": {
 "b_first": "2026-12-12T05:00:00Z",
@@ -3077,6 +3333,10 @@
 "g_first": "2026-12-09T15:00:00Z",
 "g_last": "2026-12-18T11:00:00Z"
 },
+"/en/berlin/events/party/14-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/en/berlin/events/party/14-01-27/chromante-with-chroma-friends": {
 "b_first": "2026-11-30T01:00:00Z",
 "b_last": "2026-11-30T01:00:00Z"
@@ -3095,7 +3355,19 @@
 },
 "/en/berlin/events/party/14-02-27/the-sunday-club": {
 "b_first": "2026-12-19T15:00:00Z",
-"b_last": "2026-12-19T15:00:00Z"
+"b_last": "2026-12-22T06:00:00Z"
+},
+"/en/berlin/events/party/15-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/en/berlin/events/party/15-01-27/boris-grebenshchikov-und-die-band-aquarium": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/en/berlin/events/party/15-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T10:00:00Z",
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/en/berlin/events/party/15-01-27/famous-friday": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -3117,6 +3389,14 @@
 "b_first": "2026-12-20T19:00:00Z",
 "b_last": "2026-12-20T19:00:00Z"
 },
+"/en/berlin/events/party/16-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/en/berlin/events/party/16-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
+},
 "/en/berlin/events/party/16-01-27/millenium-memories": {
 "b_first": "2026-12-02T19:00:00Z",
 "b_last": "2026-12-02T19:00:00Z",
@@ -3132,6 +3412,10 @@
 "/en/berlin/events/party/16-01-27/top90s-90s-pop-eurodance-trash-bad-taste-special": {
 "b_first": "2026-12-16T22:00:00Z",
 "b_last": "2026-12-16T22:00:00Z"
+},
+"/en/berlin/events/party/17-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/17-01-27/grune-woche-special-the-sunday-club": {
 "g_first": "2026-12-08T01:00:00Z",
@@ -3199,25 +3483,19 @@
 "g_first": "2026-11-23T20:00:00Z",
 "g_last": "2026-11-24T16:00:00Z"
 },
+"/en/berlin/events/party/21-01-27/lana-del-rave-a-prayer-for-stove": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
+},
 "/en/berlin/events/party/21-01-27/soda-social-club": {
 "g_first": "2026-12-17T23:00:00Z",
 "g_last": "2026-12-17T23:00:00Z"
 },
-"/en/berlin/events/party/21-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
-"b_first": "2026-10-24T13:00:00Z",
-"b_last": "2026-12-14T05:00:00Z",
-"g_first": "2026-11-21T20:00:00Z",
-"g_last": "2026-11-21T20:00:00Z"
-},
-"/en/berlin/events/party/21-12-26/monday-nite-club": {
-"b_first": "2026-11-19T23:00:00Z",
-"b_last": "2026-11-23T12:00:00Z",
-"g_first": "2026-12-16T13:00:00Z",
-"g_last": "2026-12-21T10:00:00Z"
-},
-"/en/berlin/events/party/21-12-26/singularity": {
-"g_first": "2026-11-18T21:00:00Z",
-"g_last": "2026-11-19T16:00:00Z"
+"/en/berlin/events/party/21-01-27/sssmile-afterhour-vinyl-special": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/22-01-27/dancing-queen": {
 "b_first": "2026-12-01T07:00:00Z",
@@ -3227,7 +3505,11 @@
 },
 "/en/berlin/events/party/22-01-27/famous-friday": {
 "g_first": "2026-12-17T20:00:00Z",
-"g_last": "2026-12-19T19:00:00Z"
+"g_last": "2026-12-21T19:00:00Z"
+},
+"/en/berlin/events/party/22-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/22-01-27/wknd-x-move-roof-2027-opening-series": {
 "b_first": "2026-11-24T18:00:00Z",
@@ -3263,6 +3545,10 @@
 "g_first": "2026-12-20T19:00:00Z",
 "g_last": "2026-12-20T19:00:00Z"
 },
+"/en/berlin/events/party/22-12-26/switch": {
+"g_first": "2026-12-21T22:00:00Z",
+"g_last": "2026-12-21T22:00:00Z"
+},
 "/en/berlin/events/party/23-01-27/call-me-maybe-2000s-2010s-pop-party": {
 "b_first": "2026-12-03T12:00:00Z",
 "b_last": "2026-12-03T12:00:00Z",
@@ -3284,6 +3570,10 @@
 "/en/berlin/events/party/23-01-27/salsa-on2-introduction-to-new-york-style-workshop": {
 "b_first": "2026-12-07T18:00:00Z",
 "b_last": "2026-12-07T18:00:00Z"
+},
+"/en/berlin/events/party/23-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/23-01-27/sodalicious": {
 "b_first": "2026-12-18T14:00:00Z",
@@ -3341,6 +3631,10 @@
 "g_first": "2026-12-17T02:00:00Z",
 "g_last": "2026-12-17T02:00:00Z"
 },
+"/en/berlin/events/party/23-12-26/velvet": {
+"g_first": "2026-12-21T20:00:00Z",
+"g_last": "2026-12-21T20:00:00Z"
+},
 "/en/berlin/events/party/24-01-27/elysium-the-drag-show": {
 "b_first": "2026-12-12T10:00:00Z",
 "b_last": "2026-12-12T10:00:00Z",
@@ -3369,7 +3663,9 @@
 },
 "/en/berlin/events/party/24-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/en/berlin/events/party/24-12-26/kiss-me-xmas": {
 "b_first": "2026-11-23T04:00:00Z",
@@ -3386,6 +3682,14 @@
 "b_last": "2026-12-13T21:00:00Z",
 "g_first": "2026-12-03T10:00:00Z",
 "g_last": "2026-12-20T03:00:00Z"
+},
+"/en/berlin/events/party/24-12-26/x-mas-free-entry": {
+"g_first": "2026-12-21T20:00:00Z",
+"g_last": "2026-12-21T20:00:00Z"
+},
+"/en/berlin/events/party/25-01-27/abba-gold-the-concert-show-emotion": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/25-12-26/10-years-of-latin-fiesta-christmas-special": {
 "b_first": "2026-12-05T12:00:00Z",
@@ -3435,13 +3739,23 @@
 },
 "/en/berlin/events/party/25-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/en/berlin/events/party/25-12-26/santa-ana-x-808": {
 "b_first": "2026-12-02T05:00:00Z",
 "b_last": "2026-12-02T05:00:00Z",
 "g_first": "2026-12-03T07:00:00Z",
 "g_last": "2026-12-03T07:00:00Z"
+},
+"/en/berlin/events/party/25-12-26/x-mas-friday": {
+"g_first": "2026-12-21T20:00:00Z",
+"g_last": "2026-12-22T06:00:00Z"
+},
+"/en/berlin/events/party/26-01-27/abba-gold-the-concert-show-emotion": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/26-01-27/far-out-after-work": {
 "g_first": "2026-12-17T14:00:00Z",
@@ -3458,6 +3772,8 @@
 "g_last": "2026-11-03T07:00:00Z"
 },
 "/en/berlin/events/party/26-12-26/bad-x-mas-party": {
+"b_first": "2026-12-21T23:00:00Z",
+"b_last": "2026-12-21T23:00:00Z",
 "g_first": "2026-12-20T22:00:00Z",
 "g_last": "2026-12-20T23:00:00Z"
 },
@@ -3503,7 +3819,9 @@
 },
 "/en/berlin/events/party/26-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/en/berlin/events/party/26-12-26/latin-x-hip-hop35": {
 "b_first": "2026-12-17T18:00:00Z",
@@ -3516,6 +3834,10 @@
 "b_last": "2026-12-18T04:00:00Z",
 "g_first": "2026-11-29T11:00:00Z",
 "g_last": "2026-12-11T11:00:00Z"
+},
+"/en/berlin/events/party/26-12-26/malle-ist-nur-einmal-zwischen-den-jahrn": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/en/berlin/events/party/26-12-26/perreo-galactiko-christimas-edition": {
 "b_first": "2026-11-18T22:00:00Z",
@@ -3627,6 +3949,10 @@
 "g_first": "2026-11-07T05:00:00Z",
 "g_last": "2026-11-07T05:00:00Z"
 },
+"/en/berlin/events/party/28-12-26/blaulicht-silvester-blaulicht-party": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/en/berlin/events/party/28-12-26/im-still-standing-party": {
 "b_first": "2026-11-16T20:00:00Z",
 "b_last": "2026-11-16T20:00:00Z",
@@ -3689,6 +4015,10 @@
 "b_first": "2026-12-03T04:00:00Z",
 "b_last": "2026-12-03T04:00:00Z"
 },
+"/en/berlin/events/party/30-01-27/raw-energy-tiefundton-taktstorer": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/en/berlin/events/party/30-01-27/sodalicious": {
 "g_first": "2026-12-17T19:00:00Z",
 "g_last": "2026-12-17T19:00:00Z"
@@ -3698,6 +4028,10 @@
 "b_last": "2026-12-13T19:00:00Z",
 "g_first": "2026-12-12T03:00:00Z",
 "g_last": "2026-12-12T03:00:00Z"
+},
+"/en/berlin/events/party/30-01-27/ziber-destiny-with-brooke-candy-live": {
+"g_first": "2026-12-22T11:00:00Z",
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/en/berlin/events/party/30-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
 "b_first": "2026-11-02T18:00:00Z",
@@ -3715,7 +4049,7 @@
 },
 "/en/berlin/events/party/30-12-26/club-room-16plus-party-pre-new-years-eve-special": {
 "b_first": "2026-11-01T23:00:00Z",
-"b_last": "2026-12-17T21:00:00Z",
+"b_last": "2026-12-22T09:00:00Z",
 "g_first": "2026-12-02T22:00:00Z",
 "g_last": "2026-12-15T16:00:00Z"
 },
@@ -3743,7 +4077,7 @@
 },
 "/en/berlin/events/party/30-12-26/sada-presents-nye-1": {
 "b_first": "2026-12-11T21:00:00Z",
-"b_last": "2026-12-20T23:00:00Z",
+"b_last": "2026-12-22T01:00:00Z",
 "g_first": "2026-12-16T18:00:00Z",
 "g_last": "2026-12-16T18:00:00Z"
 },
@@ -3783,15 +4117,19 @@
 },
 "/en/berlin/events/silvester/09-01-27": {
 "b_first": "2026-12-16T22:00:00Z",
-"b_last": "2026-12-20T08:00:00Z",
+"b_last": "2026-12-22T03:00:00Z",
 "g_first": "2026-12-17T00:00:00Z",
 "g_last": "2026-12-17T00:00:00Z"
 },
 "/en/berlin/events/silvester/31-12-26": {
 "b_first": "2026-10-12T10:00:00Z",
-"b_last": "2026-12-21T10:00:00Z",
+"b_last": "2026-12-22T07:00:00Z",
 "g_first": "2026-11-24T07:00:00Z",
-"g_last": "2026-12-16T19:00:00Z"
+"g_last": "2026-12-21T20:00:00Z"
+},
+"/en/berlin/events/silvester/808": {
+"g_first": "2026-12-21T08:00:00Z",
+"g_last": "2026-12-21T08:00:00Z"
 },
 "/en/berlin/events/silvester/900yard": {
 "b_first": "2026-11-16T13:00:00Z",
@@ -3813,7 +4151,7 @@
 },
 "/en/berlin/events/silvester/amano-eastside": {
 "b_first": "2026-10-18T17:00:00Z",
-"b_last": "2026-12-20T03:00:00Z",
+"b_last": "2026-12-22T03:00:00Z",
 "g_first": "2026-10-21T21:00:00Z",
 "g_last": "2026-12-21T06:00:00Z"
 },
@@ -3839,7 +4177,7 @@
 "b_first": "2026-12-13T01:00:00Z",
 "b_last": "2026-12-13T01:00:00Z",
 "g_first": "2026-12-08T19:00:00Z",
-"g_last": "2026-12-20T04:00:00Z"
+"g_last": "2026-12-21T22:00:00Z"
 },
 "/en/berlin/events/silvester/bricks": {
 "b_first": "2026-12-19T02:00:00Z",
@@ -3885,13 +4223,19 @@
 "b_first": "2026-12-18T18:00:00Z",
 "b_last": "2026-12-20T07:00:00Z",
 "g_first": "2026-12-18T00:00:00Z",
-"g_last": "2026-12-20T00:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/en/berlin/events/silvester/greifswalder-str.-23a163": {
 "b_first": "2026-10-20T10:00:00Z",
-"b_last": "2026-12-04T11:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
 "g_first": "2026-10-08T21:00:00Z",
 "g_last": "2026-12-20T05:00:00Z"
+},
+"/en/berlin/events/silvester/harrys-legacy": {
+"b_first": "2026-12-21T17:00:00Z",
+"b_last": "2026-12-21T17:00:00Z",
+"g_first": "2026-12-21T20:00:00Z",
+"g_last": "2026-12-21T23:00:00Z"
 },
 "/en/berlin/events/silvester/haus-ungarn": {
 "b_first": "2026-10-26T09:00:00Z",
@@ -3901,7 +4245,7 @@
 },
 "/en/berlin/events/silvester/havana": {
 "b_first": "2026-11-15T17:00:00Z",
-"b_last": "2026-12-20T14:00:00Z",
+"b_last": "2026-12-21T23:00:00Z",
 "g_first": "2026-11-27T14:00:00Z",
 "g_last": "2026-12-17T11:00:00Z"
 },
@@ -3917,13 +4261,13 @@
 },
 "/en/berlin/events/silvester/kino-union": {
 "b_first": "2026-12-09T06:00:00Z",
-"b_last": "2026-12-09T06:00:00Z",
+"b_last": "2026-12-21T23:00:00Z",
 "g_first": "2026-12-06T22:00:00Z",
 "g_last": "2026-12-17T04:00:00Z"
 },
 "/en/berlin/events/silvester/kitkat": {
 "b_first": "2026-12-10T14:00:00Z",
-"b_last": "2026-12-21T03:00:00Z",
+"b_last": "2026-12-21T22:00:00Z",
 "g_first": "2026-12-16T01:00:00Z",
 "g_last": "2026-12-17T15:00:00Z"
 },
@@ -3931,7 +4275,7 @@
 "b_first": "2026-12-10T14:00:00Z",
 "b_last": "2026-12-19T04:00:00Z",
 "g_first": "2026-12-10T14:00:00Z",
-"g_last": "2026-12-17T20:00:00Z"
+"g_last": "2026-12-22T04:00:00Z"
 },
 "/en/berlin/events/silvester/kitty-cheng-bar": {
 "b_first": "2026-12-19T16:00:00Z",
@@ -3941,13 +4285,13 @@
 },
 "/en/berlin/events/silvester/klunkerkranich": {
 "b_first": "2026-12-02T14:00:00Z",
-"b_last": "2026-12-11T17:00:00Z",
+"b_last": "2026-12-21T14:00:00Z",
 "g_first": "2026-12-03T21:00:00Z",
 "g_last": "2026-12-18T01:00:00Z"
 },
 "/en/berlin/events/silvester/kulturbrauerei": {
 "b_first": "2026-10-07T21:00:00Z",
-"b_last": "2026-12-20T21:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-10-21T09:00:00Z",
 "g_last": "2026-12-20T16:00:00Z"
 },
@@ -3963,9 +4307,13 @@
 "g_first": "2026-10-28T01:00:00Z",
 "g_last": "2026-12-13T03:00:00Z"
 },
+"/en/berlin/events/silvester/matrix": {
+"g_first": "2026-12-22T06:00:00Z",
+"g_last": "2026-12-22T06:00:00Z"
+},
 "/en/berlin/events/silvester/maxxim": {
 "b_first": "2026-11-21T17:00:00Z",
-"b_last": "2026-12-20T20:00:00Z",
+"b_last": "2026-12-22T08:00:00Z",
 "g_first": "2026-11-27T05:00:00Z",
 "g_last": "2026-12-21T03:00:00Z"
 },
@@ -3977,7 +4325,7 @@
 "b_first": "2026-11-29T04:00:00Z",
 "b_last": "2026-11-29T04:00:00Z",
 "g_first": "2026-11-29T23:00:00Z",
-"g_last": "2026-12-17T13:00:00Z"
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/en/berlin/events/silvester/mio": {
 "b_first": "2026-12-04T20:00:00Z",
@@ -4019,7 +4367,7 @@
 },
 "/en/berlin/events/silvester/prisma-bar": {
 "b_first": "2026-11-20T18:00:00Z",
-"b_last": "2026-12-19T18:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
 "g_first": "2026-11-21T17:00:00Z",
 "g_last": "2026-12-17T08:00:00Z"
 },
@@ -4047,12 +4395,6 @@
 "g_first": "2026-12-17T01:00:00Z",
 "g_last": "2026-12-17T18:00:00Z"
 },
-"/en/berlin/events/silvester/sage-beach": {
-"b_first": "2026-11-22T15:00:00Z",
-"b_last": "2026-11-24T11:00:00Z",
-"g_first": "2026-11-24T14:00:00Z",
-"g_last": "2026-12-16T07:00:00Z"
-},
 "/en/berlin/events/silvester/spindler-klatt": {
 "b_first": "2026-10-12T12:00:00Z",
 "b_last": "2026-12-20T01:00:00Z",
@@ -4063,13 +4405,13 @@
 "b_first": "2026-11-15T17:00:00Z",
 "b_last": "2026-12-10T03:00:00Z",
 "g_first": "2026-10-21T22:00:00Z",
-"g_last": "2026-12-12T13:00:00Z"
+"g_last": "2026-12-21T13:00:00Z"
 },
 "/en/berlin/events/silvester/spreespeicher": {
 "b_first": "2026-10-09T17:00:00Z",
 "b_last": "2026-12-11T14:00:00Z",
 "g_first": "2026-10-30T23:00:00Z",
-"g_last": "2026-12-17T17:00:00Z"
+"g_last": "2026-12-22T07:00:00Z"
 },
 "/en/berlin/events/silvester/strandbad-grunau": {
 "g_first": "2026-11-28T06:00:00Z",
@@ -4095,7 +4437,9 @@
 },
 "/en/berlin/events/silvester/tresor": {
 "b_first": "2026-12-04T14:00:00Z",
-"b_last": "2026-12-21T02:00:00Z"
+"b_last": "2026-12-21T02:00:00Z",
+"g_first": "2026-12-22T07:00:00Z",
+"g_last": "2026-12-22T10:00:00Z"
 },
 "/en/berlin/events/silvester/uber-arena": {
 "b_first": "2026-11-22T22:00:00Z",
@@ -4119,19 +4463,13 @@
 "b_first": "2026-12-20T20:00:00Z",
 "b_last": "2026-12-20T20:00:00Z",
 "g_first": "2026-12-21T08:00:00Z",
-"g_last": "2026-12-21T08:00:00Z"
-},
-"/es/berlin/eventos/electro/21-12-26/club-kitkat-para-la-fiesta-navidena-del-lunes-electrico": {
-"b_first": "2026-12-20T20:00:00Z",
-"b_last": "2026-12-20T20:00:00Z",
-"g_first": "2026-12-20T21:00:00Z",
-"g_last": "2026-12-21T00:00:00Z"
+"g_last": "2026-12-21T12:00:00Z"
 },
 "/es/berlin/eventos/electro/22-12-26/jardin-rave-del-martes-de-smash-hart": {
 "b_first": "2026-11-09T21:00:00Z",
 "b_last": "2026-11-15T16:00:00Z",
 "g_first": "2026-11-09T16:00:00Z",
-"g_last": "2026-12-20T00:00:00Z"
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/es/berlin/eventos/electro/22-12-26/the-unknown": {
 "g_first": "2026-12-17T00:00:00Z",
@@ -4139,9 +4477,11 @@
 },
 "/es/berlin/eventos/electro/23-12-26/miercoles-tecno": {
 "g_first": "2026-12-20T20:00:00Z",
-"g_last": "2026-12-20T20:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/es/berlin/eventos/electro/23-12-26/senales-5-tickets-with-paul-meier-melushka-pagan": {
+"b_first": "2026-12-21T19:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-12-21T00:00:00Z",
 "g_last": "2026-12-21T01:00:00Z"
 },
@@ -4149,11 +4489,13 @@
 "b_first": "2026-12-20T20:00:00Z",
 "b_last": "2026-12-20T20:00:00Z",
 "g_first": "2026-12-20T22:00:00Z",
-"g_last": "2026-12-20T22:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/es/berlin/eventos/electro/23-12-26/tresor-nuevas-caras": {
+"b_first": "2026-12-22T04:00:00Z",
+"b_last": "2026-12-22T04:00:00Z",
 "g_first": "2026-12-21T00:00:00Z",
-"g_last": "2026-12-21T00:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/es/berlin/eventos/electro/24-12-26/casa-de-knusper": {
 "b_first": "2026-12-20T20:00:00Z",
@@ -4175,7 +4517,7 @@
 },
 "/es/berlin/eventos/electro/24-12-26/en-blanco-con-beneficios-feliz-cricis": {
 "b_first": "2026-12-20T20:00:00Z",
-"b_last": "2026-12-20T20:00:00Z",
+"b_last": "2026-12-21T23:00:00Z",
 "g_first": "2026-12-20T23:00:00Z",
 "g_last": "2026-12-20T23:00:00Z"
 },
@@ -4183,7 +4525,7 @@
 "b_first": "2026-12-20T20:00:00Z",
 "b_last": "2026-12-20T20:00:00Z",
 "g_first": "2026-12-21T01:00:00Z",
-"g_last": "2026-12-21T01:00:00Z"
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/es/berlin/eventos/electro/25-12-26/renate-klubnacht-daytime-w-apricots-jam-italian-dance-wave": {
 "g_first": "2026-12-21T07:00:00Z",
@@ -4249,6 +4591,12 @@
 "b_first": "2026-12-20T17:00:00Z",
 "b_last": "2026-12-20T17:00:00Z"
 },
+"/es/berlin/eventos/fiesta/02-01-27/2027er-party-kick-off": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T17:00:00Z",
+"g_last": "2026-12-21T17:00:00Z"
+},
 "/es/berlin/eventos/fiesta/02-01-27/carambar-saturday-night": {
 "g_first": "2026-12-05T07:00:00Z",
 "g_last": "2026-12-20T07:00:00Z"
@@ -4273,7 +4621,7 @@
 },
 "/es/berlin/eventos/fiesta/02-01-27/kalin-brothers-first-time-in-berlin-mad-series": {
 "b_first": "2026-12-18T07:00:00Z",
-"b_last": "2026-12-18T07:00:00Z",
+"b_last": "2026-12-22T06:00:00Z",
 "g_first": "2026-12-18T01:00:00Z",
 "g_last": "2026-12-20T16:00:00Z"
 },
@@ -4285,7 +4633,9 @@
 },
 "/es/berlin/eventos/fiesta/02-01-27/sodalicious": {
 "b_first": "2026-12-18T08:00:00Z",
-"b_last": "2026-12-18T08:00:00Z"
+"b_last": "2026-12-18T08:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/es/berlin/eventos/fiesta/02-01-27/tausend-house-sabine-hoffmann": {
 "b_first": "2026-12-12T06:00:00Z",
@@ -4327,7 +4677,7 @@
 "b_first": "2026-12-09T00:00:00Z",
 "b_last": "2026-12-17T20:00:00Z",
 "g_first": "2026-12-09T15:00:00Z",
-"g_last": "2026-12-16T08:00:00Z"
+"g_last": "2026-12-22T08:00:00Z"
 },
 "/es/berlin/eventos/fiesta/05-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
@@ -4340,6 +4690,10 @@
 "b_last": "2026-12-10T11:00:00Z",
 "g_first": "2026-12-17T15:00:00Z",
 "g_last": "2026-12-17T15:00:00Z"
+},
+"/es/berlin/eventos/fiesta/05-02-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/05-02-27/wknd-x-operator": {
 "b_first": "2026-12-10T08:00:00Z",
@@ -4373,7 +4727,7 @@
 },
 "/es/berlin/eventos/fiesta/06-01-27/tausend-live-dario-lessing": {
 "b_first": "2026-12-16T00:00:00Z",
-"b_last": "2026-12-21T11:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-12-18T03:00:00Z",
 "g_last": "2026-12-18T03:00:00Z"
 },
@@ -4413,6 +4767,16 @@
 "g_first": "2026-12-02T14:00:00Z",
 "g_last": "2026-12-02T14:00:00Z"
 },
+"/es/berlin/eventos/fiesta/07-01-27/tausend-electronica-hideo": {
+"g_first": "2026-12-21T11:00:00Z",
+"g_last": "2026-12-21T11:00:00Z"
+},
+"/es/berlin/eventos/fiesta/07-02-27/the-sunday-club": {
+"b_first": "2026-12-21T12:00:00Z",
+"b_last": "2026-12-21T12:00:00Z",
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
+},
 "/es/berlin/eventos/fiesta/08-01-27/any-given-friday": {
 "g_first": "2026-12-21T08:00:00Z",
 "g_last": "2026-12-21T08:00:00Z"
@@ -4432,6 +4796,10 @@
 "b_last": "2026-12-03T10:00:00Z",
 "g_first": "2026-12-05T06:00:00Z",
 "g_last": "2026-12-05T06:00:00Z"
+},
+"/es/berlin/eventos/fiesta/08-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T09:00:00Z"
 },
 "/es/berlin/eventos/fiesta/08-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-18T16:00:00Z",
@@ -4464,6 +4832,10 @@
 "b_last": "2026-12-09T12:00:00Z",
 "g_first": "2026-12-05T07:00:00Z",
 "g_last": "2026-12-05T07:00:00Z"
+},
+"/es/berlin/eventos/fiesta/09-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/es/berlin/eventos/fiesta/09-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
@@ -4501,7 +4873,7 @@
 },
 "/es/berlin/eventos/fiesta/10-01-27/falco-meets-amadeus-das-musical": {
 "b_first": "2026-12-17T18:00:00Z",
-"b_last": "2026-12-17T18:00:00Z",
+"b_last": "2026-12-21T17:00:00Z",
 "g_first": "2026-12-17T21:00:00Z",
 "g_last": "2026-12-17T22:00:00Z"
 },
@@ -4513,7 +4885,9 @@
 },
 "/es/berlin/eventos/fiesta/10-02-27/queens-night-royal-hustle": {
 "b_first": "2026-12-18T14:00:00Z",
-"b_last": "2026-12-18T14:00:00Z"
+"b_last": "2026-12-18T14:00:00Z",
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/es/berlin/eventos/fiesta/11-01-27/monday-nite-club": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -4533,6 +4907,10 @@
 "g_first": "2026-12-14T16:00:00Z",
 "g_last": "2026-12-14T23:00:00Z"
 },
+"/es/berlin/eventos/fiesta/12-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/es/berlin/eventos/fiesta/12-01-27/far-out-after-work": {
 "b_first": "2026-12-07T01:00:00Z",
 "b_last": "2026-12-10T04:00:00Z",
@@ -4548,6 +4926,10 @@
 "b_last": "2026-12-17T22:00:00Z",
 "g_first": "2026-12-14T16:00:00Z",
 "g_last": "2026-12-15T03:00:00Z"
+},
+"/es/berlin/eventos/fiesta/13-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/13-01-27/feliz-ano-nuevo-o-fiesta-de-resaca": {
 "b_first": "2026-12-12T00:00:00Z",
@@ -4581,6 +4963,10 @@
 "g_first": "2026-12-18T01:00:00Z",
 "g_last": "2026-12-18T01:00:00Z"
 },
+"/es/berlin/eventos/fiesta/14-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/es/berlin/eventos/fiesta/14-01-27/chromante-with-chroma-friends": {
 "b_first": "2026-11-27T19:00:00Z",
 "b_last": "2026-11-27T19:00:00Z"
@@ -4605,9 +4991,21 @@
 },
 "/es/berlin/eventos/fiesta/14-02-27/the-sunday-club": {
 "b_first": "2026-12-19T15:00:00Z",
-"b_last": "2026-12-21T11:00:00Z",
+"b_last": "2026-12-21T23:00:00Z",
 "g_first": "2026-12-20T02:00:00Z",
 "g_last": "2026-12-20T02:00:00Z"
+},
+"/es/berlin/eventos/fiesta/15-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/es/berlin/eventos/fiesta/15-01-27/boris-grebenshchikov-und-die-band-aquarium": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/es/berlin/eventos/fiesta/15-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T00:00:00Z",
+"g_last": "2026-12-22T00:00:00Z"
 },
 "/es/berlin/eventos/fiesta/15-01-27/la-noche-de-onda": {
 "g_first": "2026-12-17T09:00:00Z",
@@ -4622,6 +5020,14 @@
 "b_last": "2026-12-19T19:00:00Z",
 "g_first": "2026-11-28T09:00:00Z",
 "g_last": "2026-11-28T09:00:00Z"
+},
+"/es/berlin/eventos/fiesta/16-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/es/berlin/eventos/fiesta/16-01-27/essence-bar-weekend-party-musik-tanz-karaoke": {
+"g_first": "2026-12-22T01:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/es/berlin/eventos/fiesta/16-01-27/la-banda-de-blues-de-hamburgo-con-will-wilde-y-krissy-matthews": {
 "b_first": "2026-12-10T04:00:00Z",
@@ -4644,6 +5050,10 @@
 "b_last": "2026-12-19T12:00:00Z",
 "g_first": "2026-12-17T22:00:00Z",
 "g_last": "2026-12-18T01:00:00Z"
+},
+"/es/berlin/eventos/fiesta/17-01-27/beyond-the-horizon-the-sounds-of-vangelis": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/17-01-27/club-social-de-refrescos": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -4717,21 +5127,9 @@
 "g_first": "2026-11-23T20:00:00Z",
 "g_last": "2026-11-24T01:00:00Z"
 },
-"/es/berlin/eventos/fiesta/21-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
-"g_first": "2026-12-20T06:00:00Z",
-"g_last": "2026-12-20T06:00:00Z"
-},
-"/es/berlin/eventos/fiesta/21-12-26/monday-nite-club": {
-"b_first": "2026-11-20T21:00:00Z",
-"b_last": "2026-11-20T21:00:00Z",
-"g_first": "2026-12-03T00:00:00Z",
-"g_last": "2026-12-15T06:00:00Z"
-},
-"/es/berlin/eventos/fiesta/21-12-26/singularidad": {
-"b_first": "2026-11-20T13:00:00Z",
-"b_last": "2026-11-20T13:00:00Z",
-"g_first": "2026-11-20T03:00:00Z",
-"g_last": "2026-12-18T13:00:00Z"
+"/es/berlin/eventos/fiesta/21-01-27/lana-del-rave-una-oracion-por-la-estufa": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/22-01-27/dancing-queen": {
 "g_first": "2026-12-17T23:00:00Z",
@@ -4740,6 +5138,10 @@
 "/es/berlin/eventos/fiesta/22-01-27/famoso-viernes": {
 "g_first": "2026-12-17T19:00:00Z",
 "g_last": "2026-12-17T19:00:00Z"
+},
+"/es/berlin/eventos/fiesta/22-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/22-01-27/wknd-x-move-roof-2027-opening-series": {
 "b_first": "2026-11-25T03:00:00Z",
@@ -4757,11 +5159,15 @@
 "b_first": "2026-12-09T00:00:00Z",
 "b_last": "2026-12-12T07:00:00Z",
 "g_first": "2026-12-09T15:00:00Z",
-"g_last": "2026-12-16T08:00:00Z"
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/es/berlin/eventos/fiesta/22-12-26/far-out-after-work": {
 "g_first": "2026-11-22T03:00:00Z",
 "g_last": "2026-12-16T06:00:00Z"
+},
+"/es/berlin/eventos/fiesta/22-12-26/switch": {
+"g_first": "2026-12-21T22:00:00Z",
+"g_last": "2026-12-21T22:00:00Z"
 },
 "/es/berlin/eventos/fiesta/22-12-26/taller-de-rituales-del-martes-de-klubkneipe-x-alto-a-la-vida": {
 "b_first": "2026-11-28T00:00:00Z",
@@ -4793,6 +5199,10 @@
 "g_first": "2026-12-16T21:00:00Z",
 "g_last": "2026-12-17T07:00:00Z"
 },
+"/es/berlin/eventos/fiesta/23-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/es/berlin/eventos/fiesta/23-01-27/sodalicious": {
 "g_first": "2026-12-17T21:00:00Z",
 "g_last": "2026-12-17T21:00:00Z"
@@ -4803,11 +5213,13 @@
 },
 "/es/berlin/eventos/fiesta/23-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
 "b_first": "2026-10-26T18:00:00Z",
-"b_last": "2026-10-26T18:00:00Z"
+"b_last": "2026-10-26T18:00:00Z",
+"g_first": "2026-12-22T06:00:00Z",
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/es/berlin/eventos/fiesta/23-12-26/100-gramos-lounge-bebidas-elegantes-y-gente-encantadora": {
 "g_first": "2026-11-30T04:00:00Z",
-"g_last": "2026-11-30T04:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/es/berlin/eventos/fiesta/23-12-26/club-room-16plus-party-chaos-x-mas-special": {
 "b_first": "2026-12-15T04:00:00Z",
@@ -4841,7 +5253,11 @@
 "b_first": "2026-10-24T06:00:00Z",
 "b_last": "2026-10-28T12:00:00Z",
 "g_first": "2026-10-24T15:00:00Z",
-"g_last": "2026-10-24T15:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
+},
+"/es/berlin/eventos/fiesta/23-12-26/velvet": {
+"g_first": "2026-12-21T23:00:00Z",
+"g_last": "2026-12-22T02:00:00Z"
 },
 "/es/berlin/eventos/fiesta/24-01-27/club-social-de-refrescos": {
 "b_first": "2026-12-16T22:00:00Z",
@@ -4856,6 +5272,10 @@
 "/es/berlin/eventos/fiesta/24-01-27/salsa-on2-introduction-to-new-york-style-workshop": {
 "b_first": "2026-11-27T14:00:00Z",
 "b_last": "2026-11-27T14:00:00Z"
+},
+"/es/berlin/eventos/fiesta/24-01-27/schwanensee-united-classic-ballet": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/24-01-27/the-sunday-club": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -4875,6 +5295,10 @@
 "g_first": "2026-10-25T00:00:00Z",
 "g_last": "2026-10-25T00:00:00Z"
 },
+"/es/berlin/eventos/fiesta/24-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
+},
 "/es/berlin/eventos/fiesta/24-12-26/kiss-me-xmas": {
 "g_first": "2026-12-03T04:00:00Z",
 "g_last": "2026-12-18T06:00:00Z"
@@ -4885,11 +5309,23 @@
 "g_first": "2026-12-16T08:00:00Z",
 "g_last": "2026-12-16T08:00:00Z"
 },
+"/es/berlin/eventos/fiesta/24-12-26/noche-dorada": {
+"b_first": "2026-12-22T07:00:00Z",
+"b_last": "2026-12-22T07:00:00Z"
+},
 "/es/berlin/eventos/fiesta/24-12-26/sssmile-afterhour": {
 "b_first": "2026-11-22T06:00:00Z",
 "b_last": "2026-12-12T10:00:00Z",
 "g_first": "2026-12-15T08:00:00Z",
 "g_last": "2026-12-15T08:00:00Z"
+},
+"/es/berlin/eventos/fiesta/24-12-26/x-mas-free-entry": {
+"g_first": "2026-12-21T23:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
+},
+"/es/berlin/eventos/fiesta/25-01-27/abba-gold-the-concert-show-emotion": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/25-01-27/monday-nite-club": {
 "b_first": "2026-12-07T01:00:00Z",
@@ -4935,7 +5371,9 @@
 },
 "/es/berlin/eventos/fiesta/25-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/es/berlin/eventos/fiesta/25-12-26/santa-ana-x-808": {
 "b_first": "2026-12-03T20:00:00Z",
@@ -4946,6 +5384,14 @@
 "b_last": "2026-12-18T11:00:00Z",
 "g_first": "2026-12-03T04:00:00Z",
 "g_last": "2026-12-19T07:00:00Z"
+},
+"/es/berlin/eventos/fiesta/25-12-26/x-mas-friday": {
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
+},
+"/es/berlin/eventos/fiesta/26-01-27/abba-gold-the-concert-show-emotion": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
 },
 "/es/berlin/eventos/fiesta/26-01-27/far-out-after-work": {
 "g_first": "2026-12-17T19:00:00Z",
@@ -5017,13 +5463,23 @@
 },
 "/es/berlin/eventos/fiesta/26-12-26/internationale-weihnachtsabende-essence-bar-berlin": {
 "b_first": "2026-12-21T01:00:00Z",
-"b_last": "2026-12-21T01:00:00Z"
+"b_last": "2026-12-21T01:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/es/berlin/eventos/fiesta/26-12-26/latin-x-hip-hop35": {
 "b_first": "2026-12-19T12:00:00Z",
 "b_last": "2026-12-19T12:00:00Z",
 "g_first": "2026-12-17T20:00:00Z",
 "g_last": "2026-12-17T20:00:00Z"
+},
+"/es/berlin/eventos/fiesta/26-12-26/malle-ist-nur-einmal-zwischen-den-jahrn": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
+"/es/berlin/eventos/fiesta/26-12-26/matrix": {
+"g_first": "2026-12-21T23:00:00Z",
+"g_last": "2026-12-21T23:00:00Z"
 },
 "/es/berlin/eventos/fiesta/26-12-26/piratas-schlager-sabado": {
 "b_first": "2026-10-28T19:00:00Z",
@@ -5032,6 +5488,8 @@
 "g_last": "2026-12-12T09:00:00Z"
 },
 "/es/berlin/eventos/fiesta/26-12-26/primer-aniversario-de-la-tercera-generacion": {
+"b_first": "2026-12-22T04:00:00Z",
+"b_last": "2026-12-22T04:00:00Z",
 "g_first": "2026-12-04T06:00:00Z",
 "g_last": "2026-12-21T07:00:00Z"
 },
@@ -5099,6 +5557,10 @@
 "g_first": "2026-11-23T20:00:00Z",
 "g_last": "2026-11-23T20:00:00Z"
 },
+"/es/berlin/eventos/fiesta/27-12-26/legacy": {
+"g_first": "2026-12-21T21:00:00Z",
+"g_last": "2026-12-21T21:00:00Z"
+},
 "/es/berlin/eventos/fiesta/27-12-26/the-sunday-club": {
 "b_first": "2026-11-21T03:00:00Z",
 "b_last": "2026-11-21T03:00:00Z",
@@ -5127,17 +5589,21 @@
 "g_first": "2026-12-14T03:00:00Z",
 "g_last": "2026-12-14T03:00:00Z"
 },
+"/es/berlin/eventos/fiesta/28-12-26/blaulicht-silvester-blaulicht-party": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z"
+},
 "/es/berlin/eventos/fiesta/28-12-26/fiesta-sigo-de-pie": {
 "b_first": "2026-12-14T05:00:00Z",
 "b_last": "2026-12-14T05:00:00Z",
 "g_first": "2026-11-16T17:00:00Z",
-"g_last": "2026-11-16T17:00:00Z"
+"g_last": "2026-12-22T01:00:00Z"
 },
 "/es/berlin/eventos/fiesta/28-12-26/monday-nite-club": {
 "b_first": "2026-11-20T23:00:00Z",
 "b_last": "2026-11-20T23:00:00Z",
 "g_first": "2026-11-29T19:00:00Z",
-"g_last": "2026-12-06T08:00:00Z"
+"g_last": "2026-12-22T06:00:00Z"
 },
 "/es/berlin/eventos/fiesta/29-01-27/noche-de-estudiantes-en-berlin": {
 "b_first": "2026-12-15T04:00:00Z",
@@ -5194,6 +5660,12 @@
 "b_last": "2026-12-16T15:00:00Z",
 "g_first": "2026-12-12T02:00:00Z",
 "g_last": "2026-12-12T02:00:00Z"
+},
+"/es/berlin/eventos/fiesta/30-01-27/ziber-destiny-con-brooke-candy-en-vivo": {
+"b_first": "2026-12-21T20:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T17:00:00Z",
+"g_last": "2026-12-21T17:00:00Z"
 },
 "/es/berlin/eventos/fiesta/30-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini": {
 "b_first": "2026-11-02T09:00:00Z",
@@ -5303,7 +5775,7 @@
 },
 "/es/berlin/eventos/halloween/amano-eastside/30-10-2026": {
 "b_first": "2026-10-18T05:00:00Z",
-"b_last": "2026-12-20T15:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-10-26T09:00:00Z",
 "g_last": "2026-11-02T04:00:00Z"
 },
@@ -5327,7 +5799,7 @@
 },
 "/es/berlin/eventos/halloween/amano-grand-central/31-10-2026": {
 "b_first": "2026-10-11T20:00:00Z",
-"b_last": "2026-12-20T17:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-10-13T12:00:00Z",
 "g_last": "2026-12-17T20:00:00Z"
 },
@@ -5459,7 +5931,7 @@
 "b_first": "2026-10-30T07:00:00Z",
 "b_last": "2026-10-30T07:00:00Z",
 "g_first": "2026-10-08T05:00:00Z",
-"g_last": "2026-12-16T21:00:00Z"
+"g_last": "2026-12-21T22:00:00Z"
 },
 "/es/berlin/eventos/halloween/kalle-neukolln": {
 "g_first": "2026-10-09T10:00:00Z",
@@ -5537,7 +6009,7 @@
 "b_first": "2026-11-02T00:00:00Z",
 "b_last": "2026-12-08T03:00:00Z",
 "g_first": "2026-10-31T20:00:00Z",
-"g_last": "2026-12-03T03:00:00Z"
+"g_last": "2026-12-21T18:00:00Z"
 },
 "/es/berlin/eventos/halloween/maxxim/30-10-2026": {
 "b_first": "2026-11-24T00:00:00Z",
@@ -5655,13 +6127,13 @@
 },
 "/es/berlin/eventos/halloween/spindler-klatt/30-10-2026": {
 "b_first": "2026-11-14T15:00:00Z",
-"b_last": "2026-12-19T10:00:00Z",
+"b_last": "2026-12-22T11:00:00Z",
 "g_first": "2026-10-24T22:00:00Z",
 "g_last": "2026-10-24T22:00:00Z"
 },
 "/es/berlin/eventos/halloween/spindler-klatt/31-10-2026": {
 "b_first": "2026-10-24T12:00:00Z",
-"b_last": "2026-12-20T04:00:00Z"
+"b_last": "2026-12-22T05:00:00Z"
 },
 "/es/berlin/eventos/halloween/suss-war-gestern": {
 "b_first": "2026-11-02T00:00:00Z",
@@ -5751,7 +6223,7 @@
 },
 "/es/berlin/eventos/nochevieja/09-01-27": {
 "b_first": "2026-12-16T22:00:00Z",
-"b_last": "2026-12-20T08:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
 "g_first": "2026-12-16T19:00:00Z",
 "g_last": "2026-12-17T11:00:00Z"
 },
@@ -5760,6 +6232,10 @@
 "b_last": "2026-12-18T12:00:00Z",
 "g_first": "2026-10-13T19:00:00Z",
 "g_last": "2026-12-07T21:00:00Z"
+},
+"/es/berlin/eventos/nochevieja/808": {
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/900yard": {
 "b_first": "2026-11-27T07:00:00Z",
@@ -5773,9 +6249,15 @@
 },
 "/es/berlin/eventos/nochevieja/amano-eastside": {
 "b_first": "2026-10-18T17:00:00Z",
-"b_last": "2026-12-21T10:00:00Z",
+"b_last": "2026-12-22T10:00:00Z",
 "g_first": "2026-10-21T21:00:00Z",
 "g_last": "2026-12-02T18:00:00Z"
+},
+"/es/berlin/eventos/nochevieja/amano-hotel": {
+"b_first": "2026-12-21T19:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/ambassade": {
 "b_first": "2026-12-09T03:00:00Z",
@@ -5799,11 +6281,11 @@
 },
 "/es/berlin/eventos/nochevieja/bricks": {
 "g_first": "2026-12-06T20:00:00Z",
-"g_last": "2026-12-17T00:00:00Z"
+"g_last": "2026-12-22T03:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/carambar": {
 "b_first": "2026-12-04T20:00:00Z",
-"b_last": "2026-12-21T05:00:00Z",
+"b_last": "2026-12-21T21:00:00Z",
 "g_first": "2026-12-02T19:00:00Z",
 "g_last": "2026-12-17T05:00:00Z"
 },
@@ -5825,6 +6307,10 @@
 "g_first": "2026-10-30T21:00:00Z",
 "g_last": "2026-12-16T03:00:00Z"
 },
+"/es/berlin/eventos/nochevieja/dirty-rose": {
+"g_first": "2026-12-21T15:00:00Z",
+"g_last": "2026-12-21T15:00:00Z"
+},
 "/es/berlin/eventos/nochevieja/dstrkt": {
 "b_first": "2026-12-03T00:00:00Z",
 "b_last": "2026-12-20T20:00:00Z",
@@ -5843,6 +6329,12 @@
 "g_first": "2026-12-06T14:00:00Z",
 "g_last": "2026-12-16T02:00:00Z"
 },
+"/es/berlin/eventos/nochevieja/harrys-legacy": {
+"b_first": "2026-12-21T19:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
+},
 "/es/berlin/eventos/nochevieja/haus-ungarn": {
 "b_first": "2026-11-04T20:00:00Z",
 "b_last": "2026-11-25T00:00:00Z",
@@ -5857,7 +6349,7 @@
 "b_first": "2026-12-05T00:00:00Z",
 "b_last": "2026-12-14T06:00:00Z",
 "g_first": "2026-12-03T14:00:00Z",
-"g_last": "2026-12-20T07:00:00Z"
+"g_last": "2026-12-21T15:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/kino-union": {
 "g_first": "2026-12-06T19:00:00Z",
@@ -5907,9 +6399,15 @@
 "g_first": "2026-11-06T12:00:00Z",
 "g_last": "2026-12-12T11:00:00Z"
 },
+"/es/berlin/eventos/nochevieja/matrix": {
+"b_first": "2026-12-21T17:00:00Z",
+"b_last": "2026-12-21T20:00:00Z",
+"g_first": "2026-12-21T19:00:00Z",
+"g_last": "2026-12-21T19:00:00Z"
+},
 "/es/berlin/eventos/nochevieja/maxxim": {
 "b_first": "2026-11-21T14:00:00Z",
-"b_last": "2026-12-21T06:00:00Z",
+"b_last": "2026-12-22T05:00:00Z",
 "g_first": "2026-12-03T07:00:00Z",
 "g_last": "2026-12-16T15:00:00Z"
 },
@@ -5927,9 +6425,13 @@
 },
 "/es/berlin/eventos/nochevieja/mio": {
 "b_first": "2026-12-17T00:00:00Z",
-"b_last": "2026-12-20T11:00:00Z",
+"b_last": "2026-12-22T06:00:00Z",
 "g_first": "2026-12-12T01:00:00Z",
-"g_last": "2026-12-16T15:00:00Z"
+"g_last": "2026-12-22T02:00:00Z"
+},
+"/es/berlin/eventos/nochevieja/mokka-mitte-bar": {
+"g_first": "2026-12-22T11:00:00Z",
+"g_last": "2026-12-22T11:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/octogon": {
 "b_first": "2026-12-01T12:00:00Z",
@@ -5957,7 +6459,7 @@
 },
 "/es/berlin/eventos/nochevieja/prince-charles": {
 "b_first": "2026-12-04T19:00:00Z",
-"b_last": "2026-12-19T16:00:00Z",
+"b_last": "2026-12-21T19:00:00Z",
 "g_first": "2026-12-06T15:00:00Z",
 "g_last": "2026-12-16T17:00:00Z"
 },
@@ -5981,19 +6483,13 @@
 },
 "/es/berlin/eventos/nochevieja/renate": {
 "b_first": "2026-12-04T18:00:00Z",
-"b_last": "2026-12-21T09:00:00Z",
+"b_last": "2026-12-22T02:00:00Z",
 "g_first": "2026-12-06T14:00:00Z",
 "g_last": "2026-12-06T14:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/rso": {
 "g_first": "2026-12-06T22:00:00Z",
 "g_last": "2026-12-17T11:00:00Z"
-},
-"/es/berlin/eventos/nochevieja/sage-beach": {
-"b_first": "2026-11-21T09:00:00Z",
-"b_last": "2026-11-25T13:00:00Z",
-"g_first": "2026-12-05T02:00:00Z",
-"g_last": "2026-12-05T02:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/spindler-klatt": {
 "b_first": "2026-11-17T11:00:00Z",
@@ -6026,6 +6522,10 @@
 "b_last": "2026-12-11T00:00:00Z",
 "g_first": "2026-11-15T08:00:00Z",
 "g_last": "2026-12-03T17:00:00Z"
+},
+"/es/berlin/eventos/nochevieja/tresor": {
+"g_first": "2026-12-22T08:00:00Z",
+"g_last": "2026-12-22T08:00:00Z"
 },
 "/es/berlin/eventos/nochevieja/uber-arena": {
 "g_first": "2026-10-11T12:00:00Z",
