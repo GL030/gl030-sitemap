@@ -58,6 +58,15 @@ THEMED_RE = re.compile(
     r'href="(/(?:de|en)/berlin/events/(?:halloween|silvester)/(?!\d{4}(?:/|"))[a-z0-9.-]+(?:/\d{2}-\d{2}-\d{4})?)"'
     r'|href="(/es/berlin/eventos/(?:halloween|nochevieja)/(?!\d{4}(?:/|"))[a-z0-9.-]+(?:/\d{2}-\d{2}-\d{4})?)"'
 )
+# 22.12.2026: Einzelne Clubs haben ihre gueltige Themen-Seite nur unter der Adresse mit Jahr
+# (/silvester/2026/{location}). Andere Jahres-URLs leiten weiter -> Statuspruefung in themed_year_paths().
+THEMED_YEAR_RE = re.compile(
+    r'href="(/(?:de|en)/berlin/events/(?:halloween|silvester)/(\d{4})/[a-z0-9.-]+(?:/\d{2}-\d{2}-\d{4})?)"'
+    r'|href="(/es/berlin/eventos/(?:halloween|nochevieja)/(\d{4})/[a-z0-9.-]+(?:/\d{2}-\d{2}-\d{4})?)"'
+)
+# 22.12.2026: Extern eingereichte Events sind in den Listen nur ueber /party/TT-MM-JJ/{slug}-{id} verlinkt;
+# die Adresse leitet auf die Detail-URL /de/berlin/events/... weiter.
+SHORT_RE = re.compile(r'href="(/party/\d{2}-\d{2}-\d{2}/[A-Za-z0-9._-]+)"')
 THEMED_MULTI_RE = re.compile(r'^(.+)/\d{2}-\d{2}-\d{4}$')
 # Themen-Fenster: Detail-URLs (/party/TT-MM-JJ/slug) aus diesen Zeitraeumen koennen per Canonical auf die
 # Themen-URL zeigen (seit 24.09.2026) - solche Doppel-URLs gehoeren nicht in die Sitemap.
@@ -125,8 +134,44 @@ def save_json(path: str, data: dict):
         f.write("\n")
 
 
+def themed_year_paths(html: str, min_year: int) -> set:
+    """Themen-URLs mit Jahr ab min_year; nur solche, die selbst mit 200 antworten (nicht weiterleiten)."""
+    found = set()
+    for a, year_a, b, year_b in THEMED_YEAR_RE.findall(html):
+        path = a or b
+        if int(year_a or year_b) >= min_year and path not in found and status_of(BASE + path) == 200:
+            found.add(path)
+    return found
+
+
+def resolve_short_paths(short_paths: set) -> set:
+    """Kurz-URLs (/party/...) auf ihre Detail-URL aufloesen; DE und EN aufnehmen, sofern mit 200 erreichbar."""
+    resolved = set()
+    for short in sorted(short_paths):
+        req = urllib.request.Request(BASE + short, headers={"User-Agent": UA})
+        if BYPASS_TOKEN:
+            req.add_header("X-GL030-Auth", BYPASS_TOKEN)
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                target = r.geturl().replace(BASE, "").split("?")[0]
+        except Exception as e:
+            print(f"  WARN Kurz-URL {short}: {e}", file=sys.stderr)
+            continue
+        if not DETAIL_RE.fullmatch(f'href="{target}"'):
+            print(f"  Kurz-URL ohne Detailseite: {short} -> {target}")
+            continue
+        for lang in LANGS:
+            path = re.sub(r"^/(?:de|en)/", f"/{lang}/", target)
+            if status_of(BASE + path) == 200:
+                resolved.add(path)
+        time.sleep(0.7)
+    print(f"Kurz-URLs: {len(short_paths)} gefunden, {len(resolved)} Detail-URLs")
+    return resolved
+
+
 def collect_event_paths() -> set:
     paths = set()
+    short_paths = set()
     today = date.today()
     for offset in range(DAYS_AHEAD + 1):
         d = today + timedelta(days=offset)
@@ -135,6 +180,7 @@ def collect_event_paths() -> set:
             url = f"{BASE}/{lang}/berlin/events/party/{dstr}"
             html = fetch(url)
             found = set(DETAIL_RE.findall(html))
+            short_paths |= set(SHORT_RE.findall(html))
             paths |= found
             print(f"  {url}: {len(found)} Events")
             time.sleep(1.5)  # hoeflich bleiben
@@ -147,10 +193,12 @@ def collect_event_paths() -> set:
             found = {a or b for a, b in THEMED_RE.findall(html)}
             # Mehrfach-Clubs: Uebersichtsseite /{theme}/{location} zusaetzlich aufnehmen
             found |= {m.group(1) for m in map(THEMED_MULTI_RE.match, list(found)) if m}
+            found |= themed_year_paths(html, today.year)
+            short_paths |= set(SHORT_RE.findall(html))
             paths |= found
             print(f"  {url}: {len(found)} Themen-URLs")
             time.sleep(1.5)
-    return paths
+    return paths | resolve_short_paths(short_paths)
 
 
 def in_theme_window(path: str) -> bool:
