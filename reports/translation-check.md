@@ -1,15 +1,15 @@
-# EN/ES-Qualitaets-Check – 2026-12-22 13:00
+# EN/ES-Qualitaets-Check – 2026-12-23 12:43
 
 Gepruefte Seiten: 150
 
 | Regel | Treffer | Quote |
 |---|---|---|
 | R1 | 0 | 0.0 % |
-| R2 | 2 | 1.3 % |
+| R2 | 1 | 0.7 % |
 | R3 | 0 | 0.0 % |
-| R4 | 29 | 19.3 % |
+| R4 | 26 | 17.3 % |
 | R5 | 0 | 0.0 % |
-| GATE | 7 | 4.7 % |
+| GATE | 6 | 4.0 % |
 | HTTP | 0 | 0.0 % |
 
 ## Seiten mit Befund
@@ -23,30 +23,26 @@ Gepruefte Seiten: 150
 - https://www.gaesteliste030.de/en/berlin/events/party/02-01-27/disco-legends – GATE aktiv
 - https://www.gaesteliste030.de/en/berlin/events/party/02-01-27/sodalicious – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/03-01-27/soda-social-club – R4 dublette x2
-- https://www.gaesteliste030.de/en/berlin/events/party/22-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
-- https://www.gaesteliste030.de/en/berlin/events/party/22-12-26/far-out-after-work – GATE aktiv
-- https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
-- https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x5
+- https://www.gaesteliste030.de/en/berlin/events/party/05-01-27/falco-meets-amadeus-das-musical – R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/06-01-27/falco-meets-amadeus-das-musical – R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x7
+- https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x4
 - https://www.gaesteliste030.de/en/berlin/events/party/23-12-26/mittendrin-with-julian-moritz – R4 dublette x2
-- https://www.gaesteliste030.de/en/berlin/events/party/24-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
-- https://www.gaesteliste030.de/en/berlin/events/party/24-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x5
+- https://www.gaesteliste030.de/en/berlin/events/party/24-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x7
+- https://www.gaesteliste030.de/en/berlin/events/party/24-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x4
 - https://www.gaesteliste030.de/en/berlin/events/party/24-12-26/internationale-weihnachtsabende-essence-bar-berlin – R4 dublette x3
-- https://www.gaesteliste030.de/en/berlin/events/party/25-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
-- https://www.gaesteliste030.de/en/berlin/events/party/25-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x5
+- https://www.gaesteliste030.de/en/berlin/events/party/25-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x7
+- https://www.gaesteliste030.de/en/berlin/events/party/25-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x4
 - https://www.gaesteliste030.de/en/berlin/events/party/25-12-26/famous-friday-x-mas-special – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/25-12-26/internationale-weihnachtsabende-essence-bar-berlin – R4 dublette x3
-- https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
-- https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x5
+- https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x7
+- https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x4
 - https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/internationale-weihnachtsabende-essence-bar-berlin – R4 dublette x3
 - https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/perreo-galactiko-christimas-edition – GATE aktiv
 - https://www.gaesteliste030.de/en/berlin/events/party/26-12-26/sodalicious-x-mas-special – R4 dublette x2
-- https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
+- https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x7
 - https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/soda-social-club – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/tomorrow-is-heartbreak-party – GATE aktiv
-- https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
+- https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x7
 - https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/im-still-standing-party – GATE aktiv
-- https://www.gaesteliste030.de/en/berlin/events/party/29-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
-- https://www.gaesteliste030.de/en/berlin/events/party/30-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x9
-- https://www.gaesteliste030.de/en/berlin/events/party/30-12-26/100-grams-lounge-fancy-drinks-and-lovlely-people – R4 dublette x5
-- https://www.gaesteliste030.de/es/berlin/eventos/fiesta/01-01-27/808-new-years-rave-the-night-after – R4 dublette x2
-- https://www.gaesteliste030.de/es/berlin/eventos/fiesta/02-01-27/808-new-years-rave-the-night-after-after – R2 datum 31.12.2026; R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/29-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x7
