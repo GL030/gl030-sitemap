@@ -1,7 +1,7 @@
 {
 "/": {
 "d": "2026-12-25",
-"h": "3b68f11506d3bfda"
+"h": "caebf140bfcab39e"
 },
 "/de/berlin/eventreihen/16plus-club-room-berlin": {
 "d": "2026-12-24",
@@ -505,7 +505,7 @@
 },
 "/de/berlin/events/afterwork": {
 "d": "2026-12-25",
-"h": "589242f4cf820883"
+"h": "af302718902c0608"
 },
 "/de/berlin/events/all-inclusive": {
 "d": "2026-12-13",
@@ -517,7 +517,7 @@
 },
 "/de/berlin/events/day-party": {
 "d": "2026-12-25",
-"h": "f23cbc928d7ea266"
+"h": "3c6374da5ca1b61a"
 },
 "/de/berlin/events/dinner": {
 "d": "2026-11-17",
@@ -525,7 +525,7 @@
 },
 "/de/berlin/events/electro": {
 "d": "2026-12-25",
-"h": "93fc70be7291a61a"
+"h": "44cd567268cfc851"
 },
 "/de/berlin/events/festival": {
 "d": "2026-12-16",
@@ -541,11 +541,11 @@
 },
 "/de/berlin/events/hip-hop": {
 "d": "2026-12-25",
-"h": "95919761d95f2587"
+"h": "661fbc641a88da6e"
 },
 "/de/berlin/events/house": {
 "d": "2026-12-25",
-"h": "f35f6e63d514c96d"
+"h": "0f92198673d9c4fa"
 },
 "/de/berlin/events/karneval": {
 "d": "2026-12-22",
@@ -569,11 +569,11 @@
 },
 "/de/berlin/events/open-air": {
 "d": "2026-12-25",
-"h": "69d1b0d7c327e753"
+"h": "f79076510dddbc0f"
 },
 "/de/berlin/events/silvester": {
 "d": "2026-12-25",
-"h": "40c72c3ae517ac02"
+"h": "933674415a97a337"
 },
 "/de/berlin/events/silvester/31-12-26": {
 "d": "2026-12-25",
@@ -589,7 +589,7 @@
 },
 "/de/berlin/events/techno": {
 "d": "2026-12-25",
-"h": "65270a82f790d0c2"
+"h": "868c87ed85b435e7"
 },
 "/de/berlin/locations": {
 "d": "2026-09-24",
@@ -960,8 +960,8 @@
 "h": "d72aa419932221b7"
 },
 "/de/berlin/locations/golden-gate": {
-"d": "2026-12-22",
-"h": "a3d7a1d38fa40712"
+"d": "2026-12-25",
+"h": "9dbede24480995e3"
 },
 "/de/berlin/locations/goya": {
 "d": "2026-09-24",
@@ -1605,7 +1605,7 @@
 },
 "/en/": {
 "d": "2026-12-25",
-"h": "84195bcff235a951"
+"h": "6d320dd8c5c2b2fa"
 },
 "/en/artists/charts": {
 "d": "2026-09-24",
@@ -1633,7 +1633,7 @@
 },
 "/en/berlin/events/afterwork": {
 "d": "2026-12-25",
-"h": "586fb58c3c63a229"
+"h": "237af38a3902aacf"
 },
 "/en/berlin/events/all-inclusive": {
 "d": "2026-12-13",
@@ -1661,7 +1661,7 @@
 },
 "/en/berlin/events/electro": {
 "d": "2026-12-25",
-"h": "9fffda711934cbca"
+"h": "52bd5f496ab00bd3"
 },
 "/en/berlin/events/festival": {
 "d": "2026-12-16",
@@ -1677,7 +1677,7 @@
 },
 "/en/berlin/events/hip-hop": {
 "d": "2026-12-25",
-"h": "f6f9b970ac02b787"
+"h": "569a1d9865b99502"
 },
 "/en/berlin/events/house": {
 "d": "2026-12-25",
@@ -1697,11 +1697,11 @@
 },
 "/en/berlin/events/open-air": {
 "d": "2026-12-25",
-"h": "6850bd9a239952ff"
+"h": "a57f8e34a7b190ce"
 },
 "/en/berlin/events/silvester": {
 "d": "2026-12-25",
-"h": "b159d12e9481bcee"
+"h": "61664e37c1f9320d"
 },
 "/en/berlin/events/silvester/31-12-26": {
 "d": "2026-12-25",
@@ -1713,7 +1713,7 @@
 },
 "/en/berlin/events/techno": {
 "d": "2026-12-25",
-"h": "b31db14a74c51ecb"
+"h": "e92c6824693ea650"
 },
 "/en/berlin/locations": {
 "d": "2026-09-24",
@@ -1968,8 +1968,8 @@
 "h": "e7064e593e862f2c"
 },
 "/en/berlin/locations/golden-gate": {
-"d": "2026-12-22",
-"h": "5645e60a8aefa762"
+"d": "2026-12-25",
+"h": "b425f81c47692f1d"
 },
 "/en/berlin/locations/grand": {
 "d": "2026-11-18",
@@ -2389,7 +2389,7 @@
 },
 "/es/": {
 "d": "2026-12-25",
-"h": "ac97ca75fd052007"
+"h": "5b9e10c5a8bb3bba"
 },
 "/es/berlin/eventos/30": {
 "d": "2026-12-20",
@@ -2397,7 +2397,7 @@
 },
 "/es/berlin/eventos/aire-libre": {
 "d": "2026-12-25",
-"h": "aa596746ad73ff76"
+"h": "51846c7ba8814b30"
 },
 "/es/berlin/eventos/cena": {
 "d": "2026-11-17",
@@ -2409,11 +2409,11 @@
 },
 "/es/berlin/eventos/day-party": {
 "d": "2026-12-25",
-"h": "6c343f775f134550"
+"h": "bf6d86cf2358cab2"
 },
 "/es/berlin/eventos/despues-del-trabajo": {
 "d": "2026-12-25",
-"h": "af491c39399d8f3d"
+"h": "404b59278c93b9d0"
 },
 "/es/berlin/eventos/dieciseis": {
 "d": "2026-12-24",
@@ -2421,7 +2421,7 @@
 },
 "/es/berlin/eventos/electro": {
 "d": "2026-12-25",
-"h": "29a95a510d3d0443"
+"h": "de62b6e8afb63a2f"
 },
 "/es/berlin/eventos/festival": {
 "d": "2026-12-16",
@@ -2437,11 +2437,11 @@
 },
 "/es/berlin/eventos/hip-hop": {
 "d": "2026-12-25",
-"h": "191fc7780e1d6c53"
+"h": "6f00e7fb86512b94"
 },
 "/es/berlin/eventos/house": {
 "d": "2026-12-25",
-"h": "fc9622469b6fa23c"
+"h": "c190276e54d8ee56"
 },
 "/es/berlin/eventos/latin": {
 "d": "2026-12-22",
@@ -2453,7 +2453,7 @@
 },
 "/es/berlin/eventos/nochevieja": {
 "d": "2026-12-25",
-"h": "2d9e2ab305cfce43"
+"h": "5a5a46056a89fb1b"
 },
 "/es/berlin/eventos/nochevieja/31-12-26": {
 "d": "2026-12-25",
@@ -2469,7 +2469,7 @@
 },
 "/es/berlin/eventos/techno": {
 "d": "2026-12-25",
-"h": "57c4b93d0d2c8038"
+"h": "17405866e52696ac"
 },
 "/es/berlin/eventos/todo-incluido": {
 "d": "2026-12-13",
@@ -2728,8 +2728,8 @@
 "h": "808622fce1605f30"
 },
 "/es/berlin/locations/golden-gate": {
-"d": "2026-12-22",
-"h": "a139e5bda8ea5227"
+"d": "2026-12-25",
+"h": "82b196a13ea194e2"
 },
 "/es/berlin/locations/grand": {
 "d": "2026-11-18",
