@@ -1,4 +1,4 @@
-# EN/ES-Qualitaets-Check – 2026-12-27 12:08
+# EN/ES-Qualitaets-Check – 2026-12-28 14:53
 
 Gepruefte Seiten: 150
 
@@ -7,9 +7,9 @@ Gepruefte Seiten: 150
 | R1 | 0 | 0.0 % |
 | R2 | 1 | 0.7 % |
 | R3 | 0 | 0.0 % |
-| R4 | 22 | 14.7 % |
+| R4 | 20 | 13.3 % |
 | R5 | 0 | 0.0 % |
-| GATE | 6 | 4.0 % |
+| GATE | 5 | 3.3 % |
 | HTTP | 0 | 0.0 % |
 
 ## Seiten mit Befund
@@ -20,11 +20,11 @@ Gepruefte Seiten: 150
 - https://www.gaesteliste030.de/en/berlin/events/party/02-01-27/808-new-years-rave-the-night-after-after – R2 datum 31.12.2026; R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/02-01-27/disco-legends – GATE aktiv
 - https://www.gaesteliste030.de/en/berlin/events/party/02-01-27/sodalicious – R4 dublette x2
-- https://www.gaesteliste030.de/en/berlin/events/party/03-01-27/soda-social-club – R4 dublette x4
+- https://www.gaesteliste030.de/en/berlin/events/party/03-01-27/soda-social-club – R4 dublette x3
 - https://www.gaesteliste030.de/en/berlin/events/party/05-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
 - https://www.gaesteliste030.de/en/berlin/events/party/06-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
 - https://www.gaesteliste030.de/en/berlin/events/party/07-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
-- https://www.gaesteliste030.de/en/berlin/events/party/07-01-27/soda-social-club – R4 dublette x4
+- https://www.gaesteliste030.de/en/berlin/events/party/07-01-27/soda-social-club – R4 dublette x3
 - https://www.gaesteliste030.de/en/berlin/events/party/08-01-27/barhopping-fur-singles-berlin – GATE aktiv
 - https://www.gaesteliste030.de/en/berlin/events/party/08-01-27/essence-bar-weekend-party-musik-tanz-karaoke – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/08-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
@@ -34,11 +34,8 @@ Gepruefte Seiten: 150
 - https://www.gaesteliste030.de/en/berlin/events/party/09-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
 - https://www.gaesteliste030.de/en/berlin/events/party/09-01-27/sodalicious – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/10-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
-- https://www.gaesteliste030.de/en/berlin/events/party/10-01-27/soda-social-club – R4 dublette x4
-- https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x4
-- https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/soda-social-club – R4 dublette x4
-- https://www.gaesteliste030.de/en/berlin/events/party/27-12-26/tomorrow-is-heartbreak-party – GATE aktiv
-- https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x4
+- https://www.gaesteliste030.de/en/berlin/events/party/10-01-27/soda-social-club – R4 dublette x3
+- https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x3
 - https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/im-still-standing-party – GATE aktiv
-- https://www.gaesteliste030.de/en/berlin/events/party/29-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x4
-- https://www.gaesteliste030.de/en/berlin/events/party/30-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x4
+- https://www.gaesteliste030.de/en/berlin/events/party/29-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x3
+- https://www.gaesteliste030.de/en/berlin/events/party/30-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x3
