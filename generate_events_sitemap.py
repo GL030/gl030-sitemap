@@ -36,6 +36,11 @@ FIRST_SEEN_FILE = "first-seen.json"
 # Absagen/Zeitaenderungen/nachtraegliche Gaestelisten muessen per lastmod + IndexNow signalisiert werden).
 FINGERPRINT_FILE = "event-fingerprint.json"   # {pfad: sha1 der Event-Kerndaten aus dem JSON-LD}
 LAST_CHANGED_FILE = "last-changed.json"       # {pfad: JJJJ-MM-TT der letzten substanziellen Aenderung}
+# 28.12.2026: Datumsseiten (/party/TT-MM-JJ) in die Sitemap, DE/EN/ES. Bisher fehlten sie komplett.
+DAY_PAGES_FILE = "day-pages.json"             # {pfad: {"h": sha1 der Event-Pfade des Tages, "d": JJJJ-MM-TT der letzten Aenderung}}
+DAY_PAGE_MIN_EVENTS = 3                       # duenne Tage nicht einreichen
+DAY_PAGE_PATHS = ["/de/berlin/events/party/", "/en/berlin/events/party/", "/es/berlin/eventos/fiesta/"]
+DAY_PAGE_SKIP = {(30, 10), (31, 10), (31, 12)}  # dort ist die Themen-Tagesseite die Zielseite
 MAX_DETAIL_FETCHES = 500  # Schutz gegen Amok-Laeufe; Erstlauf ~400 DE-Seiten
 UA = ("Mozilla/5.0 (compatible; GL030-SitemapBot/1.0; "
       "+https://www.gaesteliste030.de)")
@@ -169,7 +174,33 @@ def resolve_short_paths(short_paths: set) -> set:
     return resolved
 
 
-def collect_event_paths() -> set:
+def update_day_page(state: dict, d: date, event_paths: set) -> set:
+    """Zustand der Datumsseiten eines Tages fortschreiben; gibt neue/geaenderte Seiten zurueck."""
+    dstr = d.strftime("%d-%m-%y")
+    own = sorted(p for p in event_paths if f"/{dstr}/" in p)
+    if len(own) < DAY_PAGE_MIN_EVENTS or (d.day, d.month) in DAY_PAGE_SKIP:
+        return set()
+    digest = hashlib.sha1("\n".join(own).encode("utf-8")).hexdigest()
+    changed = set()
+    for prefix in DAY_PAGE_PATHS:
+        path = prefix + dstr
+        if state.get(path, {}).get("h") != digest:
+            state[path] = {"h": digest, "d": date.today().isoformat()}
+            changed.add(path)
+    return changed
+
+
+def prune_day_pages(state: dict, today: date) -> dict:
+    """Nur Seiten behalten, deren Tag nach heute liegt (Event-Seiten stehen ohnehin ab heute drin)."""
+    keep = {}
+    for path, entry in state.items():
+        dd, mm, yy = (int(x) for x in path.rsplit("/", 1)[1].split("-"))
+        if date(2000 + yy, mm, dd) > today:
+            keep[path] = entry
+    return keep
+
+
+def collect_event_paths(day_state: dict, day_changed: set) -> set:
     paths = set()
     short_paths = set()
     today = date.today()
@@ -182,6 +213,8 @@ def collect_event_paths() -> set:
             found = set(DETAIL_RE.findall(html))
             short_paths |= set(SHORT_RE.findall(html))
             paths |= found
+            if lang == "de" and offset > 0:
+                day_changed |= update_day_page(day_state, d, found)
             print(f"  {url}: {len(found)} Events")
             time.sleep(1.5)  # hoeflich bleiben
     # Themen-Kategorien ohne Datumsfenster (Audit #3, 03.09.2026)
@@ -383,7 +416,7 @@ def detect_changes(paths: set) -> set:
     return changed
 
 
-def write_sitemap(paths: set, first_seen: dict) -> None:
+def write_sitemap(paths: set, first_seen: dict, day_state: dict) -> None:
     today_str = date.today().isoformat()
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -396,6 +429,8 @@ def write_sitemap(paths: set, first_seen: dict) -> None:
         lastmod = max(first_seen[p], LAST_CHANGED.get(p, first_seen[p]))
         lines.append(f"  <url><loc>{loc}</loc>"
                      f"<lastmod>{lastmod}</lastmod></url>")
+    for p in sorted(day_state):
+        lines.append(f"  <url><loc>{BASE + p}</loc><lastmod>{day_state[p]['d']}</lastmod></url>")
     lines.append("</urlset>")
     with open(SITEMAP_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
@@ -442,7 +477,9 @@ def ping_indexnow(new_paths: set):
 def main():
     print(f"Sammle Events fuer {DAYS_AHEAD + 1} Tage ab {date.today()} ...")
     previous = read_previous_paths()
-    current = collect_event_paths()
+    day_state = prune_day_pages(load_json(DAY_PAGES_FILE), date.today())
+    day_changed = set()
+    current = collect_event_paths(day_state, day_changed)
     if not current:
         print("FEHLER: 0 Events gefunden - Sitemap wird NICHT ueberschrieben "
               "(vermutlich Blockierung oder Strukturaenderung).", file=sys.stderr)
@@ -466,7 +503,8 @@ def main():
         changed = set()
     LAST_CHANGED.clear()
     LAST_CHANGED.update(load_json(LAST_CHANGED_FILE))
-    write_sitemap(current, first_seen)
+    write_sitemap(current, first_seen, day_state)
+    save_json(DAY_PAGES_FILE, day_state)
     # first_seen auf aktuellen Bestand beschneiden (haelt die Datei klein)
     first_seen = {p: d for p, d in first_seen.items() if p in current}
     save_json(FIRST_SEEN_FILE, first_seen)
@@ -474,9 +512,10 @@ def main():
     es_map = {p: v for p, v in es_map.items() if p in current}
     save_json(ES_MAP_FILE, es_map)
 
+    print(f"Datumsseiten: {len(day_state)} in der Sitemap, {len(day_changed)} neu oder geaendert")
     print(f"Sitemap geschrieben: {len(current)} URLs "
           f"({len(new_paths)} neu gegenueber Vorlauf)")
-    ping_indexnow(new_paths | changed)
+    ping_indexnow(new_paths | changed | day_changed)
 
 
 LAST_CHANGED = {}
