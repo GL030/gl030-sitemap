@@ -1,4 +1,4 @@
-# EN/ES-Qualitaets-Check – 2026-12-28 14:53
+# EN/ES-Qualitaets-Check – 2026-12-29 14:00
 
 Gepruefte Seiten: 150
 
@@ -7,9 +7,9 @@ Gepruefte Seiten: 150
 | R1 | 0 | 0.0 % |
 | R2 | 1 | 0.7 % |
 | R3 | 0 | 0.0 % |
-| R4 | 20 | 13.3 % |
+| R4 | 21 | 14.0 % |
 | R5 | 0 | 0.0 % |
-| GATE | 5 | 3.3 % |
+| GATE | 4 | 2.7 % |
 | HTTP | 0 | 0.0 % |
 
 ## Seiten mit Befund
@@ -22,6 +22,8 @@ Gepruefte Seiten: 150
 - https://www.gaesteliste030.de/en/berlin/events/party/02-01-27/sodalicious – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/03-01-27/soda-social-club – R4 dublette x3
 - https://www.gaesteliste030.de/en/berlin/events/party/05-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
+- https://www.gaesteliste030.de/en/berlin/events/party/05-01-27/far-out-after-work – R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/05-01-27/international-affairs – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/06-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
 - https://www.gaesteliste030.de/en/berlin/events/party/07-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
 - https://www.gaesteliste030.de/en/berlin/events/party/07-01-27/soda-social-club – R4 dublette x3
@@ -35,7 +37,5 @@ Gepruefte Seiten: 150
 - https://www.gaesteliste030.de/en/berlin/events/party/09-01-27/sodalicious – R4 dublette x2
 - https://www.gaesteliste030.de/en/berlin/events/party/10-01-27/falco-meets-amadeus-das-musical – R4 dublette x6
 - https://www.gaesteliste030.de/en/berlin/events/party/10-01-27/soda-social-club – R4 dublette x3
-- https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x3
-- https://www.gaesteliste030.de/en/berlin/events/party/28-12-26/im-still-standing-party – GATE aktiv
-- https://www.gaesteliste030.de/en/berlin/events/party/29-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x3
-- https://www.gaesteliste030.de/en/berlin/events/party/30-12-26/100-gramm-bar-martini-hour-afterwork-pornstar-matcha-martini – R4 dublette x3
+- https://www.gaesteliste030.de/en/berlin/events/party/12-01-27/far-out-after-work – R4 dublette x2
+- https://www.gaesteliste030.de/en/berlin/events/party/12-01-27/international-affairs – R4 dublette x2
