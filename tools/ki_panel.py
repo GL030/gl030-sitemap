@@ -11,6 +11,9 @@ MODELS = [m for m in os.environ.get("MODELS", "gpt-4.1-mini,gpt-4o-mini").split(
 TOOLS = ["web_search", "web_search_preview"]
 BRAND_RE = re.compile(r"g(ä|ae)steliste\s?030|gl030", re.I)
 OUT_DIR = "reports/ki-panel"
+# 01.01.2027 (Robert: GL030 ist Gaesteliste UND Tickets): Gruppe "tickets" kam neu dazu. Die Gesamtquote ("Kern")
+# zaehlt weiter nur die 24 Fragen seit 12.10.2026, sonst waere die Zeitreihe nicht mehr vergleichbar.
+NEW_GROUPS = {"tickets"}
 
 
 def call(model, tool, prompt):
@@ -43,6 +46,16 @@ def parse(resp):
     clean = sorted(set(clean))
     domains = sorted({urllib.parse.urlparse(u).netloc.lower().removeprefix("www.") for u in clean})
     return t, domains, clean
+
+
+def summary(name, sub):
+    """Eine Zeile je Fragenblock: Zitatquote von uns, zum Vergleich friendslist.de."""
+    n = len(sub)
+    if not n:
+        return f"- {name}: keine Antworten"
+    c = sum(r["cited"] for r in sub)
+    f = sum("friendslist.de" in r["domains"] for r in sub)
+    return f"- {name}: gaesteliste030.de in {c} von {n} ({100 * c / n:.0f} %), friendslist.de in {f} ({100 * f / n:.0f} %)"
 
 
 def main():
@@ -83,6 +96,8 @@ def main():
     ok = [r for r in rows if "error" not in r]
     lines = [f"# KI-Panel ChatGPT – {day}", "", f"Modell {combo[0]} mit {combo[1]}, {REPEATS} Durchläufe je Prompt, "
              f"{len(ok)} Antworten, {len(rows) - len(ok)} Fehler.", "",
+             summary("Kern (24 Fragen seit 12.10.2026)", [r for r in ok if r["group"] not in NEW_GROUPS]),
+             summary("Tickets (6 Fragen seit 01/2027)", [r for r in ok if r["group"] == "tickets"]), "",
              "| Gruppe | Sprache | Antworten | Nennung GL030 | Zitat gaesteliste030.de |", "|---|---|---|---|---|"]
     for group in prompts:
         for lang in ("de", "en"):

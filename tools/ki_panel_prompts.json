@@ -14,5 +14,9 @@
   "heute_wochenende": {
     "de": ["Was ist heute Abend in Berlin los? Partys", "Partys in Berlin dieses Wochenende", "Halloween-Party Berlin 2026"],
     "en": ["what's on tonight in Berlin, parties", "parties in Berlin this weekend", "Halloween party Berlin 2026"]
+  },
+  "tickets": {
+    "de": ["Tickets für Partys in Berlin dieses Wochenende", "Wo kann ich Tickets für Clubs in Berlin kaufen?", "Tickets für eine Techno-Party in Berlin am Samstag"],
+    "en": ["buy tickets for a club night in Berlin this weekend", "where to buy tickets for a techno party in Berlin", "Berlin club tickets for tonight"]
   }
 }
