@@ -12,10 +12,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Pruefung anstossen
+        env:
+          KEY: ${{ secrets.PARTNER_FLUSH_KEY }}
+          GL030_BYPASS_TOKEN: ${{ secrets.GL030_BYPASS_TOKEN }}
         run: |
-          RESPONSE=$(curl -s -m 200 -w '\n%{http_code}' \
-            "https://www.gaesteliste030.de/account/register/eventdatacheck?key=${{ secrets.PARTNER_FLUSH_KEY }}")
-          BODY=$(echo "$RESPONSE" | head -n -1)
-          CODE=$(echo "$RESPONSE" | tail -n 1)
+          # wie ticketing-daily-report.yml: direkt zum Origin (Cloudflare stellt dem Runner sonst eine Challenge, 403), Zertifikat per Public-Key-Pin
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126"
+          OUT=$(curl -sS -A "$UA" -H "X-GL030-Auth: $GL030_BYPASS_TOKEN" --resolve www.gaesteliste030.de:443:162.55.199.33 --insecure --pinnedpubkey "sha256//kkyyi4ZDFrhsty23IvgWR+qYz0EhdbyqXPPZ4bplknY=" --max-time 200 -w "\n__CODE__%{http_code}" "https://www.gaesteliste030.de/account/register/eventdatacheck?key=$KEY")
+          CODE=${OUT##*__CODE__}; BODY=${OUT%__CODE__*}
           echo "HTTP $CODE, Antwort ${#BODY} Zeichen (Inhalt wird nicht geloggt)"
-          if [ "$CODE" != "200" ]; then echo "::warning::Aufruf fehlgeschlagen ($CODE)"; fi
+          [ "$CODE" = "200" ] || { echo "Event-Pruefung fehlgeschlagen (HTTP $CODE)"; exit 1; }
