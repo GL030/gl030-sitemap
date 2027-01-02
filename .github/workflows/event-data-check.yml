@@ -1,0 +1,21 @@
+name: Event-Daten taeglich pruefen
+
+# 02.01.2027: vergleicht Event-Texte mit den Datenfeldern, prueft Ticketlinks und Events ohne Angebot.
+# Das Ergebnis steht nur im To-do fuer Ley, nie im Log (Repo ist oeffentlich).
+on:
+  schedule:
+    - cron: '40 5 * * *'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pruefung anstossen
+        run: |
+          RESPONSE=$(curl -s -m 200 -w '\n%{http_code}' \
+            "https://www.gaesteliste030.de/account/register/eventdatacheck?key=${{ secrets.PARTNER_FLUSH_KEY }}")
+          BODY=$(echo "$RESPONSE" | head -n -1)
+          CODE=$(echo "$RESPONSE" | tail -n 1)
+          echo "HTTP $CODE, Antwort ${#BODY} Zeichen (Inhalt wird nicht geloggt)"
+          if [ "$CODE" != "200" ]; then echo "::warning::Aufruf fehlgeschlagen ($CODE)"; fi
